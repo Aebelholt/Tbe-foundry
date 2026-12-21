@@ -687,6 +687,15 @@ scope at least one pass at the player-facing output itself.
   verifies every quote and page against the rulebook text (TBE_BOOK, else
   /home/claude/book/rulebook.txt, else /tmp/tbe.txt). Modifiers are OFFERED
   pre-ticked, never forced: "clearly seen" is the GM's ruling.
+- `node zone_setup_check.mjs` — 63 checks over TBE: Hex Zones
+  (`module/helpers/hex-zones.mjs`) and TBE: Fill the Scene
+  (`module/helpers/fill-scene.mjs`), v0.59.0. Hex geometry is always the
+  canvas grid's own (getOffset/getCenterPoint/getVertices), never a second
+  copy of hex maths; the check uses a stub grid and sweeps it brute force.
+  Snapping is a sequence (snap, snap again, restore: the drawing is saved
+  once). Fill the Scene is an original procedure: anyone proposes, only the
+  GM's click writes (p.151), approval MERGES into the Region's hazards, and
+  Approve/Set aside go through `cards.claim` (the first card to use it).
 - `node sheet_exchange_check.mjs` — 63 checks over `TBE: Sheet Exchange` and
   its owners in `_lib.js`: `TBE.sheetCsv` (TBE-CSV v1, the Character Creator
   v0.6.5 converter, `matchName`, the one planner and the one writer) and

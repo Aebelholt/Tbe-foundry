@@ -30,6 +30,8 @@ import * as portraits from './helpers/portraits.mjs';
 import * as oracle from './helpers/oracle-import.mjs';
 import { runTableSmokeTest } from './helpers/table-smoke.mjs';
 import * as cardClaim from './rules/card-claim.mjs';
+import * as fillScene from './helpers/fill-scene.mjs';
+import * as hexZones from './helpers/hex-zones.mjs';
 import * as chargenRules from './chargen/rules.mjs';
 
 /* -------------------------------------------- */
@@ -51,6 +53,11 @@ Hooks.once('init', function () {
     /* Who clicked a shared chat card's button first (rules/card-claim.mjs,
        v0.57.0): the active GM's client decides, so an action happens once. */
     cards: { claim: cardClaim.claim, claimedBy: cardClaim.claimedBy },
+    /* Scene set-up for zones (v0.59.0): hex zones and snapping Regions to
+       hexes (helpers/hex-zones.mjs), and the players' "fill the scene"
+       suggestions the GM approves (helpers/fill-scene.mjs). */
+    hexZones: { open: hexZones.open },
+    fillScene: { open: () => fillScene.open({ insideRegion: zones.insideRegion }), featuresOf: fillScene.featuresOf },
     /* Portrait roster (helpers/portraits.mjs) and character-token linking
        (helpers/token-link.mjs), v0.54.0. */
     /* Oracle tables the GM imports from their own file (helpers/oracle-import.mjs,
@@ -314,6 +321,8 @@ Hooks.once('diceSoNiceReady', (dice3d) => {
    the active GM's client, which decides who clicked first. */
 Hooks.once('ready', function () {
   try { cardClaim.install(); } catch (err) { console.error('TBE | card guard failed to start', err); }
+  try { fillScene.install({ claim: cardClaim.claim, insideRegion: zones.insideRegion }); }
+  catch (err) { console.error('TBE | fill-the-scene cards failed to start', err); }
 });
 
 /* Applied at ready, for every user, before the GM-only migration below. */

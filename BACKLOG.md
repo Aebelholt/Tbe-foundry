@@ -1,3 +1,20 @@
+## Zone set-up — built in v0.59.0, 2026-12-21
+
+- TBE: Hex Zones and TBE: Fill the Scene (zone_setup_check.mjs, 63 checks).
+  Hex geometry is the canvas's own grid (getOffset/getCenterPoint/
+  getVertices); checked against a stub hex grid, not yet on a live V12, V13
+  or V14 scene. Region shape types beyond rectangle/circle/ellipse/polygon
+  (V14 adds more) are ignored when snapping. A Table Smoke Test probe for the
+  grid API would need an open scene; not added.
+- After a grid change, snapping waits up to 8s for the canvas to redraw; if
+  it has not, the GM is told to run it again.
+- Not built: a "What's here?" prompt roll for Fill the Scene (an original
+  table, would need its own file and check like concepts.json); features
+  shown in TBE: Attack or TBE: Zone Hazards; Damaging/Rough/Blocked prompts
+  on movement (see Zone Hazards below).
+- Not verified against the book this session (no /tmp/tbe.txt): nothing new
+  is a mechanic, and the hazard quotes are the ones zones_check verifies.
+
 ## First played session notes — 2026-11-04 (v0.58.0 built)
 
 Fixed in v0.58.0:

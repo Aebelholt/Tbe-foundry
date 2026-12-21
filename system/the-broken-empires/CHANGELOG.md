@@ -1,3 +1,23 @@
+# 0.59.0 - 2026-12-21
+
+**Zones at the table: hex zones and filling the scene.**
+
+- **TBE: Hex Zones (GM).** Makes one hex one zone: sets the scene to hexes,
+  distance 1, unit "zone", so the ruler counts zones. It can also shrink the
+  scene's tokens to 0.5 so several share a hex, snap the scene's Regions to
+  whole hexes (every hex whose centre is inside), and make a new zone from
+  the hexes under the selected tokens. A snapped Region keeps its drawing,
+  and the same window puts it back.
+- **TBE: Fill the Scene.** The GM posts a card asking what is in the zones.
+  Anyone clicks Add a feature and suggests a line for a zone, with one of the
+  book's hazards if they like. The GM approves (and can change the hazard)
+  or sets it aside; only the GM's click writes anything (p.151). Approved
+  hazards are added to what the zone already carries, on the same Region
+  flag TBE: Zone Hazards sets and TBE: Attack reads. This procedure is
+  original to the system, not a book rule.
+- Approve and Set aside go through the shared-card guard, so two clicks at
+  once decide once. Players do not see the GM's buttons.
+
 # 0.58.0 - 2026-11-04
 
 **Fixes from the first played session.**

@@ -195,6 +195,8 @@ const MACROS = [
   ["TBE: Loadout", "tbe-loadout.js", "icons/svg/shield.svg"],
   ["TBE: Export Sheets", "tbe-export-sheets.js", "icons/svg/book.svg"],
   ["TBE: Zone Hazards", "tbe-zone-hazards.js", "icons/svg/hazard.svg"],
+  ["TBE: Hex Zones", "tbe-hex-zones.js", "icons/svg/target.svg"],
+  ["TBE: Fill the Scene", "tbe-fill-scene.js", "icons/svg/light.svg"],
   ["TBE: Sheet Exchange", "tbe-sheet-exchange.js", "icons/svg/down.svg"],
   ["TBE: Status", "tbe-status.js", "icons/svg/aura.svg"],
   ["TBE: Session Log", "tbe-log.js", "icons/svg/book.svg"],
