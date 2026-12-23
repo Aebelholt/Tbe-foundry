@@ -56,6 +56,9 @@ A lie that works becomes a secret about you. Write down who believes it, and wha
 - **Tolerance by stance** [NEW]: Hostile 2, Wary 4, Neutral 5, Friendly 7. Playing solo adds 2. [TBE]
 - **Timer Die:** halve Tolerance, rounding up. After each roll, D10 plus that number. Equal to or under the rolls so far, and they end it, with your SLs halved.
 - **You can stop any time** and take what you have.
+- **Solo, the GM keeps the count** [NEW]: you see your own roll and its SLs, never the total, the Tolerance or the Timer Die. The room tells you how it's going, and gives one clear sign when patience starts to run out.
+- **1 leverage buys a straight answer:** how close am I, or how long have I got? [NEW]
+- **A good argument** gives a bonus or extra SLs, never both. All bonuses on a roll together stop at +30. [NEW]
 
 | SLs | Result |
 |---|---|
@@ -119,7 +122,7 @@ One turn is **a week**, or **a day** when the story stays in one city. Choose wh
 3. **Write what changed:** a secret, a link or a stance. If nothing changed, you were in the wrong room.
 4. **Roll for the plan.**
 
-- **Lying low:** recover, brief an agent, or mend one stance by a step with a gift or favor.
+- **Lying low:** do one: get back 5 Resolve, brief an agent, or mend one stance by a step with a gift or favor.
 - **Not everything is a move.** What a friend would tell you anyway is free, in the scene you're in. A move has something at stake.
 - **Unknown answers:** use TBE's own oracle, Ask the Weave (p.486). For a Rumor, ask "Is it false?" at 50/50.
 - **The Spread test** falls out of step 3: did the turn move you closer or further?
@@ -141,6 +144,8 @@ One turn is **a week**, or **a day** when the story stays in one city. Choose wh
 - **Guildsman:** the meeting it buys counts as an introduction.
 
 ## 8. The odds
+
+**For the GM and for tuning.** Skip this section if you'd rather play in the fog.
 
 A character with 60 in their best skill for the job and 50 in the next.
 

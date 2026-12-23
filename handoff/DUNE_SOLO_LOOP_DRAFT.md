@@ -15,7 +15,7 @@ This is written without your solo kit in hand. Where the two disagree, the kit's
 | Facts about your past and your House | When the enemy's plan moves | What a trace looks like |
 
 - **Real dice only.** The GM rolls with `play/roll.py`, which shows and logs every roll. It never makes up a number.
-- **Odds first.** The GM names the skill, the modifier and what failure means. Then you roll.
+- **Your side is open, theirs is in fog.** The GM names the skill, your modifier and what could go wrong. It never gives a percentage, a target number, a running total or an enemy's skill. You get what your character can see. [NEW, from the tests]
 - **No second asking.** An answered question stays answered.
 
 ## 2. Set up once
@@ -53,15 +53,50 @@ Each turn is one move, run as one or two scenes.
 3. **Play it.** Start late. Leave when the question is answered.
 4. **Write what changed:** a secret, a link, a stance or a wound.
 5. **Roll for the plan.** The GM moves it if it's due, and shows you the trace.
-6. **Every fourth weekly turn,** roll the House's fortune (`DUNE_HOUSE_PLAY_DRAFT.md`).
+6. **Night** [TBE, p.182]: each open wound gets a Recovery roll on Endurance. An infected one gets a sepsis check instead. A doctor sees each wound once a day, and that isn't a move. On weekly turns, make the rolls for seven nights, or call it healed if you lay low.
+7. **Every fourth weekly turn,** roll the House's fortune (`DUNE_HOUSE_PLAY_DRAFT.md`).
 
 ### Close
 1. **The Spread test:** can I name what I'm after, and am I closer or further? Two sessions of "no" in a row, and the next one opens on the enemy's plan.
-2. **Experience** [TBE, p.121]: goals, failures, revelations, traits.
+2. **Experience** (below). Spend it now or at the start of the next session.
 3. **Save** (§6).
 4. **Stop on an open question.** Write it down. It opens the next session.
 
 **A short session** is one scene, its save and nothing else.
+
+### Resolve [NEW, replaces TBE p.182]
+
+Resolve doesn't come back overnight. It comes back **in full when an act ends**, and **5 when you spend a move lying low**.
+
+Spending 2 a roll over ten audiences in a row, with 20 Resolve and one person after another who's Wary (`sim/resolve_pool.py`):
+
+| | First audience | Third | Fifth | Tenth |
+|---|---|---|---|---|
+| TBE, 3 back each night | 95% | 91% | 83% | 80% |
+| Once an act | 95% | 80% | 70% | 69% |
+
+So by the third you're choosing. Fatigue still clears overnight, as in TBE.
+
+### Experience [TBE, p.121-124]
+
+| Once a session | XP |
+|---|---|
+| You rolled against something that mattered for a goal | 3 |
+| You finished a goal | 1 each |
+| You failed or gave up a goal, and it hurt | 1 |
+| A revelation changed how your character sees things | 1 |
+| You took a penalty from a trait, and it mattered | 1 |
+
+**Traits.** When one of yours would make this harder, say so and take up to -20. The GM may point at the chance. You decide. A trait can also give you up to +20, but that pays nothing.
+
+| Buy | Cost |
+|---|---|
+| Raise a skill | 1 XP a try. Roll over the skill for +1D4+1, otherwise +1. |
+| Expertise | Ex2 4, then Ex3 6, then Ex4 8. The skill must be 40, 60 or 80. |
+| A Talent | 5, unless it says otherwise. The Dune talents too, if you meet the entry. |
+| A new language or lore specialty | 3, starts at 20 |
+
+**Where it leads:** 3 to 6 XP a session is about 40 to 75 over thirteen sessions. That's one skill to Ex3, two or three Talents, and a weak skill made usable. At 70 a try mostly gives +1, so growth goes sideways.
 
 ## 4. Asking the oracle [TBE, p.486]
 
@@ -94,8 +129,18 @@ DICE
 - The enemy's plan: add --sealed, then read the last line of sealed.log yourself.
   Tell the player only that the roll was made, and show the trace if it moves.
 - Roll only when a table or a rule calls for it. No spare rolls.
-- Before you quote odds, check them against the sheet in play, not a typical one.
-- Before a roll, say the skill, the modifier and what failure costs.
+- Before a roll, say the skill, the player's modifier and what could go wrong.
+- Never say a percentage, a target, a running total, a Tolerance, how many safe
+  rolls are left or an enemy's skill. Keep the count in the sealed file. Roll
+  the Timer Die and the Suspicion Die with --sealed.
+- Show it in the room instead: cooler, listening, leaning, won. Give one clear
+  sign when patience starts to run out.
+- If a move would end the scene or start a fight, show that danger in what
+  people do. Don't label the choice.
+- If a skill has Expertise, add --ex N.
+- Play duels with play/duel_table.py, one step at a time. Stop for the player at
+  every choice: speed, attack or taunt, which maneuver, how to defend, whether
+  to stay up. Never roll ahead.
 - Failure changes the situation. Never soften it, and never let it dead-end.
 
 KNOWLEDGE
@@ -116,6 +161,7 @@ THE ENEMY
 THE PLAYER
 - Never say what the character does, thinks or feels.
 - Warn before harm. Show the threat, ask what they do, then follow through.
+- When a trait of theirs would bite, offer the penalty and its 1 XP. Once a session.
 - End on "What do you do?" Offer options only if asked, or if the answer was too
   short to pick a skill. Then have someone in the scene press them, and offer two
   or three angles with the skill named.
@@ -142,7 +188,7 @@ SESSION        number, date in the game
 PRESSING       one line
 AFTER          what I'm trying to get
 OPEN QUESTION  the one the last session stopped on
-CHARACTER      wounds, Impaired, Resolve, Fatigue, Status, coin, supply dice
+CHARACTER      wounds, Impaired, Resolve, Fatigue, Status, coin, supply dice, traits, Expertise, unspent XP
 WEB            per card: wants / hides / stance / reaction / links
 SECRETS        grade, about whom, held or spent, who knows I have it
 HOUSE          seven resources, steward, open troubles, turns since the fortune roll
@@ -158,11 +204,26 @@ SPREAD         closer / further / no, per session
 - Is there an open question?
 - Can I name what I'm after?
 - Do wounds, Resolve and supply dice have numbers?
+- Does the character have two or three traits?
 - Does every enemy have a "Right about" in the sealed file?
 - Is the plan's turn count written down?
 - Is a successor named?
 
 ## 7. Staying alive
+
+### A duel at the table [NEW]
+
+Every exchange is yours to answer. `play/duel_table.py` rolls one step, then stops.
+
+1. **Speed.** You see who's faster. Spend Resolve 1 for 1 to go first.
+2. **Your turn.** Attack, with up to 3 Resolve. Or taunt with Wit or Intimidate, to spoil their next roll.
+3. **You're through.** Now pick a maneuver: the slow blade, off balance, another place, disarm, trip, or call on them to yield. A critical picks two.
+4. **Their turn.** You see the attack coming and how good it is. Then choose: dodge or parry, and how much Resolve.
+5. **You're going down.** 3 Resolve keeps you up. Or let it end here.
+
+You can yield, talk or try something else between any two steps. You see their wounds in words. Before the first blow, the GM says how they look beside you: weaker, a match or better.
+
+### The odds, for tuning
 
 Shielded kindjal duels, 4,000 per cell, from `sim/duel.py`. "Lose" includes dying.
 

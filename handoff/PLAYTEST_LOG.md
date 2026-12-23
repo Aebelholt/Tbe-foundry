@@ -50,4 +50,22 @@ An infiltration as a guest, an audience that went wrong, and a duel at 70 v 65.
 
 **Checked, left alone:** single social rolls succeed often (10 of 13 over three sessions). Whole audiences don't. At 70/60, holding out for a clean yes fails 42% of the time against someone Hostile and 22% against someone Neutral (`sim/out/intrigue/report.md`).
 
-**Not tested:** contest, travel, Suspicion Die, House fortunes, death.
+## Session 4
+
+An old woman with a settlement, a frightened magistrate, and an infected wound.
+
+- **Worked:** finding what moves someone. A promise that became a debt.
+- **Player's verdict:** Resolve that refills makes you superhuman. A duel rolled in one go is a result, not a scene. Knowing every number takes the gamble out.
+
+| Gap | Fix |
+|---|---|
+| Resolve came back every night | In full at the end of an act, 5 for a move spent lying low |
+| The duel was rolled to the end without the player | `play/duel_table.py`, one step at a time |
+| Odds, totals and thresholds were all shown | Fog: your side open, theirs in words |
+| Traits were named but never used | Chosen at creation, offered in play, pay 1 XP a session |
+| Expertise wasn't used at all | On the sheet, in both dice scripts, and in what XP buys |
+| Experience piled up with nothing to buy | Costs and pace in solo loop, §3 |
+| Nights were skipped | A step in every turn |
+| Bonuses and extra SLs for the same argument | One or the other, +30 at most |
+
+**Not tested:** contest, travel, Suspicion Die, House fortunes, death, and all the fixes above.

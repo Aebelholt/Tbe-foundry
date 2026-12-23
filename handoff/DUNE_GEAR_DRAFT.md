@@ -150,6 +150,8 @@ Rerun: `python3 sim/dune.py --out sim/out/dune_gear --trials 5000 --set run.skil
 
 The tables in §4 have one side attacking, so they overstate length. `python3 sim/duel.py` runs both sides, kindjals and full shields, 4,000 fights per cell. Full table: `sim/out/duel/report.md`.
 
+**At the table,** play it with `play/duel_table.py`, one step at a time. Never run a duel to the end in one go. See solo loop, §7.
+
 Median rounds, with the share done by round 30 if under 98%:
 
 | You v them | No morale | With yielding | With pressing too | Light blade at no surcharge |

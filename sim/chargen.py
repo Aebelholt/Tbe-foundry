@@ -183,7 +183,9 @@ def sheet(r, name, cfg):
           "- 5 Attribute points. Each buys 2 Resolve, 1 Initiative or 2 Death Threshold. Two buy 1 Toughness.",
           f"- Talents: {r['talents']} from promotion (career lead: {lead})" + (f", {gap} from Adventuring or Miscellaneous." if gap else "."),
           "- Free for solo play: Enhanced Defense Solo, Solo Constitution, Lone Wanderer.",
-          "- Expertise, Savvy and Life Events, by the book."]
+          "- Expertise: one level for being Human, plus what background, Life Events and age give. Ex2 needs skill 40, Ex3 60, Ex4 80.",
+          "- Two or three Personality Traits (TBE p.110), and one goal to start with.",
+          "- Savvy and Life Events, by the book."]
     return "\n".join(L)
 
 

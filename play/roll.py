@@ -3,6 +3,7 @@
     python3 play/roll.py 2d6+3                       plain dice
     python3 play/roll.py d10 --why "Danger Die, Heat 2" --under 2
     python3 play/roll.py check 60 --mod -20 --favor 2 --why "Persuade the factor"
+    python3 play/roll.py check 60 --ex 2             Expertise: at least 2 SL on a success
     python3 play/roll.py d10 --under 3 --sealed --why "enemy plan"
 
 check: a TBE skill roll with SL and criticals. --favor adds 10 each, 3 at most.
@@ -40,15 +41,20 @@ def dice(text, rng=RNG):
     return total, f"{s} = {total}"
 
 
-def check(skill, mod=0, favor=0, rng=RNG):
+def check(skill, mod=0, favor=0, rng=RNG, ex=0):
     if not 0 <= favor <= 3:
         raise ValueError("Favor is 0 to 3 a roll")
+    if ex and not 2 <= ex <= min(4, skill // 20):
+        raise ValueError("Expertise is 2 at skill 40, 3 at 60, 4 at 80")
     target = skill + mod + 10 * favor
     face = tbe.d100(rng)
     r = tbe.resolve(face, target, D100)
+    if r.success and ex:
+        bonus = D100["crit_bonus_sl"] if r.crit else 0
+        r.sl = max(r.sl - bonus, ex) + bonus
     word = "CRITICAL FAILURE" if r.crit_fail else "failure" if not r.success else \
         "CRITICAL SUCCESS" if r.crit else "success"
-    parts = f"{skill}" + (f" {mod:+d}" if mod else "") + (f" +{10 * favor} Favor" if favor else "")
+    parts = f"{skill}" + (f" {mod:+d}" if mod else "") + (f" +{10 * favor} Favor" if favor else "") + (f" Ex{ex}" if ex else "")
     return r, f"D100 {face % 100:02d} vs {target} ({parts}): {word}" + (f", {r.sl} SL" if r.success else "")
 
 
@@ -58,6 +64,7 @@ def main(argv=None):
     ap.add_argument("skill", nargs="?", type=int)
     ap.add_argument("--mod", type=int, default=0)
     ap.add_argument("--favor", type=int, default=0)
+    ap.add_argument("--ex", type=int, default=0)
     ap.add_argument("--under", type=int)
     ap.add_argument("--why", default="")
     ap.add_argument("--sealed", action="store_true")
@@ -67,9 +74,9 @@ def main(argv=None):
         if a.what == "check":
             if a.skill is None:
                 ap.error("check needs a skill value")
-            line = check(a.skill, a.mod, a.favor)[1]
+            line = check(a.skill, a.mod, a.favor, ex=a.ex)[1]
         else:
-            if a.skill is not None or a.mod or a.favor:
+            if a.skill is not None or a.mod or a.favor or a.ex:
                 ap.error("for plain dice, write the modifier in the dice: d10+2")
             total, line = dice(a.what)
             if a.under is not None:

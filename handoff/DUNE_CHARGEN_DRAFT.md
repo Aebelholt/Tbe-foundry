@@ -74,6 +74,10 @@ If the event was a gain, the crisis is whoever wants to take it away.
 
 Don't forget the TBE Human bonus: one Savvy skill, one Expertise level, one Talent.
 
+**Expertise** [TBE, p.54] is a floor under a success: Ex2 gives at least 2 SL, Ex3 at least 3. It does nothing on a failure. Write it beside the skill.
+
+**Traits** [TBE, p.110]: pick two or three. They get you into trouble, and trouble pays experience (solo loop, §3).
+
 No skill passes 70 before play. Magic skills and the Godbound and Spellweaver careers are out.
 
 ## Homeworld

@@ -27,6 +27,13 @@ class Dice(unittest.TestCase):
             with self.assertRaises(ValueError):
                 roll.dice(bad)
 
+    def test_expertise(self):
+        self.assertEqual(roll.check(65, rng=Rolls(16), ex=2)[0].sl, 2)      # TBE's own example
+        self.assertEqual(roll.check(65, rng=Rolls(48), ex=2)[0].sl, 4)
+        self.assertEqual(roll.check(65, rng=Rolls(90), ex=2)[0].sl, 0)
+        with self.assertRaises(ValueError):
+            roll.check(55, ex=3)
+
     def test_check(self):
         self.assertEqual(roll.check(60, -20, 2, Rolls(52))[1], "D100 52 vs 60 (60 -20 +20 Favor): success, 5 SL")
         self.assertIn("CRITICAL SUCCESS, 7 SL", roll.check(60, 0, 0, Rolls(44))[1])
