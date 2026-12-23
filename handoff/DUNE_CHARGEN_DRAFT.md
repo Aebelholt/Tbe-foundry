@@ -132,7 +132,7 @@ So "fixed at 300" means 270, 300 or 330 by age, as TBE prices it.
 | Ancient Lore | History |
 | Naturewise | Ecology |
 
-All others keep their names. The Life Event tables still work: ignore the magic and Piety options, since every such entry also offers an ordinary skill. Reread the fantasy fiction as you roll.
+All others keep their names. The Life Event tables still work: ignore the magic and Piety options and take the ordinary skill. Reroll Recent 99, the one entry with nothing else to offer. Reread the fantasy fiction as you roll.
 
 ## Tested
 
