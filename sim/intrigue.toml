@@ -1,0 +1,33 @@
+# Intrigue odds for one player character. Used by sim/intrigue.py.
+# Rules: TBE core ch.13 p.248-269. Security levels are ours (handoff/DUNE_INTRIGUE_DRAFT.md).
+
+[run]
+trials = 20000
+seed = 10191
+out_dir = "sim/out/intrigue"
+
+[rules]
+timer_die = 10
+exceed = "half"          # audience cut short: "half" (rule text p.253) or "d10" (book example)
+solo_tolerance = 2       # p.252: +2 Tolerance when playing solo
+success = 11             # static outcome table: 6 cost, 11 success, 16 benefits
+victory = 15             # contest
+repeat_max = 2           # same skill at most twice in a row, never right after it failed
+leverage_per_roll = 3
+strikes = 2              # Suspicion hits before you are caught: TBE 1, ours 2 (suspected, then caught)
+
+[audience]               # Tolerance before the solo bonus, by stance
+Hostile = 2
+Wary = 4
+Neutral = 5
+Friendly = 7
+
+[infiltration]           # fails = failed rolls before the Suspicion Die starts
+Lax = { sl = 6, fails = 3, mod = 0 }
+Guarded = { sl = 9, fails = 2, mod = 0 }
+Tight = { sl = 12, fails = 1, mod = -10 }
+
+[players]                # best and second-best skill for the job
+Weak = [40, 30]
+Able = [60, 50]
+Expert = [70, 60]

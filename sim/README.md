@@ -44,6 +44,7 @@ Final sweep (`out/report.md`): TBE mean rounds to incapacitation are a median 1.
 - `compare_dos.py`: armor DoS modes, maneuvers on and off (`dos_modes.md/.csv`)
 - `dune.py`, `dune.toml`: Dune melee and shield sweep
 - `duel.py`, `duel.toml`, `test_duel.py`: two-sided shielded duel with yielding, Unbalance and house options
+- `intrigue.py`, `intrigue.toml`, `test_intrigue.py`: audience, contest and infiltration odds
 - `test_tbe.py`: rule checks for both engines, shields, Dune gear, plus smoke runs
 - `out/dune_gear/`: gear duels at skill 50; the command is in `handoff/DUNE_GEAR_DRAFT.md` §4
 - `out/`: latest committed results (`report.md`, `tbe_results.csv`, `native_results.csv`)

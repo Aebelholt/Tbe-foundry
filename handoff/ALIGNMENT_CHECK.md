@@ -29,10 +29,11 @@ Mark each line ✅ (agree), ✏️ (correct it) or ❌ (wrong).
 
 | In (as I understand it) | Out | Unsure, you decide |
 |---|---|---|
-| Personal combat: duels and skirmishes | Dune's 2d20 dice, Momentum and Threat | Intrigue and espionage as mechanics |
+| Personal combat: duels and skirmishes | Dune's 2d20 dice, Momentum and Threat | |
 | Gear stats and shields | Only War's combat engine | Warfare and mass battle |
 | Poison, desert hazards, worms as Damaging hazards | Copyrighted book text in the repo | House or architect-level play |
 | Solo play with an LLM GM | | |
+| Intrigue and espionage: TBE ch.13 plus a web, secrets and an enemy plan (`DUNE_INTRIGUE_DRAFT.md`) | | |
 | Character and House creation: TBE budget, T2K and Traveller life path, rolled House history (`DUNE_CHARGEN_DRAFT.md`) | | |
 
 ## 3. Assumption ledger
@@ -60,13 +61,14 @@ Mark each line ✅ (agree), ✏️ (correct it) or ❌ (wrong).
 | A8 | A fight ends at Shock or death | `dune.toml` |
 | A9 | DT 20, Toughness 0 (TBE starting human) | `dune.toml` |
 | A12 | Stunner pellets can circumvent a Holtzman field | `dune.toml`, gear draft |
+| A14 | Intrigue additions tagged [NEW] | `DUNE_INTRIGUE_DRAFT.md` |
 | A13 | Faction talent mechanics | `DUNE_TALENTS_DRAFT.md` |
 | A10 | Dune canon wins any conflict with a TBE or Only War number | gear draft |
 
 ## 4. Pre-mortem: if this fails, it fails here
 
 1. **Low-skill duels drag.** *Update: mostly a flaw in the one-sided test. See gear draft §5.* At 30% against 30%, only a quarter of attacks hit, and an unshielded duel lasts 12-14 rounds. With shields, two thirds of fights don't end within 30 rounds. The master spec calls the lull the thing that kills a solo game.
-2. **Dune is mostly intrigue, and we've only built combat.** If the campaign lives in courts and plots, the proven part is the smaller part.
+2. **Dune is mostly intrigue, and we've only built combat.** *Update: intrigue is drafted, not played.* If the campaign lives in courts and plots, the proven part is the smaller part.
 3. **The firearm numbers were tuned to 4e, not to the setting.** That's fine while lasguns are rare, but it's weak if firearms matter.
 4. **Light blades could dominate everything.** They're cheap to circumvent with and strong against shields, so heavy blades might never be worth carrying.
 
