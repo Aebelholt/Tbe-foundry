@@ -60,6 +60,8 @@ An old woman with a settlement, a frightened magistrate, and an infected wound.
 | Gap | Fix |
 |---|---|
 | Resolve came back every night | In full at the end of an act, 5 for a move spent lying low |
+| All 5 Attribute points went into Resolve, for 20 | 14 at most at creation. The Attribute table is in the chargen draft. |
+| The sheet left out what the two Ability Scores give | One Expertise level and one Talent each, now printed |
 | The duel was rolled to the end without the player | `play/duel_table.py`, one step at a time |
 | Odds, totals and thresholds were all shown | Fog: your side open, theirs in words |
 | Traits were named but never used | Chosen at creation, offered in play, pay 1 XP a session |

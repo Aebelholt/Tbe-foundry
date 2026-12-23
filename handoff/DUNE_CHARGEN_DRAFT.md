@@ -74,6 +74,19 @@ If the event was a gain, the crisis is whoever wants to take it away.
 
 Don't forget the TBE Human bonus: one Savvy skill, one Expertise level, one Talent.
 
+**Attributes** [TBE, p.87-88]: everyone starts with Max Resolve 10, Initiative +10, Toughness 0 and Death Threshold 20. Lethality Level is a third of Death Threshold, rounded up. Spend 5 points:
+
+| 1 point buys | Limit at the start |
+|---|---|
+| +2 Max Resolve | **14** [NEW] |
+| +1 Initiative | none |
+| +2 Death Threshold | none |
+| +½ Toughness, so 2 points for +1 | none |
+
+After that, Talents raise them, at 5 XP each: Inner Strength (+1 Resolve), Combat Awareness (+1 Initiative), Tough (+1 Toughness), Not Today, Death (+2 Death Threshold).
+
+**The two Ability Scores** [TBE, p.86] each also give one Expertise level, one Talent off their list and a descriptor.
+
 **Expertise** [TBE, p.54] is a floor under a success: Ex2 gives at least 2 SL, Ex3 at least 3. It does nothing on a failure. Write it beside the skill.
 
 **Traits** [TBE, p.110]: pick two or three. They get you into trouble, and trouble pays experience (solo loop, §3).

@@ -180,7 +180,8 @@ def sheet(r, name, cfg):
         L.append(f"{c}: " + ", ".join(f"{s} {r['skills'][s]}" for s in sorted(cfg["skills"][c], key=lambda s: -r["skills"][s])))
     lead, gap = cfg["career"][name]["lead"], cfg["keys"]["talent_promotions"] - r["talents"]
     L += ["", "Yours to choose:",
-          "- 5 Attribute points. Each buys 2 Resolve, 1 Initiative or 2 Death Threshold. Two buy 1 Toughness.",
+          "- 5 Attribute points. Each buys 2 Resolve (14 at most), 1 Initiative or 2 Death Threshold. Two buy 1 Toughness.",
+          f"- From {' and '.join(cfg['career'][name]['ability'])}: for each, one Expertise level and one Talent off its list, and a descriptor (TBE p.86).",
           f"- Talents: {r['talents']} from promotion (career lead: {lead})" + (f", {gap} from Adventuring or Miscellaneous." if gap else "."),
           "- Free for solo play: Enhanced Defense Solo, Solo Constitution, Lone Wanderer.",
           "- Expertise: one level for being Human, plus what background, Life Events and age give. Ex2 needs skill 40, Ex3 60, Ex4 80.",

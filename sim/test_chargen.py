@@ -53,7 +53,7 @@ class LifePath(unittest.TestCase):
         text = chargen.sheet(r, "Agent", CFG)
         for skill in (s for c in CFG["skills"].values() for s in c):
             self.assertIn(f"{skill} {r['skills'][skill]}", text)
-        for part in ("Death Threshold", "Expertise", "Personality Traits", "goal"):
+        for part in ("Death Threshold", "Expertise", "Personality Traits", "goal", "14 at most", "Charisma and Dexterity"):
             self.assertIn(part, text)
 
     def test_promotion_roll(self):

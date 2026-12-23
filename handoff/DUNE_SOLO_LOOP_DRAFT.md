@@ -68,14 +68,14 @@ Each turn is one move, run as one or two scenes.
 
 Resolve doesn't come back overnight. It comes back **in full when an act ends**, and **5 when you spend a move lying low**.
 
-Spending 2 a roll over ten audiences in a row, with 20 Resolve and one person after another who's Wary (`sim/resolve_pool.py`):
+Spending 2 a roll over ten audiences in a row, with 14 Resolve (the most at creation) and one person after another who's Wary (`sim/resolve_pool.py`):
 
-| | First audience | Third | Fifth | Tenth |
+| | First audience | Second | Third | Tenth |
 |---|---|---|---|---|
-| TBE, 3 back each night | 95% | 91% | 83% | 80% |
-| Once an act | 95% | 80% | 70% | 69% |
+| TBE, 3 back each night | 94% | 90% | 83% | 80% |
+| Once an act | 94% | 81% | 71% | 69% |
 
-So by the third you're choosing. Fatigue still clears overnight, as in TBE.
+So by the second you're choosing. Fatigue still clears overnight, as in TBE.
 
 ### Experience [TBE, p.121-124]
 
