@@ -1,7 +1,8 @@
 """Dune life path on TBE: check that every path spends the same budget.
 
-Rolls one-career characters through the term loop and spends their points down
-the career's focus list. Life Events, Expertise and Savvy are left out, so real
+Rolls characters who aim for one career through the term loop (enlist or be
+drafted, survive, get promoted, age, crisis) and spends their points down that
+career's focus list. A mishap forces a change of career. Life Events, Expertise and Savvy are left out, so real
 characters land slightly higher. Every value lives in sim/chargen.toml.
 
     python3 sim/chargen.py                          # writes sim/out/chargen/report.md
@@ -73,50 +74,93 @@ def base(career, cfg):
     return sk
 
 
-def term_points(sk, career, cfg):
-    """Spend one term. Returns (points used, a skill raised this term)."""
+def term_points(sk, job, aim, cfg):
+    """Spend one term: the job sets the categories, the aim sets the order. Returns (points used, a skill raised)."""
     k = cfg["keys"]
     before = dict(sk)
-    used = spend(sk, k["term_lead"], ordered(career["lead"], career, cfg), k["skill_cap"])
-    used += spend(sk, k["term_second"], ordered(career["second"], career, cfg), k["skill_cap"])
-    rest = [s for s in ordered(None, career, cfg)
-            if not any(s in cfg["skills"][c] for c in (career["lead"], career["second"]))]
+    used = spend(sk, k["term_lead"], ordered(job["lead"], aim, cfg), k["skill_cap"])
+    used += spend(sk, k["term_second"], ordered(job["second"], aim, cfg), k["skill_cap"])
+    rest = [s for s in ordered(None, aim, cfg)
+            if not any(s in cfg["skills"][c] for c in (job["lead"], job["second"]))]
     used += spend(sk, k["term_rest"], rest, k["skill_cap"])
     return used, max((s for s in sk if sk[s] > before[s]), key=lambda s: sk[s])
 
 
+def enlist(want, sk, cfg, rng):
+    """Try for a career. Returns (career you get, drafted?)."""
+    skill = cfg["career"][want]["enlist"]
+    if not skill or promotion(rng.randint(1, 100), sk[skill] + cfg["keys"]["enlist_mod"])[0]:
+        return want, False
+    return rng.choice(cfg["draft"]["table"]), True
+
+
+def muster(jobs, promos, cfg, rng):
+    """One benefit roll per term survived, plus some for promotions. Coin is capped, the rest is goods."""
+    k, m = cfg["keys"], cfg["muster"]
+    if not jobs:
+        return 0, []
+    rolls = len(jobs) + (k["muster_high"] if promos >= 3 else k["muster_low"] if promos else 0)
+    bonus = 1 if promos >= 3 else 0
+    n_coin = min(k["max_coin_rolls"], rolls // 2)
+    coin = sum(m["coin"][rng.randint(0, 5) + bonus] for _ in range(n_coin))
+    goods = [m[cfg["career"][rng.choice(jobs)]["muster"]][rng.randint(0, 5) + bonus] for _ in range(rolls - n_coin)]
+    return coin, goods
+
+
 def life(name, cfg, rng, log=None):
-    k, career = cfg["keys"], cfg["career"][name]
-    sk = base(career, cfg)
+    k, aim = cfg["keys"], cfg["career"][name]
+    sk = base(aim, cfg)
     age, terms, points, promos, patrons, rivals = k["start_age"], 0, 0, 0, 0, 0
+    say = log.append if log is not None else (lambda _: None)
+    want, job, drafted_first, left, served, mishaps = name, None, False, set(), [], []
     while True:
         terms += 1
-        used, tested = term_points(sk, career, cfg)
+        if job is None:
+            job, drafted = enlist(want, sk, cfg, rng)
+            drafted_first |= drafted and terms == 1
+            say(f"Term {terms}: " + (f"turned away from {want}, drafted as {job}." if drafted else f"becomes {job}."))
+        else:
+            say(f"Term {terms}: still {job}.")
+        career = cfg["career"][job]
+        used, tested = term_points(sk, career, aim, cfg)
         points += used
+        safe = max(career["survive"], key=lambda s: sk[s])
         roll = rng.randint(1, 100)
-        ok, doubles = promotion(roll, sk[tested])
-        promos += ok
-        patrons += ok and doubles
-        rivals += (not ok) and doubles
-        age += rng.randint(1, k["term_years_die"])
+        if promotion(roll, sk[safe] + k["survival_mod"])[0]:
+            served.append(job)
+            roll = rng.randint(1, 100)
+            ok, doubles = promotion(roll, sk[tested])
+            promos += ok
+            patrons += ok and doubles
+            rivals += (not ok) and doubles
+            age += rng.randint(1, k["term_years_die"])
+            say(f"  {tested} {sk[tested]}, rolled {roll:02d}: {'promoted' if ok else 'passed over'}"
+                f"{(', gains a patron' if ok else ', gains a rival') if doubles else ''}.")
+        else:
+            mishaps.append(rng.choice(cfg["mishap"]["table"]))
+            age += rng.randint(1, k["mishap_years_die"])
+            say(f"  Mishap ({safe} {sk[safe]} +{k['survival_mod']}, rolled {roll:02d}). {mishaps[-1]}. Leaves {job}.")
+            left.add(job)
+            open_jobs = [n for n, c in cfg["career"].items() if n not in left and not c.get("school")]
+            want, job = (name if name in open_jobs else rng.choice(open_jobs)), None
         crisis = rng.randint(1, k["crisis_die"])
-        if log is not None:
-            log.append(f"Term {terms}: age {age}. {tested} {sk[tested]}, rolled {roll:02d}: "
-                       f"{'promoted' if ok else 'passed over'}"
-                       f"{(', patron' if ok else ', rival') if doubles else ''}. Crisis die {crisis}.")
+        say(f"  Age {age}. Crisis die {crisis}{': it hits' if crisis < terms or terms >= k['max_terms'] else ''}.")
         if crisis < terms or terms >= k["max_terms"]:
             break
     b = band(age, terms, cfg)
     adj = cfg["age"][b]
     for _ in range(k["career_terms"] - terms):       # years not lived: same split, no roll
-        points += term_points(sk, career, cfg)[0]
+        points += term_points(sk, aim, aim, cfg)[0]
     paid = max(0, terms - k["career_terms"]) * (k["term_lead"] + k["term_second"] + k["term_rest"])
-    points += spend(sk, k["free_points"] - paid + adj["free"], ordered(None, career, cfg), k["skill_cap"])
-    points += spend(sk, adj["lore"], ordered("Lore", career, cfg), k["skill_cap"])
+    points += spend(sk, k["free_points"] - paid + adj["free"], ordered(None, aim, cfg), k["skill_cap"])
+    points += spend(sk, adj["lore"], ordered("Lore", aim, cfg), k["skill_cap"])
     sk["Endurance"] = max(0, min(k["skill_cap"], sk["Endurance"] + adj["endurance"]))
     talents = min(promos, k["talent_promotions"])
+    coin, goods = muster(served, promos, cfg, rng)
+    status = promos - talents + goods.count("+1 Status") - sum("-1 Status" in x for x in mishaps)
     return {"terms": terms, "age": age, "band": b, "points": points, "promos": promos, "talents": talents,
-            "status": promos - talents, "patrons": patrons, "rivals": rivals, "skills": sk}
+            "status": status, "patrons": patrons, "rivals": rivals, "skills": sk, "drafted": drafted_first,
+            "mishaps": mishaps, "coin": coin, "goods": goods}
 
 
 def crisis_odds(cfg):
@@ -132,7 +176,7 @@ def crisis_odds(cfg):
 def report(cfg, trials, rng):
     k = cfg["keys"]
     L = [f"# Life path check ({trials} lives per career)", "",
-         "One career for the whole life, points spent down a focus list. Life Events, Expertise and Savvy are not counted.",
+         "Each life aims for one career, and points follow that career's focus list. Entry gates, Life Events, Expertise and Savvy are not counted.",
          "", "## Length of life", "", "| terms | chance |", "|---|---|"]
     L += [f"| {t} | {p:.0%} |" for t, p in crisis_odds(cfg).items() if p]
     res = {n: [life(n, cfg, rng) for _ in range(trials)] for n in cfg["career"]}
@@ -146,12 +190,19 @@ def report(cfg, trials, rng):
     L += [f"| {b} | {sum(r['band'] == b for r in every) / len(every):.0%} | {', '.join(map(str, p))} |" for b, p in pts.items()]
     t = Counter(r["talents"] for r in every)
     L += ["", "## Promotions", "", "Talents earned: " + ", ".join(f"{i}: {t[i] / len(every):.0%}" for i in sorted(t))
-          + f". Mean extra Status {m(every, 'status'):.2f}, patrons {m(every, 'patrons'):.2f}, rivals {m(every, 'rivals'):.2f}.",
-          "", "## End skills by career (mean)", "",
-          f"| career | skills at {k['skill_cap']} | skills at 50+ | best Melee | Dodge | best Social |", "|---|---|---|---|---|---|"]
+          + f". Mean Status gained {m(every, 'status'):.2f}, patrons {m(every, 'patrons'):.2f}, rivals {m(every, 'rivals'):.2f}.",
+          "", "## Enlistment, survival, mustering out", "",
+          f"- Drafted at 18: {m(every, 'drafted'):.0%}. Among careers that roll to get in: "
+          f"{m([r for n, rs in res.items() if cfg['career'][n]['enlist'] for r in rs], 'drafted'):.0%}.",
+          f"- Lives with a mishap: {sum(bool(r['mishaps']) for r in every) / len(every):.0%}. "
+          f"Mean mishaps {sum(len(r['mishaps']) for r in every) / len(every):.2f}.",
+          f"- Mean coin {m(every, 'coin'):.0f}, mean goods {sum(len(r['goods']) for r in every) / len(every):.1f}. "
+          f"Lives that muster out with nothing: {sum(not r['goods'] and not r['coin'] for r in every) / len(every):.1%}.",
+          "", "## End skills by first-choice career (mean)", "",
+          f"| career | mishaps | skills at {k['skill_cap']} | skills at 50+ | best Melee | Dodge | best Social |", "|---|---|---|---|---|---|---|"]
     for n, rs in res.items():
         f = lambda g: sum(g(r["skills"]) for r in rs) / len(rs)
-        L.append(f"| {n} | {f(lambda s: sum(v >= k['skill_cap'] for v in s.values())):.1f} "
+        L.append(f"| {n} | {sum(len(r['mishaps']) for r in rs) / len(rs):.2f} | {f(lambda s: sum(v >= k['skill_cap'] for v in s.values())):.1f} "
                  f"| {f(lambda s: sum(v >= 50 for v in s.values())):.1f} "
                  f"| {f(lambda s: max(v for x, v in s.items() if x.startswith('Melee'))):.0f} | {f(lambda s: s['Dodge']):.0f} "
                  f"| {f(lambda s: max(s[x] for x in cfg['skills']['Social'])):.0f} |")
@@ -170,8 +221,9 @@ def main():
         log = []
         r = life(a.one, cfg, rng, log)
         print("\n".join(log))
-        print(f"{r['band'].title()}, {r['age']}. Talents {r['talents']}, extra Status {r['status']}, "
+        print(f"{r['band'].title()}, {r['age']}. Talents {r['talents']}, Status {r['status']:+d}, "
               f"patrons {r['patrons']}, rivals {r['rivals']}.")
+        print(f"Musters out with {r['coin']} coin; {'; '.join(r['goods']) or 'no goods'}.")
         print(", ".join(f"{s} {v}" for s, v in sorted(r["skills"].items(), key=lambda x: -x[1]) if v >= 40))
         return
     out = HERE / "out" / "chargen"

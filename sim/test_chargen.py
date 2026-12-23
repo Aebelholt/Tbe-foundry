@@ -50,6 +50,33 @@ class LifePath(unittest.TestCase):
         self.assertEqual(chargen.promotion(99, 100), (False, True))
         self.assertEqual(chargen.promotion(100, 100), (False, True))
 
+    def test_every_job_named_in_a_table_exists(self):
+        skills = {s for c in CFG["skills"].values() for s in c}
+        self.assertEqual(len(CFG["draft"]["table"]), 6)
+        self.assertLessEqual(set(CFG["draft"]["table"]), set(CFG["career"]))
+        for n, c in CFG["career"].items():
+            self.assertLessEqual(set(c["survive"]) | set(c["focus"]) | ({c["enlist"]} - {""}), skills, n)
+            self.assertEqual(len(CFG["muster"][c["muster"]]), 7)
+        self.assertEqual(len(CFG["muster"]["coin"]), 7)
+
+    def test_school_only_as_first_choice(self):
+        rng = random.Random(2)
+        for _ in range(300):
+            log = []
+            chargen.life("Soldier", CFG, rng, log)
+            self.assertFalse(any(x in line for line in log for x in ("Mentat", "Bene Gesserit", "Guild Agent")))
+
+    def test_soldier_is_never_turned_away(self):
+        rng, sk = random.Random(3), {}
+        self.assertTrue(all(chargen.enlist("Soldier", sk, CFG, rng) == ("Soldier", False) for _ in range(50)))
+
+    def test_muster(self):
+        rng = random.Random(4)
+        self.assertEqual(chargen.muster([], 0, CFG, rng), (0, []))
+        coin, goods = chargen.muster(["Soldier"] * 6, 4, CFG, rng)       # 6 terms + 2, three on coin
+        self.assertEqual(len(goods), 5)
+        self.assertGreaterEqual(coin, 3 * CFG["muster"]["coin"][1])
+
 
 if __name__ == "__main__":
     unittest.main()

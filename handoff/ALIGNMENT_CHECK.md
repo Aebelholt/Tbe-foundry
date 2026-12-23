@@ -33,7 +33,7 @@ Mark each line ✅ (agree), ✏️ (correct it) or ❌ (wrong).
 | Gear stats and shields | Only War's combat engine | Warfare and mass battle |
 | Poison, desert hazards, worms as Damaging hazards | Copyrighted book text in the repo | House or architect-level play |
 | Solo play with an LLM GM | | |
-| Character creation: TBE budget, T2K-style life path (`DUNE_CHARGEN_DRAFT.md`) | | |
+| Character and House creation: TBE budget, T2K and Traveller life path, rolled House history (`DUNE_CHARGEN_DRAFT.md`) | | |
 
 ## 3. Assumption ledger
 

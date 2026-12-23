@@ -29,10 +29,13 @@ Final sweep (`out/report.md`): TBE mean rounds to incapacitation are a median 1.
 - **CS sweep:** `run.cs_extra` adds further SL on top, for testing.
 - **Reference:** there is no reference engine yet, so read the results as slowdowns against an unshielded target.
 
-## Dune life path
+## Dune House and life path
+`python3 sim/house.py --type Minor --seed 4` rolls a House and its crisis. `--check` writes `out/house/report.md`. Tunables: `house.toml`.
+
 `python3 sim/chargen.py` reads `sim/chargen.toml`, rolls lives and checks that every path spends the same budget (`out/chargen/report.md`). `--one Smuggler --seed 7` prints a single life. Rules: `handoff/DUNE_CHARGEN_DRAFT.md`.
 
 ## Files
+- `house.py`, `house.toml`, `test_house.py`: House roller, tunables, checks
 - `chargen.py`, `chargen.toml`, `test_chargen.py`: life path roller, tunables, checks
 - `tbe.py`: TBE engine (d100, SL, crits, opposed cascade, two-die location, AP/Piercing, Wound Die + Toughness, impairment, Shock, DT)
 - `native.py`: native 4e ranged fire (base dice, ammo dice, armor modifier, penetration limit, ablation, hit capacity, crit tables)

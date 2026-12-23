@@ -1,0 +1,146 @@
+# House builder for Dune on TBE: every tunable for sim/house.py. Rules text: handoff/DUNE_CHARGEN_DRAFT.md.
+# Sources: A Song of Ice and Fire RPG ch.6 (seven resources, 7d6, founding age, event list),
+# Dune core p.86-88 (type, domains) and the Enemies section after p.95 (number, hatred, reason).
+# Event descriptions, Dune eras, type modifiers and crisis lines are our own.
+
+[keys]
+resource_dice = 7
+extra_d6 = 4              # the source gives each player one; solo you place all four
+extra_max_per_resource = 2
+
+[resources]
+names = ["Defense", "Influence", "Lands", "Law", "Population", "Power", "Wealth"]
+
+# mod = added to every resource. SIFRP puts a small minor house at 21-30 Influence, a great house at 51-60.
+[type.Nascent]
+mod = -10
+primary = 0
+secondary = 1
+enemies = []
+[type.Minor]
+mod = 0
+primary = 1
+secondary = 1
+enemies = ["House Minor"]
+[type.Major]
+mod = 10
+primary = 1
+secondary = 2
+enemies = ["House Major", "House Minor serving it"]
+[type.Great]
+mod = 20
+primary = 2
+secondary = 3
+enemies = ["Great House"]
+
+[domains]
+areas = ["Artistic", "Espionage", "Farming", "Industrial", "Kanly", "Military", "Political", "Religion", "Science"]
+kinds = ["Machinery", "Produce", "Expertise", "Workers", "Understanding"]
+
+# D6. events = 1D6 + bonus, at least 1. A Nascent House is always New.
+[[founding]]
+name = "Ancient, older than the Guild"
+bonus = 3
+[[founding]]
+name = "Very old, from the Guild's first centuries"
+bonus = 2
+[[founding]]
+name = "Old, no one living can date it"
+bonus = 1
+[[founding]]
+name = "Established, a few centuries"
+bonus = 0
+[[founding]]
+name = "Recent, about a century"
+bonus = -1
+[[founding]]
+name = "New, in living memory"
+bonus = -2
+
+[hatred]                  # D20, upper bound of each band
+bands = [[5, "Dislike"], [10, "Rival"], [15, "Loathing"], [20, "Kanly"]]
+[reason]
+bands = [[2, "Competition"], [4, "Slight"], [6, "Debt"], [8, "Ancient feud"], [10, "Morality"], [12, "Servitude"], [14, "Family ties"], [16, "Theft"], [18, "Jealousy"], [20, "No reason anyone recalls"]]
+
+# 3D6, 3 to 18, in this order. mods: N = add N D6 (negative = lose), in resource order.
+# good = the House gained. crisis = what it means when it is the last event.
+[[event]]
+name = "Ascent"
+mods = [0, 1, 1, 0, 0, 1, 0]
+good = true
+crisis = "A step up in rank is on the table, and someone just as entitled was passed over."
+[[event]]
+name = "Catastrophe"
+mods = [0, 0, -1, -1, -1, 0, -1]
+good = false
+crisis = "Blight, storm or plague. There isn't enough left for everyone the House promised to keep."
+[[event]]
+name = "Conquest"
+mods = [-1, 1, 1, -1, 1, 1, 0]
+good = true
+crisis = "The House holds a fief it took. The people living there want it back."
+[[event]]
+name = "Defeat"
+mods = [-1, -1, -1, 0, -1, -1, -1]
+good = false
+crisis = "The House lost, and the terms are being read aloud this week."
+[[event]]
+name = "Descent"
+mods = [0, -1, -1, 0, 0, -1, -1]
+good = false
+crisis = "The accounts are empty. A creditor will save the House, for a price it can see coming."
+[[event]]
+name = "Doom"
+mods = [-2, -2, -2, -2, -2, -2, -2]
+good = false
+crisis = "The House falls. What survives is whoever got out, and what they carried."
+[[event]]
+name = "Favor"
+mods = [0, 1, 0, 0, 0, 1, 1]
+good = true
+crisis = "Someone far above has singled the House out. The first favor is now being called in."
+[[event]]
+name = "Glory"
+mods = [1, 1, 0, 1, 0, 1, 0]
+good = true
+crisis = "One person made the House's name. That person has just died, vanished or changed sides."
+[[event]]
+name = "Infrastructure"
+mods = []                 # two different resources, +1D6 each
+good = true
+crisis = "The House built something others need. They would rather own it than rent it."
+[[event]]
+name = "Invasion or revolt"
+mods = [-1, 0, -1, -2, -1, 0, 0]
+good = false
+crisis = "Armed people are in the House's halls, and some of them used to work there."
+[[event]]
+name = "Madness"
+mods = []                 # every resource: +6, then -2D6
+good = false
+crisis = "The head of the House gives orders that can't be right, and is sometimes right."
+[[event]]
+name = "Scandal"
+mods = [0, -1, -1, 0, 0, -1, 0]
+good = false
+crisis = "It came out. Half of it is true."
+[[event]]
+name = "Treachery"
+mods = [0, -1, 0, -1, 0, 1, 0]
+good = false
+crisis = "Someone inside opened the door. They had a reason."
+[[event]]
+name = "Victory"
+mods = [1, 1, 0, 0, -1, 1, 0]
+good = true
+crisis = "The House won, and now has to hold what it won with fewer people."
+[[event]]
+name = "Villain"
+mods = [0, -1, 0, 1, -1, 1, 0]
+good = false
+crisis = "One of the family did something unforgivable, and it worked."
+[[event]]
+name = "Windfall"
+mods = [1, 2, 1, 1, 1, 2, 2]
+good = true
+crisis = "Sudden wealth, a find or a match. Everyone now has a claim on it."

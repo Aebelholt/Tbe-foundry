@@ -1,9 +1,10 @@
 # Dune life path on TBE: every tunable for sim/chargen.py.
 # Rules text: handoff/DUNE_CHARGEN_DRAFT.md. Skill names are TBE's; the draft lists the Dune renames.
-# Sources: TBE core p.78-108 (budget, backgrounds, age bands), T2K Player's Manual p.30-38 (term loop).
+# Sources: TBE core p.78-108 (budget, backgrounds, age bands), T2K Player's Manual p.30-38 (term loop, crisis),
+# Traveller Book 1 p.9-14 (enlistment, draft, survival, mustering out). Targets and tables here are our own.
 
 [run]
-trials = 4000
+trials = 2000
 seed = 10191
 
 [keys]
@@ -18,6 +19,26 @@ max_terms = 6             # terms 5 and 6 are paid from free_points
 crisis_die = 8            # crisis when the die rolls LOWER than terms completed
 talent_promotions = 2     # first N promotions give a Talent, later ones Status
 skill_cap = 70
+enlist_mod = 20           # TBE Simple: roll the career's enlist skill to get in
+survival_mod = 20         # TBE Simple: roll the better of the career's two survival skills
+mishap_years_die = 3      # a term cut short
+max_coin_rolls = 3        # Traveller's cap on the cash table
+muster_low = 1            # extra benefit rolls with 1-2 promotions
+muster_high = 2           # extra benefit rolls with 3+ promotions (also +1 on the goods die)
+
+[draft]                   # D6 when enlistment fails: where the House puts you
+table = ["Soldier", "Soldier", "Artisan", "Factor", "Courtier", "Smuggler"]
+
+[mishap]                  # D6 on a failed survival roll
+table = ["Old wound", "Blamed: -1 Status", "Enemy made: gain an Adversary", "In debt: a Patron owns the favour",
+         "Someone died for you", "You saw something: a secret about your House"]
+
+[muster]                  # goods D6 (+1 with 3+ promotions), by the career's table; coin D6, same bonus
+coin = [5, 10, 20, 40, 60, 100, 150]
+war = ["Passage off-world", "Body armor", "A fine blade", "Semi-shield", "Personal shield", "A loyal comrade", "+1 Status"]
+road = ["Passage off-world", "Stillsuit or survival kit", "Maula pistol", "A safe house", "A contact in every port", "Share in a hauler, with debts", "An ornithopter, with debts"]
+court = ["Passage off-world", "Court dress and letters", "A hidden blade", "An invitation that still stands", "Someone's secret", "+1 Status", "A retainer"]
+bench = ["Passage off-world", "Fine tools", "A small library", "A workshop or a room of your own", "A debt owed to you", "+1 Status", "A CHOAM share, a sliver"]
 
 [age]                     # TBE Young / Adult / Old, by age at the crisis
 young_max = 25
@@ -59,86 +80,131 @@ plus20 = ["Sail/Boat", "Naturewise"]
 plus10 = ["Athletics", "Endurance", "Perception", "Survival", "Track", "Common Lore", "Craft: Practical", "Divinity", "Heal"]
 picks = [[10, 2, "Combat"], [10, 1, "Social"]]
 
-# Careers. focus = the order the script spends points in (a test habit, not a rule).
+# Careers. enlist = "" means you always get in. school = faction career, first term only. focus = the order the script spends points in (a test habit, not a rule).
 [career.Soldier]
+enlist = ""
+survive = ["Dodge", "Endurance"]
+muster = "war"
 lead = "Combat"
 second = "Adventuring"
 ability = ["Dexterity", "Constitution"]
 background = "rural"
 focus = ["Melee: Light", "Dodge", "Missile", "Endurance", "Perception", "Athletics", "Intimidate", "Insight", "Heal", "Common Lore"]
 [career.Swordmaster]
+enlist = "Melee: Light"
+survive = ["Melee: Light", "Dodge"]
+muster = "war"
 lead = "Combat"
 second = "Social"
 ability = ["Dexterity", "Strength"]
 background = "urban"
 focus = ["Melee: Light", "Dodge", "Melee: Medium", "Insight", "Intimidate", "Protocol", "Perception", "Athletics", "Common Lore", "Heal"]
 [career.Assassin]
+enlist = "Stealth"
+survive = ["Stealth", "Dodge"]
+muster = "war"
 lead = "Adventuring"
 second = "Combat"
 ability = ["Dexterity", "Wisdom"]
 background = "urban"
 focus = ["Stealth", "Melee: Light", "Dodge", "Perception", "Locks & Traps", "Deceive", "Insight", "Streetwise", "Heal"]
 [career.Smuggler]
+enlist = "Streetwise"
+survive = ["Sail/Boat", "Stealth"]
+muster = "road"
 lead = "Adventuring"
 second = "Social"
 ability = ["Dexterity", "Charisma"]
 background = "wanderer"
 focus = ["Sail/Boat", "Stealth", "Deceive", "Persuade", "Melee: Light", "Dodge", "Perception", "Streetwise", "Commerce"]
 [career."Desert Guide"]
+enlist = "Survival"
+survive = ["Survival", "Endurance"]
+muster = "road"
 lead = "Adventuring"
 second = "Lore"
 ability = ["Constitution", "Wisdom"]
 background = "barbarian"
 focus = ["Survival", "Melee: Light", "Endurance", "Naturewise", "Stealth", "Dodge", "Track", "Insight", "Common Lore"]
 [career.Agent]
+enlist = "Deceive"
+survive = ["Deceive", "Stealth"]
+muster = "court"
 lead = "Social"
 second = "Adventuring"
 ability = ["Charisma", "Dexterity"]
 background = "urban"
 focus = ["Deceive", "Stealth", "Insight", "Persuade", "Perception", "Melee: Light", "Dodge", "Streetwise", "Common Lore"]
 [career.Courtier]
+enlist = "Protocol"
+survive = ["Protocol", "Insight"]
+muster = "court"
 lead = "Social"
 second = "Lore"
 ability = ["Charisma", "Intelligence"]
 background = "urban"
 focus = ["Protocol", "Insight", "Persuade", "Common Lore", "Wit", "Melee: Light", "Dodge", "Perception", "Willpower", "Commerce"]
 [career.Troubadour]
+enlist = "Perform"
+survive = ["Perform", "Wit"]
+muster = "court"
 lead = "Social"
 second = "Lore"
 ability = ["Charisma", "Wisdom"]
 background = "wanderer"
 focus = ["Perform", "Insight", "Inspire", "Ancient Lore", "Wit", "Melee: Light", "Dodge", "Perception", "Streetwise"]
 [career."Guild Agent"]
+enlist = ""
+survive = ["Protocol", "Commerce"]
+muster = "road"
+school = true
 lead = "Social"
 second = "Lore"
 ability = ["Intelligence", "Charisma"]
 background = "wanderer"
 focus = ["Protocol", "Commerce", "Insight", "Persuade", "Common Lore", "Perception", "Sail/Boat", "Dodge", "Melee: Light"]
 [career.Factor]
+enlist = "Commerce"
+survive = ["Commerce", "Insight"]
+muster = "bench"
 lead = "Lore"
 second = "Social"
 ability = ["Intelligence", "Charisma"]
 background = "urban"
 focus = ["Commerce", "Persuade", "Insight", "Common Lore", "Protocol", "Streetwise", "Dodge", "Melee: Light", "Perception", "Willpower"]
 [career.Artisan]
+enlist = "Craft: Practical"
+survive = ["Craft: Practical", "Endurance"]
+muster = "bench"
 lead = "Lore"
 second = "Adventuring"
 ability = ["Intelligence", "Constitution"]
 background = "urban"
 focus = ["Craft: Practical", "Arcana", "Perception", "Commerce", "Locks & Traps", "Insight", "Persuade", "Dodge", "Melee: Light"]
 [career.Physician]
+enlist = "Heal"
+survive = ["Heal", "Willpower"]
+muster = "bench"
 lead = "Lore"
 second = "Social"
 ability = ["Wisdom", "Intelligence"]
 background = "urban"
 focus = ["Heal", "Insight", "Naturewise", "Persuade", "Common Lore", "Protocol", "Perception", "Willpower", "Dodge", "Melee: Light"]
 [career.Mentat]
+enlist = ""
+survive = ["Willpower", "Perception"]
+muster = "bench"
+school = true
 lead = "Lore"
 second = "Adventuring"
 ability = ["Intelligence", "Wisdom"]
 background = "urban"
 focus = ["Common Lore", "Perception", "Insight", "Ancient Lore", "Willpower", "Commerce", "Protocol", "Dodge", "Melee: Light"]
 [career."Bene Gesserit"]
+enlist = ""
+survive = ["Willpower", "Insight"]
+muster = "court"
+school = true
 lead = "Social"
 second = "Adventuring"
 ability = ["Wisdom", "Charisma"]
