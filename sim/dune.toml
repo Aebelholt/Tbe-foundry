@@ -14,10 +14,11 @@ skills = [30, 50, 70]          # attacker skill %; defender mirrors unless [defe
 weapons = ["bodkin", "kindjal", "rapier", "broadsword", "longsword_2h", "lasgun"]
 targets = ["none", "mail", "medium_shield", "holtzman_semi", "holtzman_full"]
 baseline_target = "none"       # shield_slowdown = mean rounds vs this target
-cs_extra = [0, 1, 2]           # sweep: SL added to every weapon's Circumvent Shield cost
+cs_extra = [0]                 # sweep: SL added to every weapon's CS cost (on top of the surcharge), e.g. [0, 1]
 out_dir = "sim/out/dune"
 
 [keys]
+holtzman_cs_surcharge = 1      # Circumvent Shield vs a Holtzman field costs weapon CS + this (designer ruling)
 firearm_bonus = 20             # PROVISIONAL: calibrated vs T2K 4e, not vs Dune/Only War
 damage_mult = 3
 armor_mult = 3

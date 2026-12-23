@@ -41,7 +41,7 @@ Sources:
 | Rule | TBE mechanic |
 |---|---|
 | Full shield vs ranged | The attack does no damage, even with Circumvent Shield. No roll is needed. **Built.** |
-| Full shield vs melee | **Circumvent Shield, as written in TBE**: a weapon maneuver, gated on rolled SL, costing the weapon's `CS` column (dagger, shortsword and rapier 2, broadsword 3, longsword 4-5). It is the slow blade. Without it, a melee hit does no damage. **Built in the simulator** (§4). |
+| Full shield vs melee | **Circumvent Shield, as written in TBE**: a weapon maneuver, gated on rolled SL, costing the weapon's `CS` column **+1 against a Holtzman field** (dagger, shortsword and rapier 3, broadsword 4, longsword 5-6). It is the slow blade. Without it, a melee hit does no damage. Ordinary TBE shields keep the CS cost as written. **Built in the simulator** (§4). |
 | Slow Blade talent | Lowers the Circumvent Shield cost, or lets a crit grant it free. **Open.** |
 | Semi-shield | The wearer declares the covered locations (Body plus one side, per DC). Hits there count as a full shield. Attackers reach the gaps with Choose Location or a lucky roll, which uses TBE's two-die hit location directly. **Built** (simulated as Body, L Arm and L Leg). |
 | Shield plus armor | Allowed, but the wearer takes TBE's own armor penalties. **Open.** |
@@ -106,6 +106,6 @@ Items are listed in DC asset order. Every TBE stat is provisional (`?` = open).
 1. Do slow-pellet stunners pass shields? (Dune lore suggests yes, but DC's listing doesn't say.)
 2. ~~Slow Strike as maneuver or threshold~~ Settled: it is TBE's own Circumvent Shield maneuver.
 3. ~~TBE parry~~ Settled: an opposed roll with Melee or Dodge skill.
-5. Should the Holtzman field add a CS surcharge on top of the weapon's cost? The CS+0/+1/+2 sweep is in the report.
+5. ~~Holtzman CS surcharge~~ Settled: +1 (`keys.holtzman_cs_surcharge`). Light blades are 1.2-1.4x slower against a full shield, broadsword 1.45-1.9x, two-handed longsword 1.7-2.5x.
 6. What does the rapier's Defensive trait do? It isn't modelled yet.
 4. Shield plus armor: allow it with a penalty, or forbid it?

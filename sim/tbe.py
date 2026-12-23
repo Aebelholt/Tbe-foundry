@@ -148,6 +148,12 @@ def effective_ap(target, loc, weapon, keys, pierce_maneuver, rules):
     return max(0, worn - pierce)   # Piercing only bypasses worn armor
 
 
+def circumvent_cost(target, weapon, keys):
+    """Circumvent Shield SL: the weapon's CS, plus keys.holtzman_cs_surcharge
+    when the target wears a Holtzman field."""
+    return weapon["cs_cost"] + (keys.get("holtzman_cs_surcharge", 0) if target.holtzman else 0)
+
+
 def hit_wp(target, loc, weapon, dos, pierce, circumvent, keys, rules):
     """WP one hit deals at loc, with shields. Holtzman: ranged never harms a
     covered location; melee harms it only with Circumvent Shield."""
@@ -241,7 +247,7 @@ def choose_maneuvers(rolled_loc, atk, dos, target, weapon, cfg):
         options.append("pa")
     shielded = target.shield_ap > 0 or bool(target.holtzman)
     if (tac.get("use_circumvent_shield", True) and shielded and weapon.get("cs_cost") is not None
-            and atk.sl >= weapon["cs_cost"]):
+            and atk.sl >= circumvent_cost(target, weapon, keys)):
         options.append("cs")
 
     pref = tac["location_preference"]

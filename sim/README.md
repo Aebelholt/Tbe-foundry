@@ -25,7 +25,8 @@ Final sweep (`out/report.md`): TBE mean rounds to incapacitation are a median 1.
 - **Shields:**
   - TBE shield AP applies to every attack, Piercing never reduces it, and Circumvent Shield (the weapon's CS cost) bypasses it.
   - A Holtzman field covers the listed locations. Ranged attacks never harm them, and melee harms them only with Circumvent Shield.
-- **CS sweep:** `run.cs_extra` adds SL to every weapon's CS cost.
+- **Holtzman surcharge:** against a Holtzman field, Circumvent Shield costs the weapon's CS + `keys.holtzman_cs_surcharge` (1). Ordinary TBE shields pay the CS cost as written.
+- **CS sweep:** `run.cs_extra` adds further SL on top, for testing.
 - **Reference:** there is no reference engine yet, so read the results as slowdowns against an unshielded target.
 
 ## Files

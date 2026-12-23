@@ -242,11 +242,17 @@ class Shields(unittest.TestCase):
     def test_circumvent_offered_at_weapon_cs_cost(self):
         t = tbe.Target(0, 20, 30, {}, holtzman=tuple(tbe.LOCATIONS))
         cfg = copy.deepcopy(self.DUNE)
-        knife = self.w("kindjal")                          # CS 2
+        knife = self.w("kindjal")                          # CS 2, +1 vs Holtzman = 3
         roll = lambda r, sk: tbe.resolve(r, sk, cfg["tbe"])
-        self.assertEqual(tbe.choose_maneuvers("Body", roll(15, 50), 0, t, knife, cfg)[2], False)  # 1 SL
-        self.assertEqual(tbe.choose_maneuvers("Body", roll(25, 50), 0, t, knife, cfg)[2], True)   # 2 SL
-        self.assertEqual(tbe.choose_maneuvers("Body", roll(25, 50), 0, t, self.w("kindjal", 1), cfg)[2], False)
+        self.assertEqual(tbe.choose_maneuvers("Body", roll(25, 50), 0, t, knife, cfg)[2], False)  # 2 SL
+        self.assertEqual(tbe.choose_maneuvers("Body", roll(35, 50), 0, t, knife, cfg)[2], True)   # 3 SL
+        self.assertEqual(tbe.choose_maneuvers("Body", roll(35, 50), 0, t, self.w("kindjal", 1), cfg)[2], False)
+
+    def test_holtzman_surcharge_only(self):
+        k, knife = self.DUNE["keys"], self.w("kindjal")
+        self.assertEqual(k["holtzman_cs_surcharge"], 1)
+        self.assertEqual(tbe.circumvent_cost(tbe.Target(0, 20, 30, {}, holtzman=("Body",)), knife, k), 3)
+        self.assertEqual(tbe.circumvent_cost(tbe.Target(0, 20, 30, {}, shield_ap=4), knife, k), 2)
 
     def test_dune_smoke(self):
         import dune

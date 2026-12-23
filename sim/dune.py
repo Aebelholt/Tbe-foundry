@@ -67,7 +67,7 @@ def sweep(cfg):
                     res = [fight(w, skill, tn, cfg, rng) for _ in range(R["trials"])]
                     row = run.summarise(res, R["trials"], R["incap_by_round"],
                                         {"cs_extra": extra, "weapon": wn, "target": tn, "skill": skill,
-                                         "cs_cost": w["cs_cost"]})
+                                         "cs_cost": tbe.circumvent_cost(target(tn, cfg), w, cfg["keys"])})
                     hits = sum(r["hit"] for _, log, _ in res for r in log)
                     row["shield_blocked"] = (sum(r.get("shield_blocked", False) for _, log, _ in res for r in log)
                                              / hits if hits else 0.0)
@@ -104,13 +104,14 @@ def report(rows, cfg, path):
          ""]
     for extra in R["cs_extra"]:
         sub = [r for r in rows if r["cs_extra"] == extra]
-        L += [f"## Circumvent Shield cost: weapon CS + {extra}", "",
+        L += [f"## Circumvent Shield cost: weapon CS + {extra} (Holtzman: + {cfg['keys']['holtzman_cs_surcharge']} more)", "",
               "| " + " | ".join(cols) + " |", "|" + "---|" * len(cols)]
         for r in sub:
             L.append("| " + " | ".join(fmt(c, r.get(c)) for c in cols) + " |")
         L.append("")
-    L += ["## Holtzman full shield, slowdown by CS cost", "",
-          "| weapon | skill | " + " | ".join(f"CS+{e}" for e in R["cs_extra"]) + " |",
+    sur = cfg["keys"]["holtzman_cs_surcharge"]
+    L += [f"## Holtzman full shield, slowdown (Circumvent Shield = weapon CS + {sur} surcharge + sweep)", "",
+          "| weapon | skill | " + " | ".join(f"CS+{e + sur}" for e in R["cs_extra"]) + " |",
           "|---|---|" + "---|" * len(R["cs_extra"])]
     for wn in R["weapons"]:
         for skill in R["skills"]:
