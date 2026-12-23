@@ -56,7 +56,8 @@ ferocity = 4
 
 # unbalance: 1 SL, foe's next roll -20 (p.163), used when a hit can't wound
 # yield: Ferocity test on impairment or half DT (p.440), and Compel Surrender (p.165). NPC only.
-# press: attack bonus for both per round in a row without a wound, up to press_cap [NEW]
+# press: attack bonus for both per round in a row without a wound, up to press_cap [NEW].
+# press_below limits it to duels where both skills are under that number.
 # surcharge: Circumvent Shield cost added by a Holtzman field (settled at 1)
 [option.bare]
 unbalance = false
@@ -84,6 +85,12 @@ yield = true
 press = 0
 surcharge = 1
 pc_resolve = true
+[option.adopted]               # designer ruling: book, plus pressing when both skills are under press_below
+unbalance = true
+yield = true
+press = 10
+press_below = 40
+surcharge = 1
 [option.book_press]
 unbalance = true
 yield = true

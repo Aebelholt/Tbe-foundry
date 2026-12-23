@@ -162,7 +162,7 @@ Median rounds, with the share done by round 30 if under 98%:
 
 - **Yielding** is TBE as written: a Ferocity test (p.440) when a location is Impaired or half the Death Threshold is gone, and Compel Surrender (p.165). It ends 42% of 50 v 50 duels. The last three columns also use Unbalance.
 - **Unbalance** (p.163) doesn't shorten duels. The -20 often lands on the foe's next attack, so it protects you.
-- **Pressing** [NEW, not adopted]: +10 to both attacks for each round in a row without a wound, up to +30.
+- **Pressing** [NEW, adopted]: only when both fighters are under 40. Each round in a row without a wound gives both +10 to attack, up to +30. A wound resets it. The table shows it everywhere for comparison. In play, the 30 v 50 row and below use the yielding column.
 - **30 v 30 is rare.** TBE's weakest enemies have 35 (p.437).
 
 **Losing** means dropping in Shock. At 70 v 65 you lose 33% of duels, or 15% if you hold back 3 Resolve to avoid Shock once. Going down isn't always dying, so decide what a winner does with you.

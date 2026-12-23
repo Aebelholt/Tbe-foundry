@@ -75,9 +75,10 @@ def duel_once(match, opt, w, duel, cfg, rng):
     pc = Fighter(match["pc"], dune.target(tn, cfg))
     pc.t.resolve_vs_shock = opt.get("pc_resolve", False)
     npc = Fighter(match["npc"], dune.target(tn, cfg), match["ferocity"])
+    step = opt["press"] if max(match["pc"], match["npc"]) < opt.get("press_below", 1000) else 0
     quiet = 0
     for rnd in range(1, duel["run"]["max_rounds"] + 1):
-        press = min(duel["keys"]["press_cap"], opt["press"] * quiet)
+        press = min(duel["keys"]["press_cap"], step * quiet)
         order = [(pc, npc, "pc"), (npc, pc, "npc")]
         if rng.random() < 0.5:
             order.reverse()

@@ -62,6 +62,16 @@ class Duel(unittest.TestCase):
         d.big_wound = True
         self.assertNotEqual(strike(a, d, "book", 31, 90, 10)[0], "yield")
 
+    def test_pressing_only_when_both_are_under_40(self):
+        w = dune.weapon("kindjal", CFG, 0)
+
+        def lives(pc, npc, opt):
+            rng, m = random.Random(1), {"pc": pc, "npc": npc, "ferocity": 1}
+            return [duel.duel_once(m, D["option"][opt], w, D, CFG, rng) for _ in range(200)]
+        self.assertEqual(lives(39, 39, "adopted"), lives(39, 39, "book_press"))
+        for pc, npc in ((40, 35), (35, 40), (50, 50)):
+            self.assertEqual(lives(pc, npc, "adopted"), lives(pc, npc, "book"))
+
     def test_even_fight_is_even(self):
         rng, w = random.Random(1), dune.weapon("kindjal", CFG, 0)
         m = {"pc": 50, "npc": 50, "ferocity": 2}
