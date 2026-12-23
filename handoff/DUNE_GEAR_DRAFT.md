@@ -5,7 +5,7 @@ Each item has three layers:
 - **Reference stats** (Only War Core Rulebook): the nearest 40k equivalent's numbers.
 - **TBE stats**: provisional. §3 is the play list. §4 shows what the simulator says about it.
 
-**New in v0.2** (all [NEW], my rulings to accept or change): stunner, poison, shield over armor, pulse-sword, crysknife, hazards, prices.
+**New in v0.2** (all [NEW], my rulings to accept or change): stunner, poison, pulse-sword, crysknife, hazards, prices.
 
 Sources:
 - **Dune core (DC):** p.23 (lasguns, shields and the Great Convention), p.167-175 (conflict, defensive assets, dueling, skirmish), p.193-196 (asset listings), Slow Blade talent.
@@ -46,7 +46,7 @@ Sources:
 | Full shield vs melee | **Circumvent Shield, as written in TBE**: a weapon maneuver, gated on rolled SL, costing the weapon's `CS` column **+1 against a Holtzman field** (dagger, shortsword and rapier 3, broadsword 4, longsword 5-6). It is the slow blade. Without it, a melee hit does no damage. Ordinary TBE shields keep the CS cost as written. **Built in the simulator** (§4). |
 | Slow Blade talent | TBE's Shield Maneuver: Circumvent Shield costs 1 less SL with one Combat skill. |
 | Semi-shield | The wearer declares the covered locations (Body plus one side, per DC). Hits there count as a full shield. Attackers reach the gaps with Choose Location or a lucky roll, which uses TBE's two-die hit location directly. **Built** (simulated as Body, L Arm and L Leg). |
-| Shield plus armor | **The slow blade finds the gap.** A hit that circumvents a Holtzman field ignores worn armor. Armor under a shield still costs its penalties, so few bother. Switch: `keys.slow_blade_finds_gap`. |
+| Shield plus armor | **The slow blade finds the gap.** A hit that circumvents a Holtzman field ignores worn armor. Armor under a shield still costs its penalties, so few bother. **Settled.** Switch: `keys.slow_blade_finds_gap`. |
 | Shield on open sand [NEW] | Roll D6 each round it is on. On a 1, a worm is coming. |
 | Shielded wearer firing | Not allowed |
 

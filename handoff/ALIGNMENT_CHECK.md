@@ -41,6 +41,7 @@ Mark each line ✅ (agree), ✏️ (correct it) or ❌ (wrong).
 - TBE is the engine.
 - Slow Strike is TBE's Circumvent Shield maneuver.
 - Holtzman shields add a +1 surcharge.
+- A blade that circumvents a Holtzman field ignores worn armor.
 - Parry is a Melee or Dodge roll, and the defender's SL reduce the DoS.
 - Stepped DoS against armor (from T2K).
 
@@ -57,7 +58,6 @@ Mark each line ✅ (agree), ✏️ (correct it) or ❌ (wrong).
 | A7 | One attack per round. Initiative, Move and Charge aren't modelled. | `dune.py` |
 | A8 | A fight ends at Shock or death | `dune.toml` |
 | A9 | DT 20, Toughness 0 (TBE starting human) | `dune.toml` |
-| A11 | A blade that circumvents a Holtzman field ignores worn armor | `dune.toml`, gear draft |
 | A12 | Stunner pellets can circumvent a Holtzman field | `dune.toml`, gear draft |
 | A13 | Faction talent mechanics | `DUNE_TALENTS_DRAFT.md` |
 | A10 | Dune canon wins any conflict with a TBE or Only War number | gear draft |

@@ -19,7 +19,7 @@ out_dir = "sim/out/dune"
 
 [keys]
 holtzman_cs_surcharge = 1      # Circumvent Shield vs a Holtzman field costs weapon CS + this (designer ruling)
-slow_blade_finds_gap = true    # PROPOSED: a hit that circumvents a Holtzman field ignores worn armor
+slow_blade_finds_gap = true    # designer ruling: a hit that circumvents a Holtzman field ignores worn armor
 firearm_bonus = 20             # PROVISIONAL: calibrated vs T2K 4e, not vs Dune/Only War
 damage_mult = 3
 armor_mult = 3
