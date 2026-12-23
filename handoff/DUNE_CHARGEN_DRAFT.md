@@ -34,7 +34,7 @@ Every number is tunable: `sim/house.toml` and `sim/chargen.toml`.
 | 5 | Conquest (gain) | The House holds a fief it took. The people living there want it back. |
 | 6 | Defeat | The House lost, and the terms are being read aloud this week. |
 | 7 | Descent | The accounts are empty. A creditor will save the House, for a price it can see coming. |
-| 8 | Doom | The House falls. What survives is whoever got out, and what they carried. |
+| 8 | Doom | The House falls. What survives is whoever got out, and what they carried. See `DUNE_HOUSE_PLAY_DRAFT.md` §4. |
 | 9 | Favor (gain) | Someone far above has singled the House out. The first favor is now being called in. |
 | 10 | Glory (gain) | One person made the House's name. That person has just died, vanished or changed sides. |
 | 11 | Infrastructure (gain) | The House built something others need. They would rather own it than rent it. |
@@ -208,6 +208,7 @@ Roll D6, +1 with three or more promotions. Use the column of any career you surv
 | 7 | +1 Status | An ornithopter, with debts | A retainer | A CHOAM share, a sliver | 150 |
 
 - **War:** Soldier, Swordmaster, Assassin. **Road:** Smuggler, Desert Guide, Guild Agent. **Court:** Agent, Courtier, Troubadour, Bene Gesserit. **Bench:** Factor, Artisan, Physician, Mentat.
+- **Someone's secret** is a Fact. Rolled twice, it's a Proof about one person.
 - **Repeats:** trade up in quality, or clear part of the debt on a craft.
 - **Craft** stay in-system. Only the Guild crosses between stars.
 - **Coin** replaces TBE's career silver, one for one.

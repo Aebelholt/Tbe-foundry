@@ -43,6 +43,18 @@ class LifePath(unittest.TestCase):
         self.assertAlmostEqual(odds[2], 1 / 8)
         self.assertAlmostEqual(sum(odds.values()), 1)
 
+    def test_secrets_are_graded(self):
+        s = "Someone's secret"
+        self.assertEqual(chargen.tidy([s]), ["someone's secret, Fact (3)"])
+        self.assertEqual(chargen.tidy([s, "Fine tools", s]), ["Fine tools", "someone's secret, Proof (5)"])
+
+    def test_sheet_is_complete(self):
+        r = chargen.life("Agent", CFG, random.Random(3))
+        text = chargen.sheet(r, "Agent", CFG)
+        for skill in (s for c in CFG["skills"].values() for s in c):
+            self.assertIn(f"{skill} {r['skills'][skill]}", text)
+        self.assertIn("Death Threshold", text)
+
     def test_promotion_roll(self):
         self.assertEqual(chargen.promotion(3, 1), (True, False))
         self.assertEqual(chargen.promotion(33, 50), (True, True))

@@ -163,6 +163,30 @@ def life(name, cfg, rng, log=None):
             "mishaps": mishaps, "coin": coin, "goods": goods}
 
 
+def tidy(goods):
+    """Mustered-out secrets get a grade: one is a Fact, two or more trade up to Proof."""
+    n = goods.count("Someone's secret")
+    rest = [g for g in goods if g not in ("Someone's secret", "+1 Status")]
+    return rest + (["someone's secret, Proof (5)" if n > 1 else "someone's secret, Fact (3)"] if n else [])
+
+
+def sheet(r, name, cfg):
+    """The finished sheet: what is set, every skill, and what is still yours to choose."""
+    dt = 20 + cfg["age"][r["band"]]["dt"]
+    L = [f"{r['band'].title()}, {r['age']}. Status {max(0, r['status']):d}, patrons {r['patrons']}, rivals {r['rivals']}.",
+         f"Musters out with {r['coin']} coin; {'; '.join(tidy(r['goods'])) or 'no goods'}.", "",
+         f"Max Resolve 10, Initiative +10, Toughness 0, Death Threshold {dt}, Lethality Level {-(-dt // 3)}."]
+    for c in CATS:
+        L.append(f"{c}: " + ", ".join(f"{s} {r['skills'][s]}" for s in sorted(cfg["skills"][c], key=lambda s: -r["skills"][s])))
+    lead, gap = cfg["career"][name]["lead"], cfg["keys"]["talent_promotions"] - r["talents"]
+    L += ["", "Yours to choose:",
+          "- 5 Attribute points. Each buys 2 Resolve, 1 Initiative or 2 Death Threshold. Two buy 1 Toughness.",
+          f"- Talents: {r['talents']} from promotion (career lead: {lead})" + (f", {gap} from Adventuring or Miscellaneous." if gap else "."),
+          "- Free for solo play: Enhanced Defense Solo, Solo Constitution, Lone Wanderer.",
+          "- Expertise, Savvy and Life Events, by the book."]
+    return "\n".join(L)
+
+
 def crisis_odds(cfg):
     """Exact chance that a life ends after each number of terms."""
     k, alive, out = cfg["keys"], 1.0, {}
@@ -221,10 +245,7 @@ def main():
         log = []
         r = life(a.one, cfg, rng, log)
         print("\n".join(log))
-        print(f"{r['band'].title()}, {r['age']}. Talents {r['talents']}, Status {r['status']:+d}, "
-              f"patrons {r['patrons']}, rivals {r['rivals']}.")
-        print(f"Musters out with {r['coin']} coin; {'; '.join(r['goods']) or 'no goods'}.")
-        print(", ".join(f"{s} {v}" for s, v in sorted(r["skills"].items(), key=lambda x: -x[1]) if v >= 40))
+        print("\n" + sheet(r, a.one, cfg))
         return
     out = HERE / "out" / "chargen"
     out.mkdir(parents=True, exist_ok=True)

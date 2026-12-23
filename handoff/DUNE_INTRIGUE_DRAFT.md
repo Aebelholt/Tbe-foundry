@@ -38,6 +38,15 @@ A secret does one of these at a time:
 - **Publish.** It's spent, for a head start in a contest: Rumor 1 SL, Fact 3, Proof 4. The one it ruins becomes an Adversary.
 - **Use it as a way in.** Lowers security one step, if it fits the place.
 
+### Lies you've told [NEW, from the first test]
+
+A lie that works becomes a secret about you. Write down who believes it, and what would prove it wrong.
+
+- It starts as a **Rumor**. It goes up a grade each time the proof, or someone who has seen it, comes within reach of a person who'd care.
+- **At Fact,** the one you lied to hears. What they gave you is withdrawn, and their stance drops to Hostile.
+- **At Proof,** your enemy has it.
+- **Confess first,** and their stance drops one step instead. You keep what they gave you, for a price.
+
 ## 3. Three kinds of scene
 
 ### Audience: you want something from someone [TBE, static encounter p.252]
@@ -63,7 +72,7 @@ A secret does one of these at a time:
 
 ### Infiltration: you go where you shouldn't [TBE, investigation p.268, Suspicion Die p.269]
 
-- Roll whatever skill fits the moment. Every 3 SLs is one clue.
+- Roll whatever skill fits the moment. Every 3 SLs is one clue. SLs left over stay on that source for next time.
 - After the allowed failures, roll D10 after every roll. Equal to or under the rolls so far, and you're noticed.
 - **First time, you're suspected. Second time, you're caught.** [NEW, settled. TBE catches you on the first.]
 - **You can leave** any time before that, and keep your clues.
@@ -107,6 +116,7 @@ One turn is **a week**, or **a day** when the story stays in one city. Choose wh
 4. **Roll for the plan.**
 
 - **Lying low:** recover, brief an agent, or mend one stance by a step with a gift or favor.
+- **Not everything is a move.** What a friend would tell you anyway is free, in the scene you're in. A move has something at stake.
 - **Unknown answers:** use TBE's own oracle, Ask the Weave (p.486). For a Rumor, ask "Is it false?" at 50/50.
 - **The Spread test** falls out of step 3: did the turn move you closer or further?
 

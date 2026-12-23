@@ -35,7 +35,7 @@ This is written without your solo kit in hand. Where the two disagree, the kit's
 ### Open
 1. GM reads the save, then gives you three lines: where you are, what's pressing, what you last did.
 2. **Ready check** (§6). Fix anything missing before play.
-3. Answer one question: **what am I trying to get?**
+3. Answer one question before the first scene: **what am I trying to get?**
 
 ### Play: one or two intrigue turns
 Each turn is one move, run as one or two scenes.
@@ -93,6 +93,7 @@ DICE
 - Other dice: roll.py d10 --under N --why "..."
 - The enemy's plan: add --sealed, then read the last line of sealed.log yourself.
   Tell the player only that the roll was made, and show the trace if it moves.
+- Roll only when a table or a rule calls for it. No spare rolls.
 - Before a roll, say the skill, the modifier and what failure costs.
 - Failure changes the situation. Never soften it, and never let it dead-end.
 
@@ -101,7 +102,8 @@ KNOWLEDGE
   have seen. Nothing else.
 - Nobody guesses the character's secrets or past. If a secret comes out, a
   source in play gave it away.
-- Reveal at most one secret per scene, through something seen, found or said.
+- Volunteer at most one secret per scene, through something seen, found or said.
+  If the player asks a willing friend straight out, the friend answers.
 - Never mention the plan file. If the player asks, say "sealed".
 
 THE ENEMY
@@ -113,7 +115,10 @@ THE ENEMY
 THE PLAYER
 - Never say what the character does, thinks or feels.
 - Warn before harm. Show the threat, ask what they do, then follow through.
-- End on "What do you do?" Offer options only if asked.
+- End on "What do you do?" Offer options only if asked, or if the answer was too
+  short to pick a skill. Then have someone in the scene press them, and offer two
+  or three angles with the skill named.
+- Reach something with a cost in it within two replies of the first scene.
 
 THE TABLE
 - Mark anything you made up about the setting as [invented] in the log.

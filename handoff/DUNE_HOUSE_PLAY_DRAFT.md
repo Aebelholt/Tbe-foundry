@@ -62,6 +62,14 @@ Send one order, by courier if you're away. From another world it arrives a month
 
 A House with two resources at 0 is finished unless someone buys it. That someone will be the enemy, and the price will sound fair.
 
+### A fallen House [NEW, from the first test]
+
+If the crisis is Doom, or the House is finished, stop rolling fortunes. There's no steward and nothing to run.
+
+- **What was carried:** each resource above 10 can be leaned on once, ever. Then it's gone.
+- **The name** is worth fighting for. If you win it back, the House returns as Nascent: every resource you haven't spent keeps its number, the rest start at 5. Fortune rolls begin again.
+- **A successor** can't be sent. Name someone who got out.
+
 ## 5. When you die [NEW, suggestion]
 
 Dead is dead. The House sends someone else.
