@@ -7,6 +7,12 @@ module/rules/combat.mjs and macros/tbe-attack.js):
   p.15  roll-under          p.18  SL, crits, 01-05 / 99-00
   p.19-20 opposed rolls     p.163 Pierce Armor, Choose Location
   p.171 DoS + Dmg - AP      p.172-174 Wound Die, impairment, Shock, Dying
+  Shield rules (TBE core HTML, Combat): shield AP applies to every incoming
+  attack unless bypassed; Piercing never reduces it; the weapon-specific
+  Circumvent Shield maneuver bypasses it entirely for that hit (cost = the
+  weapon's CS column).
+  Holtzman shield (Dune setting rule): ranged attacks never harm a covered
+  location; a melee hit harms it only with Circumvent Shield (the slow blade).
 """
 from dataclasses import dataclass, field
 from itertools import combinations
@@ -118,6 +124,8 @@ class Target:
     stunned: bool = False
     prone: bool = False
     resolve_spent: bool = False
+    shield_ap: int = 0            # TBE shield: AP vs every attack unless circumvented
+    holtzman: tuple = ()          # locations covered by a Holtzman field (all six = full shield)
 
     @property
     def lethality_level(self):
@@ -138,6 +146,17 @@ def effective_ap(target, loc, weapon, keys, pierce_maneuver, rules):
     if pierce_maneuver and worn >= rules["pierce_armor_min_ap"]:
         pierce = pierce + rules["pierce_armor_value"] if keys["pierce_stacks"] else max(pierce, rules["pierce_armor_value"])
     return max(0, worn - pierce)   # Piercing only bypasses worn armor
+
+
+def hit_wp(target, loc, weapon, dos, pierce, circumvent, keys, rules):
+    """WP one hit deals at loc, with shields. Holtzman: ranged never harms a
+    covered location; melee harms it only with Circumvent Shield."""
+    if loc in target.holtzman and not (weapon.get("melee") and circumvent):
+        return 0
+    ap = effective_ap(target, loc, weapon, keys, pierce, rules)
+    if not circumvent:
+        ap += target.shield_ap
+    return wound_wp(weapon["dmg"], dos, ap, keys)
 
 
 def wound_wp(dmg, dos, ap, keys):
@@ -212,7 +231,7 @@ def incapacitated(target, rule):
 # ------------------------------------------------------------------ one attack
 def choose_maneuvers(rolled_loc, atk, dos, target, weapon, cfg):
     """Pick the legal maneuver set that maximises the wound.
-    Returns (location, pierce_maneuver)."""
+    Returns (location, pierce_maneuver, circumvent_shield)."""
     rules, keys, tac = cfg["tbe"], cfg["keys"], cfg["tactics"]
     allowed = rules["maneuvers_crit"] if atk.crit else rules["maneuvers_normal"]
     options = []
@@ -220,6 +239,10 @@ def choose_maneuvers(rolled_loc, atk, dos, target, weapon, cfg):
         options.append("cl")
     if tac["use_pierce_armor"] and atk.sl >= rules["pierce_armor_sl"]:
         options.append("pa")
+    shielded = target.shield_ap > 0 or bool(target.holtzman)
+    if (tac.get("use_circumvent_shield", True) and shielded and weapon.get("cs_cost") is not None
+            and atk.sl >= weapon["cs_cost"]):
+        options.append("cs")
 
     pref = tac["location_preference"]
     best = None
@@ -227,13 +250,12 @@ def choose_maneuvers(rolled_loc, atk, dos, target, weapon, cfg):
         for combo in combinations(options, n):
             locs = pref if "cl" in combo else [rolled_loc]
             for loc in locs:
-                ap = effective_ap(target, loc, weapon, keys, "pa" in combo, rules)
-                wp = wound_wp(weapon["dmg"], dos, ap, keys)
+                wp = hit_wp(target, loc, weapon, dos, "pa" in combo, "cs" in combo, keys, rules)
                 # more WP first, then fewer maneuvers, then location preference
                 score = (wp, -n, -pref.index(loc) if loc in pref else -99)
                 if best is None or score > best[0]:
-                    best = (score, loc, "pa" in combo)
-    return best[1], best[2]
+                    best = (score, loc, "pa" in combo, "cs" in combo)
+    return best[1], best[2], best[3]
 
 
 def attack(target, weapon, skill, dodge, cfg, rng):
@@ -248,9 +270,10 @@ def attack(target, weapon, skill, dodge, cfg, rng):
         return out
 
     rolled = general_location(a.roll % 10)
-    loc, pa = choose_maneuvers(rolled, a, dos, target, weapon, cfg)
-    ap = effective_ap(target, loc, weapon, keys, pa, rules)
-    wp = wound_wp(weapon["dmg"], dos, ap, keys)
+    loc, pa, cs = choose_maneuvers(rolled, a, dos, target, weapon, cfg)
+    wp = hit_wp(target, loc, weapon, dos, pa, cs, keys, rules)
+    out["circumvented"] = cs
+    out["shield_blocked"] = wp == 0 and (loc in target.holtzman or target.shield_ap > 0)
     hits = [(loc, wp)]
     if target.worn_ap.get(loc, 0) > 0:
         out["armored_primary"] = True
@@ -266,8 +289,11 @@ def attack(target, weapon, skill, dodge, cfg, rng):
             if keys["extra_hit_location"] == "different":
                 while eloc == loc:
                     eloc = general_location(rng.randint(0, 9))
-            edmg = weapon["dmg"] + (dos if keys["ammo_extra_hit_adds_dos"] else 0)
-            hits.append((eloc, max(0, edmg - effective_ap(target, eloc, weapon, keys, False, rules))))
+            edos = dos if keys["ammo_extra_hit_adds_dos"] else 0
+            ewp = hit_wp(target, eloc, weapon, edos, False, False, keys, rules) if edos else \
+                (0 if eloc in target.holtzman else
+                 max(0, weapon["dmg"] - effective_ap(target, eloc, weapon, keys, False, rules) - target.shield_ap))
+            hits.append((eloc, ewp))
 
     for hloc, hwp in hits:
         if hwp > 0:
@@ -287,5 +313,5 @@ def blast(target, weapon, dodge, cfg, rng):
         if r.success:
             dmg -= r.sl
     loc = general_location(rng.randint(0, 9))
-    wp = max(0, dmg - effective_ap(target, loc, weapon, keys, False, rules))
+    wp = max(0, dmg - effective_ap(target, loc, weapon, keys, False, rules))   # shield AP vs hazards: GM discretion, off
     return apply_wound(target, loc, wp, rng, rules), wp

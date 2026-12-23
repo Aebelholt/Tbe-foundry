@@ -19,13 +19,23 @@ v1 keys plus: `firearm_bonus = 20`, `armor_dos_mode = "stepped"` (DoS through ar
 
 Final sweep (`out/report.md`): TBE mean rounds to incapacitation are a median 1.04x native 4e, 72/75 matchups within 1.5x and 65/75 within 1.25x. Rifles and machine guns all land within 0.92-1.39x. The three misses are the M9 vs a vest plus helmet at 50-70% skill (0.58-0.63x, TBE faster); that gap persists with Choose Location switched off, so its cause sits elsewhere.
 
+## Dune on TBE (melee and shields)
+`python3 sim/dune.py` reads `sim/dune.toml` and writes `sim/out/dune/report.md` and `results.csv`.
+- **Melee:** TBE native blades from the Foundry `equipment.json`. The defender parries at the attacker's skill.
+- **Shields:**
+  - TBE shield AP applies to every attack, Piercing never reduces it, and Circumvent Shield (the weapon's CS cost) bypasses it.
+  - A Holtzman field covers the listed locations. Ranged attacks never harm them, and melee harms them only with Circumvent Shield.
+- **CS sweep:** `run.cs_extra` adds SL to every weapon's CS cost.
+- **Reference:** there is no reference engine yet, so read the results as slowdowns against an unshielded target.
+
 ## Files
 - `tbe.py`: TBE engine (d100, SL, crits, opposed cascade, two-die location, AP/Piercing, Wound Die + Toughness, impairment, Shock, DT)
 - `native.py`: native 4e ranged fire (base dice, ammo dice, armor modifier, penetration limit, ablation, hit capacity, crit tables)
 - `run.py`: sweep, report, flags
 - `compare.py`: A/B one config value against native 4e (`compare_<key>.md/.csv`)
 - `compare_dos.py`: armor DoS modes, maneuvers on and off (`dos_modes.md/.csv`)
-- `test_tbe.py`: rule checks for both engines plus a smoke run
+- `dune.py`, `dune.toml`: Dune melee and shield sweep
+- `test_tbe.py`: rule checks for both engines, shields, plus smoke runs
 - `out/`: latest committed results (`report.md`, `tbe_results.csv`, `native_results.csv`)
 
 ## Readings to confirm

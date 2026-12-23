@@ -20,7 +20,7 @@ Sources:
 | DoS vs armor | Keep the stepped rule | Validated in T2K |
 | Firearm bonus +20 | **Open.** It was calibrated to 4e hit rates. | Re-test against OW pace |
 
-**TBE already has weapons (table columns, probably maneuver SL costs; to be confirmed):** the `CL` column (likely Choose Location) runs 2-5 for melee and 6 for missiles. That matches the 5-6 SL we settled on for T2K firearms, which counts as independent support for Crit + 2.
+**TBE already has weapons. The table columns are maneuver SL costs, in the core book's order:** `CL` Choose Location, `CS` Circumvent Shield, `Dis` Disarm, `T` Trip. CL runs 2-5 for melee and 6 for missiles. That matches the 5-6 SL we settled on for T2K firearms, which counts as independent support for Crit + 2.
 
 ## 2. Shields (the setting's central rule)
 
@@ -40,10 +40,10 @@ Sources:
 
 | Rule | TBE mechanic |
 |---|---|
-| Full shield vs ranged | It has no effect. No roll is needed. |
-| Full shield vs melee | It adds a third maneuver, **Slow Strike**, gated on rolled SL like the other two. Without it, a melee hit does no damage. The cost is open, start testing at 2 SL. |
-| Slow Blade talent | Lowers the Slow Strike cost, or lets a crit grant it free |
-| Semi-shield | The wearer declares the covered locations (Body plus one side, per DC). Hits there count as a full shield. Attackers reach the gaps with Choose Location or a lucky roll, which uses TBE's two-die hit location directly. |
+| Full shield vs ranged | The attack does no damage, even with Circumvent Shield. No roll is needed. **Built.** |
+| Full shield vs melee | **Circumvent Shield, as written in TBE**: a weapon maneuver, gated on rolled SL, costing the weapon's `CS` column (dagger, shortsword and rapier 2, broadsword 3, longsword 4-5). It is the slow blade. Without it, a melee hit does no damage. **Built in the simulator** (§4). |
+| Slow Blade talent | Lowers the Circumvent Shield cost, or lets a crit grant it free. **Open.** |
+| Semi-shield | The wearer declares the covered locations (Body plus one side, per DC). Hits there count as a full shield. Attackers reach the gaps with Choose Location or a lucky roll, which uses TBE's two-die hit location directly. **Built** (simulated as Body, L Arm and L Leg). |
 | Shield plus armor | Allowed, but the wearer takes TBE's own armor penalties. **Open.** |
 | Shielded wearer firing | Not allowed |
 
@@ -93,8 +93,8 @@ Items are listed in DC asset order. Every TBE stat is provisional (`?` = open).
 ## 4. What the simulator needs next
 
 1. A **native OW model** (`native_ow.py`), built like `native.py`: d100 with degrees of success, 1d10+X damage, minus AP and Toughness Bonus, against Wounds and critical tables. It checks firearm pacing only, since melee uses TBE's own numbers.
-2. A **melee path in TBE**, using TBE's melee weapons and maneuver costs from `equipment.json`. The parry rule text is still missing.
-3. **Shields**: a Slow Strike maneuver, semi-shield location coverage, and ranged immunity.
+2. ~~A melee path in TBE~~ **Done**: `sim/dune.py` + `sim/dune.toml`. Parry is an opposed roll, with Melee or Dodge as the defense skill. The defender's SL reduce the DoS, which is the existing opposed cascade.
+3. ~~Shields~~ **Done**: TBE shield AP, Circumvent Shield, Holtzman full and semi shields. Results are in `sim/out/dune/report.md`.
 4. **Calibration order**:
    1. firearms (the T2K anchor checks the keys)
    2. melee vs OW
@@ -104,6 +104,8 @@ Items are listed in DC asset order. Every TBE stat is provisional (`?` = open).
 ## 5. Questions for the designer
 
 1. Do slow-pellet stunners pass shields? (Dune lore suggests yes, but DC's listing doesn't say.)
-2. Should Slow Strike be a maneuver (costing SL) or a required skill threshold?
-3. TBE's parry rule: I have the weapon table (including the Defensive trait and the shield AP bonuses) but not the parry procedure. I need that page.
+2. ~~Slow Strike as maneuver or threshold~~ Settled: it is TBE's own Circumvent Shield maneuver.
+3. ~~TBE parry~~ Settled: an opposed roll with Melee or Dodge skill.
+5. Should the Holtzman field add a CS surcharge on top of the weapon's cost? The CS+0/+1/+2 sweep is in the report.
+6. What does the rapier's Defensive trait do? It isn't modelled yet.
 4. Shield plus armor: allow it with a penalty, or forbid it?

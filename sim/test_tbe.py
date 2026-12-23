@@ -202,6 +202,61 @@ class Overrides(unittest.TestCase):
         self.assertEqual(CFG["keys"]["armor_dos_mode"], "stepped")
 
 
+class Shields(unittest.TestCase):
+    """TBE shield AP + Circumvent Shield; Dune Holtzman field (sim/dune.toml)."""
+    DUNE = run.load(Path(__file__).parent / "dune.toml")
+
+    def w(self, name, extra=0):
+        import dune
+        return dune.weapon(name, self.DUNE, extra)
+
+    def hit(self, t, w, dos, cs, loc="Body"):
+        return tbe.hit_wp(t, loc, w, dos, False, cs, self.DUNE["keys"], self.DUNE["tbe"])
+
+    def test_tbe_shield_ap_applies_and_circumvent_bypasses(self):
+        t = tbe.Target(0, 20, 30, {}, shield_ap=4)
+        sword = self.w("broadsword")
+        self.assertEqual(self.hit(t, sword, 0, False), 0)      # 4 - 4
+        self.assertEqual(self.hit(t, sword, 3, False), 3)      # stepped: 4 + 3 - 4
+        self.assertEqual(self.hit(t, sword, 0, True), 4)
+
+    def test_piercing_never_reduces_shield_ap(self):
+        t = tbe.Target(0, 20, 30, {"Body": 6}, shield_ap=4)
+        w = dict(self.w("broadsword"), dmg=12)
+        k, r = self.DUNE["keys"], self.DUNE["tbe"]
+        # Pierce Armor takes 3 off the 6 worn AP only: 12 - 3 - 4 = 5
+        self.assertEqual(tbe.hit_wp(t, "Body", w, 0, True, False, k, r), 5)
+
+    def test_holtzman_stops_ranged_even_with_circumvent(self):
+        t = self.DUNE["target"]["holtzman_full"]
+        t = tbe.Target(0, 20, 30, {}, holtzman=tuple(t["holtzman"]))
+        self.assertEqual(self.hit(t, self.w("lasgun"), 9, True), 0)
+
+    def test_holtzman_needs_slow_blade(self):
+        t = tbe.Target(0, 20, 30, {}, holtzman=("Body",))
+        knife = self.w("kindjal")
+        self.assertEqual(self.hit(t, knife, 6, False), 0)
+        self.assertEqual(self.hit(t, knife, 6, True), 8)
+        self.assertEqual(self.hit(t, knife, 6, False, loc="Head"), 8)   # gap in a semi-shield
+
+    def test_circumvent_offered_at_weapon_cs_cost(self):
+        t = tbe.Target(0, 20, 30, {}, holtzman=tuple(tbe.LOCATIONS))
+        cfg = copy.deepcopy(self.DUNE)
+        knife = self.w("kindjal")                          # CS 2
+        roll = lambda r, sk: tbe.resolve(r, sk, cfg["tbe"])
+        self.assertEqual(tbe.choose_maneuvers("Body", roll(15, 50), 0, t, knife, cfg)[2], False)  # 1 SL
+        self.assertEqual(tbe.choose_maneuvers("Body", roll(25, 50), 0, t, knife, cfg)[2], True)   # 2 SL
+        self.assertEqual(tbe.choose_maneuvers("Body", roll(25, 50), 0, t, self.w("kindjal", 1), cfg)[2], False)
+
+    def test_dune_smoke(self):
+        import dune
+        cfg = copy.deepcopy(self.DUNE)
+        cfg["run"].update(trials=30, weapons=["kindjal", "lasgun"], cs_extra=[0])
+        rows = dune.sweep(cfg)
+        full = [r for r in rows if r["weapon"] == "lasgun" and r["target"] == "holtzman_full"]
+        self.assertTrue(all(r["incap_ever"] == 0 for r in full))
+
+
 class Smoke(unittest.TestCase):
     def test_pipeline_runs(self):
         cfg = copy.deepcopy(CFG)

@@ -1,0 +1,128 @@
+# Dune on TBE: melee, shields and Circumvent Shield. Every tunable lives here.
+# Run: python3 sim/dune.py   (writes sim/out/dune/report.md + results.csv)
+# Sources: TBE core HTML (combat, maneuvers, shield rules) and the Foundry
+# bundle's equipment.json (weapon Dmg and maneuver SL costs); Dune core
+# rulebook p.23, p.174, p.194-196 (shield behaviour, setting truth only).
+# No reference engine yet: results are TBE-only, read as ratios.
+
+[run]
+trials = 20000
+seed = 10191
+max_rounds = 30
+incap_by_round = 3
+skills = [30, 50, 70]          # attacker skill %; defender mirrors unless [defender] parry is a number
+weapons = ["bodkin", "kindjal", "rapier", "broadsword", "longsword_2h", "lasgun"]
+targets = ["none", "mail", "medium_shield", "holtzman_semi", "holtzman_full"]
+baseline_target = "none"       # shield_slowdown = mean rounds vs this target
+cs_extra = [0, 1, 2]           # sweep: SL added to every weapon's Circumvent Shield cost
+out_dir = "sim/out/dune"
+
+[keys]
+firearm_bonus = 20             # PROVISIONAL: calibrated vs T2K 4e, not vs Dune/Only War
+damage_mult = 3
+armor_mult = 3
+pierce_per_minus = 3
+ap_per_plus = 3
+plus_mod_hits_unarmored = false
+ammo_die_sides = 6
+ammo_extra_hit_face = 6
+ammo_extra_hits_need_hit = true
+ammo_extra_hit_adds_dos = false
+extra_hit_location = "reroll"
+blast_mult = 3
+blast_dodge_dos_reduces = true
+armor_dos_mode = "stepped"     # validated in T2K; shield AP counts as armor here
+armor_dos_step = 3
+pierce_stacks = true
+
+[tbe]
+auto_success_max = 5
+auto_fail_min = 99
+crit_bonus_sl = 3
+wound_die = 10
+maneuvers_normal = 1
+maneuvers_crit = 2
+pierce_armor_sl = 4
+pierce_armor_value = 3
+pierce_armor_min_ap = 4
+
+[tactics]
+defender_dodges = true         # TBE: melee is opposed by Melee (parry) or Dodge
+use_choose_location = true
+use_pierce_armor = true
+use_circumvent_shield = true   # the slow blade
+location_preference = ["Head", "Body", "R Arm", "L Arm", "R Leg", "L Leg"]
+
+[incapacitation]
+dead = true
+shock = true
+arm_useless = false
+stunned = false
+prone = false
+
+[defender]
+parry = "mirror"     # defence % = attacker's skill (duel of equals); or a number
+ranged_defence = 30  # Dodge % vs ranged attacks (T2K average soldier: C/D)
+endurance = 30
+toughness = 0
+death_threshold = 20
+resolve_vs_shock = false
+
+# ------------------------------------------------ weapons
+# TBE native melee (equipment.json): Dmg, CL = Choose Location SL, CS = Circumvent Shield SL.
+# Dune mapping is a proposal (handoff/DUNE_GEAR_DRAFT.md).
+[weapon.bodkin]          # TBE Dagger
+melee = true
+dmg = 1
+cl_cost = 2
+cs_cost = 2
+
+[weapon.kindjal]         # TBE Shortsword
+melee = true
+dmg = 2
+cl_cost = 2
+cs_cost = 2
+
+[weapon.rapier]          # TBE Rapier (Defensive trait not modelled)
+melee = true
+dmg = 2
+cl_cost = 2
+cs_cost = 2
+
+[weapon.broadsword]      # TBE Broadsword
+melee = true
+dmg = 4
+cl_cost = 3
+cs_cost = 3
+
+[weapon.longsword_2h]    # TBE Longsword, two-handed
+melee = true
+dmg = 5
+cl_cost = 5
+cs_cost = 5
+
+[weapon.lasgun]          # T2K rifle anchor (Only War M36 lasgun = autogun class); single aimed shot
+melee = false
+dmg = 6
+cl_cost = 5
+cs_cost = 5              # TBE missile CS; cannot pass a Holtzman field anyway
+
+# ------------------------------------------------ targets
+# armor: location -> AP. shield_ap: TBE shield. holtzman: covered locations.
+[target.none]
+armor = {}
+
+[target.mail]            # TBE Mail on the body
+armor = { Body = 5 }
+
+[target.medium_shield]   # TBE RAW baseline: medium shield = 4 AP vs everything
+armor = {}
+shield_ap = 4
+
+[target.holtzman_semi]   # half-shield: body plus one side (Dune core p.196)
+armor = {}
+holtzman = ["Body", "L Arm", "L Leg"]
+
+[target.holtzman_full]
+armor = {}
+holtzman = ["Body", "R Arm", "L Arm", "R Leg", "L Leg", "Head"]
