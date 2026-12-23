@@ -186,7 +186,8 @@ def sheet(r, name, cfg):
           "- Free for solo play: Enhanced Defense Solo, Solo Constitution, Lone Wanderer.",
           "- Expertise: one level for being Human, plus what background, Life Events and age give. Ex2 needs skill 40, Ex3 60, Ex4 80.",
           "- Two or three Personality Traits (TBE p.110), and one goal to start with.",
-          "- Savvy and Life Events, by the book."]
+          "- Rounding Out: one Talent and three Savvy skills. Being Human: one more of each.",
+          "- Life Events, by the book."]
     return "\n".join(L)
 
 
