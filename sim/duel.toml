@@ -1,0 +1,101 @@
+# Two-sided shielded duel: player character against one NPC. Used by sim/duel.py.
+# Weapon, target and wound keys come from sim/dune.toml. Rule pages are the TBE core book.
+
+[run]
+trials = 4000
+seed = 10191
+max_rounds = 30
+weapon = "kindjal"
+target = "holtzman_full"       # both sides wear it
+out_dir = "sim/out/duel"
+
+[npc]
+willpower = 35                 # TBE's floor for a skill outside the NPC's focus (p.437)
+
+# pc = your skill, npc = theirs, ferocity 1-6 (typical values, TBE p.437)
+[[match]]
+name = "30 v 30 (old test)"
+pc = 30
+npc = 30
+ferocity = 2
+[[match]]
+name = "35 v 35 Easy (TBE floor)"
+pc = 35
+npc = 35
+ferocity = 1
+[[match]]
+name = "30 v 50 Medium (non-fighter)"
+pc = 30
+npc = 50
+ferocity = 2
+[[match]]
+name = "50 v 35 Easy"
+pc = 50
+npc = 35
+ferocity = 1
+[[match]]
+name = "50 v 50 Medium"
+pc = 50
+npc = 50
+ferocity = 2
+[[match]]
+name = "70 v 50 Medium"
+pc = 70
+npc = 50
+ferocity = 2
+[[match]]
+name = "70 v 65 Challenging"
+pc = 70
+npc = 65
+ferocity = 3
+[[match]]
+name = "70 v 80 Hard"
+pc = 70
+npc = 80
+ferocity = 4
+
+# unbalance: 1 SL, foe's next roll -20 (p.163), used when a hit can't wound
+# yield: Ferocity test on impairment or half DT (p.440), and Compel Surrender (p.165). NPC only.
+# press: attack bonus for both per round in a row without a wound, up to press_cap [NEW]
+# surcharge: Circumvent Shield cost added by a Holtzman field (settled at 1)
+[option.bare]
+unbalance = false
+yield = false
+press = 0
+surcharge = 1
+[option.unbalance]
+unbalance = true
+yield = false
+press = 0
+surcharge = 1
+[option.yield]
+unbalance = false
+yield = true
+press = 0
+surcharge = 1
+[option.book]                  # everything TBE already gives you
+unbalance = true
+yield = true
+press = 0
+surcharge = 1
+[option.book_resolve]          # book, and you may spend 3 Resolve once to avoid Shock (p.26)
+unbalance = true
+yield = true
+press = 0
+surcharge = 1
+pc_resolve = true
+[option.book_press]
+unbalance = true
+yield = true
+press = 10
+surcharge = 1
+[option.book_cheap]
+unbalance = true
+yield = true
+press = 0
+surcharge = 0
+
+[keys]
+press_cap = 30
+unbalance_penalty = 20
+prone_bonus = 20

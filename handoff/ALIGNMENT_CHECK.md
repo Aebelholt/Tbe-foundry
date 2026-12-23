@@ -64,7 +64,7 @@ Mark each line ✅ (agree), ✏️ (correct it) or ❌ (wrong).
 
 ## 4. Pre-mortem: if this fails, it fails here
 
-1. **Low-skill duels drag.** At 30% against 30%, only a quarter of attacks hit, and an unshielded duel lasts 12-14 rounds. With shields, two thirds of fights don't end within 30 rounds. The master spec calls the lull the thing that kills a solo game.
+1. **Low-skill duels drag.** *Update: mostly a flaw in the one-sided test. See gear draft §5.* At 30% against 30%, only a quarter of attacks hit, and an unshielded duel lasts 12-14 rounds. With shields, two thirds of fights don't end within 30 rounds. The master spec calls the lull the thing that kills a solo game.
 2. **Dune is mostly intrigue, and we've only built combat.** If the campaign lives in courts and plots, the proven part is the smaller part.
 3. **The firearm numbers were tuned to 4e, not to the setting.** That's fine while lasguns are rare, but it's weak if firearms matter.
 4. **Light blades could dominate everything.** They're cheap to circumvent with and strong against shields, so heavy blades might never be worth carrying.

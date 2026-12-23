@@ -145,7 +145,30 @@ Not simulated: prices, hunter-seeker, swallowed poison, thirst, worms.
 
 Rerun: `python3 sim/dune.py --out sim/out/dune_gear --trials 5000 --set run.skills=[50] --set 'run.weapons=[...]' --set 'run.targets=[...]'`, with names from `sim/dune.toml`.
 
-## 5. Still open
+## 5. Shielded duels, both sides fighting
 
-1. **Low-skill duels drag.** At skill 30, most shielded fights still don't finish in 30 rounds. Gear doesn't fix that.
-2. **Firearm pace.** The +20 came from Twilight: 2000. Nothing Dune-native has tested it.
+The tables in §4 have one side attacking, so they overstate length. `python3 sim/duel.py` runs both sides, kindjals and full shields, 4,000 fights per cell. Full table: `sim/out/duel/report.md`.
+
+Median rounds, with the share done by round 30 if under 98%:
+
+| You v them | No morale | With yielding | With pressing too | Light blade at no surcharge |
+|---|---|---|---|---|
+| 30 v 30 | 27 (55%) | 25 (57%) | 7 | 11 (91%) |
+| 35 v 35 | 11 (90%) | 11 (91%) | 5 | 7 |
+| 30 v 50 | 9 | 9 (96%) | 5 | 6 |
+| 50 v 50 | 7 | 6 | 4 | 4 |
+| 70 v 50 | 5 | 3 | 3 | 3 |
+| 70 v 65 | 4 | 3 | 3 | 3 |
+
+- **Yielding** is TBE as written: a Ferocity test (p.440) when a location is Impaired or half the Death Threshold is gone, and Compel Surrender (p.165). It ends 42% of 50 v 50 duels. The last three columns also use Unbalance.
+- **Unbalance** (p.163) doesn't shorten duels. The -20 often lands on the foe's next attack, so it protects you.
+- **Pressing** [NEW, not adopted]: +10 to both attacks for each round in a row without a wound, up to +30.
+- **30 v 30 is rare.** TBE's weakest enemies have 35 (p.437).
+
+**Losing** means dropping in Shock. At 70 v 65 you lose 33% of duels, or 15% if you hold back 3 Resolve to avoid Shock once. Going down isn't always dying, so decide what a winner does with you.
+
+Not modelled: talents, Withdraw, Taunt, critical failures.
+
+## 6. Still open
+
+1. **Firearm pace.** The +20 came from Twilight: 2000. Nothing Dune-native has tested it.
