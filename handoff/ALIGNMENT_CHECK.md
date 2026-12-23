@@ -31,8 +31,9 @@ Mark each line ✅ (agree), ✏️ (correct it) or ❌ (wrong).
 |---|---|---|
 | Personal combat: duels and skirmishes | Dune's 2d20 dice, Momentum and Threat | Intrigue and espionage as mechanics |
 | Gear stats and shields | Only War's combat engine | Warfare and mass battle |
-| Poison, desert hazards, worms as Damaging hazards | Copyrighted book text in the repo | Character creation (TBE chargen or Dune archetypes?) |
-| Solo play with an LLM GM | | House or architect-level play |
+| Poison, desert hazards, worms as Damaging hazards | Copyrighted book text in the repo | House or architect-level play |
+| Solo play with an LLM GM | | |
+| Character creation: TBE budget, T2K-style life path (`DUNE_CHARGEN_DRAFT.md`) | | |
 
 ## 3. Assumption ledger
 

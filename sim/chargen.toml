@@ -1,0 +1,146 @@
+# Dune life path on TBE: every tunable for sim/chargen.py.
+# Rules text: handoff/DUNE_CHARGEN_DRAFT.md. Skill names are TBE's; the draft lists the Dune renames.
+# Sources: TBE core p.78-108 (budget, backgrounds, age bands), T2K Player's Manual p.30-38 (term loop).
+
+[run]
+trials = 4000
+seed = 10191
+
+[keys]
+start_age = 18
+term_years_die = 6
+term_lead = 20            # points in the career's lead category
+term_second = 15          # points in its second category
+term_rest = 15            # split over the other two categories
+career_terms = 4          # terms paid from TBE's 200 Previous Career points
+free_points = 100         # TBE Rounding Out, any skill
+max_terms = 6             # terms 5 and 6 are paid from free_points
+crisis_die = 8            # crisis when the die rolls LOWER than terms completed
+talent_promotions = 2     # first N promotions give a Talent, later ones Status
+skill_cap = 70
+
+[age]                     # TBE Young / Adult / Old, by age at the crisis
+young_max = 25
+young_max_terms = 4       # longer lives have no free points left for Young's -30
+old_min = 40
+young = { free = -30, lore = 0, endurance = 20, dt = 1 }
+adult = { free = 0, lore = 0, endurance = 0, dt = 0 }
+old = { free = 0, lore = 30, endurance = -20, dt = -2 }
+
+[skills]
+Combat = ["Dodge", "Might", "Melee: Light", "Melee: Medium", "Melee: Heavy", "Missile", "Thrown"]
+Adventuring = ["Athletics", "Endurance", "Locks & Traps", "Perception", "Ride", "Sail/Boat", "Sleight of Hand", "Stealth", "Survival", "Track", "Willpower"]
+Social = ["Deceive", "Insight", "Inspire", "Intimidate", "Perform", "Persuade", "Protocol", "Seduce", "Wit"]
+Lore = ["Ancient Lore", "Arcana", "Commerce", "Common Lore", "Craft: Artistic", "Craft: Practical", "Divinity", "Heal", "Naturewise", "Streetwise"]
+
+[ability]
+Strength = ["Melee: Medium", "Melee: Heavy", "Thrown", "Athletics", "Sail/Boat", "Intimidate"]
+Dexterity = ["Dodge", "Melee: Light", "Missile", "Ride", "Sleight of Hand", "Stealth"]
+Constitution = ["Might", "Endurance", "Survival", "Track", "Craft: Practical"]
+Intelligence = ["Locks & Traps", "Protocol", "Wit", "Ancient Lore", "Arcana", "Commerce", "Common Lore"]
+Wisdom = ["Perception", "Willpower", "Insight", "Craft: Artistic", "Divinity", "Heal", "Naturewise"]
+Charisma = ["Deceive", "Inspire", "Perform", "Persuade", "Seduce", "Streetwise"]
+
+# TBE Cultural Backgrounds. picks = [amount, how many, category]; the script picks by career focus.
+[background.urban]
+plus20 = ["Common Lore"]
+plus10 = ["Perception", "Arcana", "Commerce", "Craft: Practical", "Heal", "Streetwise"]
+picks = [[20, 1, "Social"], [10, 2, "Combat"], [10, 4, "Social"]]
+[background.rural]
+plus20 = ["Common Lore", "Craft: Practical"]
+plus10 = ["Athletics", "Endurance", "Perception", "Sail/Boat", "Survival", "Divinity", "Heal", "Naturewise"]
+picks = [[10, 2, "Combat"], [10, 2, "Social"]]
+[background.barbarian]
+plus20 = ["Common Lore", "Survival"]
+plus10 = ["Athletics", "Endurance", "Perception", "Ride", "Stealth", "Track", "Divinity", "Heal", "Naturewise"]
+picks = [[10, 2, "Combat"], [10, 1, "Social"]]
+[background.wanderer]
+plus20 = ["Sail/Boat", "Naturewise"]
+plus10 = ["Athletics", "Endurance", "Perception", "Survival", "Track", "Common Lore", "Craft: Practical", "Divinity", "Heal"]
+picks = [[10, 2, "Combat"], [10, 1, "Social"]]
+
+# Careers. focus = the order the script spends points in (a test habit, not a rule).
+[career.Soldier]
+lead = "Combat"
+second = "Adventuring"
+ability = ["Dexterity", "Constitution"]
+background = "rural"
+focus = ["Melee: Light", "Dodge", "Missile", "Endurance", "Perception", "Athletics", "Intimidate", "Insight", "Heal", "Common Lore"]
+[career.Swordmaster]
+lead = "Combat"
+second = "Social"
+ability = ["Dexterity", "Strength"]
+background = "urban"
+focus = ["Melee: Light", "Dodge", "Melee: Medium", "Insight", "Intimidate", "Protocol", "Perception", "Athletics", "Common Lore", "Heal"]
+[career.Assassin]
+lead = "Adventuring"
+second = "Combat"
+ability = ["Dexterity", "Wisdom"]
+background = "urban"
+focus = ["Stealth", "Melee: Light", "Dodge", "Perception", "Locks & Traps", "Deceive", "Insight", "Streetwise", "Heal"]
+[career.Smuggler]
+lead = "Adventuring"
+second = "Social"
+ability = ["Dexterity", "Charisma"]
+background = "wanderer"
+focus = ["Sail/Boat", "Stealth", "Deceive", "Persuade", "Melee: Light", "Dodge", "Perception", "Streetwise", "Commerce"]
+[career."Desert Guide"]
+lead = "Adventuring"
+second = "Lore"
+ability = ["Constitution", "Wisdom"]
+background = "barbarian"
+focus = ["Survival", "Melee: Light", "Endurance", "Naturewise", "Stealth", "Dodge", "Track", "Insight", "Common Lore"]
+[career.Agent]
+lead = "Social"
+second = "Adventuring"
+ability = ["Charisma", "Dexterity"]
+background = "urban"
+focus = ["Deceive", "Stealth", "Insight", "Persuade", "Perception", "Melee: Light", "Dodge", "Streetwise", "Common Lore"]
+[career.Courtier]
+lead = "Social"
+second = "Lore"
+ability = ["Charisma", "Intelligence"]
+background = "urban"
+focus = ["Protocol", "Insight", "Persuade", "Common Lore", "Wit", "Melee: Light", "Dodge", "Perception", "Willpower", "Commerce"]
+[career.Troubadour]
+lead = "Social"
+second = "Lore"
+ability = ["Charisma", "Wisdom"]
+background = "wanderer"
+focus = ["Perform", "Insight", "Inspire", "Ancient Lore", "Wit", "Melee: Light", "Dodge", "Perception", "Streetwise"]
+[career."Guild Agent"]
+lead = "Social"
+second = "Lore"
+ability = ["Intelligence", "Charisma"]
+background = "wanderer"
+focus = ["Protocol", "Commerce", "Insight", "Persuade", "Common Lore", "Perception", "Sail/Boat", "Dodge", "Melee: Light"]
+[career.Factor]
+lead = "Lore"
+second = "Social"
+ability = ["Intelligence", "Charisma"]
+background = "urban"
+focus = ["Commerce", "Persuade", "Insight", "Common Lore", "Protocol", "Streetwise", "Dodge", "Melee: Light", "Perception", "Willpower"]
+[career.Artisan]
+lead = "Lore"
+second = "Adventuring"
+ability = ["Intelligence", "Constitution"]
+background = "urban"
+focus = ["Craft: Practical", "Arcana", "Perception", "Commerce", "Locks & Traps", "Insight", "Persuade", "Dodge", "Melee: Light"]
+[career.Physician]
+lead = "Lore"
+second = "Social"
+ability = ["Wisdom", "Intelligence"]
+background = "urban"
+focus = ["Heal", "Insight", "Naturewise", "Persuade", "Common Lore", "Protocol", "Perception", "Willpower", "Dodge", "Melee: Light"]
+[career.Mentat]
+lead = "Lore"
+second = "Adventuring"
+ability = ["Intelligence", "Wisdom"]
+background = "urban"
+focus = ["Common Lore", "Perception", "Insight", "Ancient Lore", "Willpower", "Commerce", "Protocol", "Dodge", "Melee: Light"]
+[career."Bene Gesserit"]
+lead = "Social"
+second = "Adventuring"
+ability = ["Wisdom", "Charisma"]
+background = "urban"
+focus = ["Insight", "Willpower", "Persuade", "Perception", "Deceive", "Dodge", "Melee: Light", "Divinity", "Common Lore"]
