@@ -80,10 +80,12 @@ Pick a world, then the TBE background that fits the life you had there. The worl
 
 | Background [TBE] | Example fit [NEW] |
 |---|---|
-| Civilized, Urban | Giedi Prime, Kaitain, Arrakeen |
-| Civilized, Rural | Caladan |
+| Civilized, Urban | Giedi Prime, Kaitain, Ix, Richese, Arrakeen |
+| Civilized, Rural | Caladan, Poritrin |
 | Barbarian | Fremen sietch |
 | Wanderer | Smuggler crews, Guild-side families |
+
+**Any world works.** You can go back to it in play: see `DUNE_TRAVEL_DRAFT.md` §3.
 
 **Language [NEW]:** Galach 70, plus one other at 20. Fremen swap them: own tongue 70, Galach 20.
 

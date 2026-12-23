@@ -118,6 +118,7 @@ TBE has its own poison format (p.191-192), so I dropped the Only War conversion.
 
 - **Stillsuit** (200): with one, thirst costs nothing for weeks. Without one, take 2 Fatigue for each day in open desert.
 - **Bad fit:** 1 Fatigue a day, until someone who knows fixes it (Survival).
+- **Thumper** (50): draws a worm away, once. Rules in `DUNE_TRAVEL_DRAFT.md`.
 - **Jubba cloak** (30): a tent, a hammock and shade. Counts as Gear.
 
 ## 4. What the simulator says

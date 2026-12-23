@@ -28,7 +28,7 @@ This is written without your solo kit in hand. Where the two disagree, the kit's
    - **Solo Constitution** (p.483): D20 Wound Die.
    - **Lone Wanderer** (p.485): all three travel duties, no penalty.
 
-**Why save the plan first?** So the GM can't bend it to fit what you did. When the campaign ends, open the file and check.
+**Sealed is settled.** Why save it first? So the GM can't bend it to fit what you did. When the campaign ends, open the file and check.
 
 ## 3. A session
 
@@ -173,6 +173,5 @@ Shielded kindjal duels, 4,000 per cell, from `sim/duel.py`. "Lose" includes dyin
 
 ## 9. Open
 
-1. **Do you want the plan sealed?** The other way is to see it and play against it openly. That's easier on the GM, with less surprise.
-2. **Is "death is yours to confirm" too soft?** Without it, one bad duel can end the campaign.
-3. **Dice:** your own, or a small script the GM runs?
+1. **Is "death is yours to confirm" too soft?** Without it, one bad duel can end the campaign.
+2. **Dice:** your own, or a small script the GM runs?

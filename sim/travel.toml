@@ -1,0 +1,39 @@
+# Dangerous ground and long journeys for one player character. Used by sim/travel.py.
+# Journey rules: TBE core ch.12 p.196-217. The Danger Die is ours (handoff/DUNE_TRAVEL_DRAFT.md).
+
+[run]
+trials = 20000
+seed = 10191
+out_dir = "sim/out/travel"
+
+[rules]
+danger_die = 10
+strikes = 2              # first hit is a sign, second is arrival (as with infiltration)
+cover_cost = 3           # SL lost by taking cover on a sign
+escape_rolls = 3         # rolls to reach safety once it arrives
+escape_clean = 6         # SL: away clean
+escape_cost = 3          # SL: away, but it takes something
+
+[distance]               # SL to get across
+Short = 6
+Long = 9
+Far = 12
+
+[heat]                   # starting Heat; every failed roll adds 1
+"1: uneasy ground" = 1
+"2: open sand, sandwalking" = 2
+"4: open sand, walking normally" = 4
+
+[players]                # crossing skill, escape skill
+Weak = [40, 40]
+Able = [60, 50]
+Expert = [70, 60]
+
+[journey]
+solo = 5                 # p.205, travelling alone
+fatigue = [[1, 4], [6, 3], [10, 2], [13, 1], [17, 0]]   # p.206; 14-17 is "one PC, party chooses": see travel.py
+[journey.ground]         # terrain p.205 plus our harsh-world modifier
+"Road, mild world" = 2
+"Open country, mild world" = 0
+"Desert, Arrakis" = -3
+"Badlands, Salusa Secundus" = -5

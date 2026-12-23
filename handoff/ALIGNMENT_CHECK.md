@@ -33,6 +33,7 @@ Mark each line ✅ (agree), ✏️ (correct it) or ❌ (wrong).
 | Gear stats and shields | Only War's combat engine | Warfare and mass battle |
 | Poison, desert hazards, worms as Damaging hazards | Copyrighted book text in the repo | House or architect-level play |
 | Solo play with an LLM GM | | |
+| Many worlds: homeworlds can be visited, and Arrakis is one of them (`DUNE_TRAVEL_DRAFT.md`) | | |
 | Intrigue and espionage: TBE ch.13 plus a web, secrets and an enemy plan (`DUNE_INTRIGUE_DRAFT.md`) | | |
 | Character and House creation: TBE budget, T2K and Traveller life path, rolled House history (`DUNE_CHARGEN_DRAFT.md`) | | |
 
@@ -45,6 +46,8 @@ Mark each line ✅ (agree), ✏️ (correct it) or ❌ (wrong).
 - A blade that circumvents a Holtzman field ignores worn armor.
 - Pressing: when both duelists are under 40, each round in a row without a wound gives both +10 to attack, up to +30.
 - Infiltration: the first Suspicion hit is a warning, the second means caught.
+- The enemy's plan is written before play and stays sealed from the player.
+- The campaign isn't only about Arrakis.
 - Parry is a Melee or Dodge roll, and the defender's SL reduce the DoS.
 - Stepped DoS against armor (from T2K).
 
@@ -62,6 +65,7 @@ Mark each line ✅ (agree), ✏️ (correct it) or ❌ (wrong).
 | A8 | A fight ends at Shock or death | `dune.toml` |
 | A9 | DT 20, Toughness 0 (TBE starting human) | `dune.toml` |
 | A12 | Stunner pellets can circumvent a Holtzman field | `dune.toml`, gear draft |
+| A16 | Travel additions tagged [NEW]: passage prices, world cards, Danger Die | `DUNE_TRAVEL_DRAFT.md` |
 | A15 | Solo loop additions tagged [NEW] | `DUNE_SOLO_LOOP_DRAFT.md` |
 | A14 | Intrigue additions tagged [NEW] | `DUNE_INTRIGUE_DRAFT.md` |
 | A13 | Faction talent mechanics | `DUNE_TALENTS_DRAFT.md` |
