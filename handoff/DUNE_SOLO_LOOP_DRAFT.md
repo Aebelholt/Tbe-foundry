@@ -14,7 +14,7 @@ This is written without your solo kit in hand. Where the two disagree, the kit's
 | When to yield or walk away | Yes or no, when nobody knows | What a result looks like |
 | Facts about your past and your House | When the enemy's plan moves | What a trace looks like |
 
-- **Real dice only.** You roll and report, or a script rolls. The GM never makes up a number.
+- **Real dice only.** The GM rolls with `play/roll.py`, which shows and logs every roll. It never makes up a number.
 - **Odds first.** The GM names the skill, the modifier and what failure means. Then you roll.
 - **No second asking.** An answered question stays answered.
 
@@ -87,7 +87,11 @@ Paste this in as it stands.
 You run a solo Dune game on The Broken Empires rules. The player runs one character.
 
 DICE
-- Never invent, assume or adjust a roll. Ask for it, or run the dice script.
+- Never invent, assume or adjust a roll. Run play/roll.py and show its output.
+- Skill rolls: roll.py check SKILL --mod N --favor N --why "..."
+- Other dice: roll.py d10 --under N --why "..."
+- The enemy's plan: add --sealed, then read the last line of sealed.log yourself.
+  Tell the player only that the roll was made, and show the trace if it moves.
 - Before a roll, say the skill, the modifier and what failure costs.
 - Failure changes the situation. Never soften it, and never let it dead-end.
 
@@ -174,4 +178,3 @@ Shielded kindjal duels, 4,000 per cell, from `sim/duel.py`. "Lose" includes dyin
 ## 9. Open
 
 1. **Is "death is yours to confirm" too soft?** Without it, one bad duel can end the campaign.
-2. **Dice:** your own, or a small script the GM runs?
