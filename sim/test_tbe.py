@@ -263,6 +263,51 @@ class Shields(unittest.TestCase):
         self.assertTrue(all(r["incap_ever"] == 0 for r in full))
 
 
+class DuneGear(unittest.TestCase):
+    """Slow pellets, venom, sleep drug, weapon pierce, blade under a shield over armor."""
+    def setUp(self):
+        import dune
+        import run
+        self.dune = dune
+        self.cfg = run.load(str(Path(__file__).parent / "dune.toml"))
+
+    def wp(self, wname, tname, circumvent, dos=2):
+        w = self.dune.weapon(wname, self.cfg, 0)
+        return tbe.hit_wp(self.dune.target(tname, self.cfg), "Body", w, dos, False, circumvent,
+                          self.cfg["keys"], self.cfg["tbe"])
+
+    def test_only_slow_pellets_pass_a_holtzman_field(self):
+        self.assertEqual(self.wp("maula", "holtzman_full", True), 0)
+        self.assertEqual(self.wp("stunner", "holtzman_full", False), 0)
+        self.assertEqual(self.wp("stunner", "holtzman_full", True), 3)
+
+    def test_slow_blade_finds_the_gap(self):
+        self.assertEqual(self.wp("kindjal", "shield_dress", True), self.wp("kindjal", "holtzman_full", True))
+        self.assertEqual(self.wp("kindjal", "shield_dress", False), 0)
+
+    def test_weapon_pierce(self):
+        self.assertEqual(self.wp("pulse_sword", "battle_dress", False, 0), 2)
+        self.assertEqual(self.wp("broadsword", "battle_dress", False, 0), 0)
+
+    def test_venom_reduced_by_sl(self):
+        class Rolls:
+            def __init__(self, *r): self.r = list(r)
+            def randint(self, a, b): return self.r.pop(0)
+        for roll, wp in ((90, 6), (24, 4)):            # Endurance 30: fail, then 2 SL; Wound Die 10
+            t = self.dune.target("none", self.cfg)
+            self.dune.dose(t, self.dune.weapon("crysknife_venom", self.cfg, 0), "Body", self.cfg, Rolls(roll, 10))
+            self.assertEqual(t.total_wp, wp)
+
+    def test_drug_needs_a_failed_roll(self):
+        class Always:
+            def __init__(self, r): self.r = r
+            def randint(self, a, b): return self.r
+        w = self.dune.weapon("stunner", self.cfg, 0)
+        for roll, delay in ((90, 3), (24, None)):
+            t = self.dune.target("none", self.cfg)
+            self.assertEqual(self.dune.dose(t, w, "Body", self.cfg, Always(roll)), delay)
+
+
 class Smoke(unittest.TestCase):
     def test_pipeline_runs(self):
         cfg = copy.deepcopy(CFG)

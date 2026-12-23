@@ -108,7 +108,7 @@ Bene Gesserit, Mentat, Suk, Guild Agent or Fremen. DC allows one per character a
 - **Fremen:** Barbarian background. No fixed career.
 - The mandatory talent uses up your first career Talent, whether or not you were promoted.
 
-**The faction talents aren't written yet.** TBE has no equivalent for prana-bindu, Mentat recall or Imperial Conditioning. See Open 2.
+**The talents** are in `DUNE_TALENTS_DRAFT.md`. Later promotions can buy from your faction's list.
 
 ## Career terms
 
@@ -209,7 +209,7 @@ Roll D6, +1 with three or more promotions. Use the column of any career you surv
 - **Coin** replaces TBE's career silver, one for one.
 - **Everyone** also has clothes, a knife and the ordinary tools of their last career.
 
-Stats wait on the gear draft.
+**Stats and prices** are in `DUNE_GEAR_DRAFT.md` §3. Body armor is the vest. A hidden blade is a bodkin. A maula pistol comes with a D8 ammo die.
 
 ## TBE skills in Dune [NEW]
 
@@ -257,6 +257,5 @@ The rolls link up: the secret from the second term is the half that's true.
 ## Open
 
 1. **Which House, and what year?** Roll or choose. I haven't assumed either.
-2. **Faction talents.** Write new TBE Talents for the schools, or reskin existing ones? Reskins are quick, but thin for Mentats and Bene Gesserit.
-3. **House play.** SIFRP's House Fortunes roll could run the House between adventures. Left out until you want it.
-4. **Age rolls.** T2K also wears down attributes with age. I left it out because TBE's Old band already charges for it.
+2. **House play.** SIFRP's House Fortunes roll could run the House between adventures. Left out until you want it.
+3. **Age rolls.** T2K also wears down attributes with age. I left it out because TBE's Old band already charges for it.

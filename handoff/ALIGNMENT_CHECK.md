@@ -9,7 +9,7 @@ Mark each line ✅ (agree), ✏️ (correct it) or ❌ (wrong).
 **Supporting lines**
 
 1. **Engine: TBE core, unchanged.** That means the d100 roll, success levels, crits, the opposed roll, two-die hit location, wounds, Shock and the death threshold.
-   - Implemented in `sim/tbe.py` and checked by 35 tests.
+   - Implemented in `sim/tbe.py` and checked by 40 tests.
 2. **Setting truth: Dune: Adventures in the Imperium.** It decides what exists and how it behaves. Its 2d20 system is not used.
    - Sources: DC p.23 (lasguns and shields), p.174 (skirmish), p.194-196 (assets).
 3. **Numbers come from the nearest proven source:**
@@ -51,12 +51,15 @@ Mark each line ✅ (agree), ✏️ (correct it) or ❌ (wrong).
 | A1 | Lasgun Dmg 6, using the M16A2 anchor | `dune.toml` |
 | A2 | The +20 firearm bonus carries over from T2K | `dune.toml` |
 | A3 | Armor AP = Only War AP | gear draft |
-| A4 | Kindjal = shortsword, bodkin = dagger, crysknife = dagger + poison | `dune.toml`, gear draft |
+| A4 | Kindjal and crysknife = shortsword, bodkin = dagger, venom separate | `dune.toml`, gear draft |
 | A5 | A semi-shield covers the Body plus one side, with the head always open | `dune.toml` |
 | A6 | Test duels are between equals: the defender parries at the attacker's skill | `dune.toml` |
 | A7 | One attack per round. Initiative, Move and Charge aren't modelled. | `dune.py` |
 | A8 | A fight ends at Shock or death | `dune.toml` |
 | A9 | DT 20, Toughness 0 (TBE starting human) | `dune.toml` |
+| A11 | A blade that circumvents a Holtzman field ignores worn armor | `dune.toml`, gear draft |
+| A12 | Stunner pellets can circumvent a Holtzman field | `dune.toml`, gear draft |
+| A13 | Faction talent mechanics | `DUNE_TALENTS_DRAFT.md` |
 | A10 | Dune canon wins any conflict with a TBE or Only War number | gear draft |
 
 ## 4. Pre-mortem: if this fails, it fails here

@@ -1,9 +1,11 @@
-# Dune gear for TBE: draft v0.1
+# Dune gear for TBE: draft v0.2
 
 Each item has three layers:
 - **Setting behavior** (Dune: Adventures in the Imperium Core Rulebook): what the item does in the fiction. This always wins.
 - **Reference stats** (Only War Core Rulebook): the nearest 40k equivalent's numbers.
-- **TBE stats**: provisional. Nothing here is final until the simulator has tested it.
+- **TBE stats**: provisional. §3 is the play list. §4 shows what the simulator says about it.
+
+**New in v0.2** (all [NEW], my rulings to accept or change): stunner, poison, shield over armor, pulse-sword, crysknife, hazards, prices.
 
 Sources:
 - **Dune core (DC):** p.23 (lasguns, shields and the Great Convention), p.167-175 (conflict, defensive assets, dueling, skirmish), p.193-196 (asset listings), Slow Blade talent.
@@ -42,70 +44,108 @@ Sources:
 |---|---|
 | Full shield vs ranged | The attack does no damage, even with Circumvent Shield. No roll is needed. **Built.** |
 | Full shield vs melee | **Circumvent Shield, as written in TBE**: a weapon maneuver, gated on rolled SL, costing the weapon's `CS` column **+1 against a Holtzman field** (dagger, shortsword and rapier 3, broadsword 4, longsword 5-6). It is the slow blade. Without it, a melee hit does no damage. Ordinary TBE shields keep the CS cost as written. **Built in the simulator** (§4). |
-| Slow Blade talent | Lowers the Circumvent Shield cost, or lets a crit grant it free. **Open.** |
+| Slow Blade talent | TBE's Shield Maneuver: Circumvent Shield costs 1 less SL with one Combat skill. |
 | Semi-shield | The wearer declares the covered locations (Body plus one side, per DC). Hits there count as a full shield. Attackers reach the gaps with Choose Location or a lucky roll, which uses TBE's two-die hit location directly. **Built** (simulated as Body, L Arm and L Leg). |
-| Shield plus armor | Allowed, but the wearer takes TBE's own armor penalties. **Open.** |
+| Shield plus armor | **The slow blade finds the gap.** A hit that circumvents a Holtzman field ignores worn armor. Armor under a shield still costs its penalties, so few bother. Switch: `keys.slow_blade_finds_gap`. |
+| Shield on open sand [NEW] | Roll D6 each round it is on. On a 1, a worm is coming. |
 | Shielded wearer firing | Not allowed |
 
 **The lasgun-shield interaction stays a setting rule, not a combat mechanic.** Per DC p.23, either the shield or the lasgun explodes (chosen at random) with pseudo-atomic force, and the Great Convention ends the House, and the game. It needs no stat line.
 
 ## 3. Item list
 
-Items are listed in DC asset order. Every TBE stat is provisional (`?` = open).
-
-### Ranged
-
-| Dune item | Setting behavior (DC) | OW analog | OW stats | TBE Dmg / Pierce / notes |
-|---|---|---|---|---|
-| Lasgun (rifle) | Continuous-beam laser with a 30-shot cell. Expensive, sometimes unreliable, and catastrophic against shields. | M36 lasgun | 1d10+3 E, Pen 0, Reliable | 6 / 0 / cell 30 |
-| Lasgun (pistol) | Same beam in pistol form | Laspistol | 1d10+2 E, Pen 0 | 4 / 0 |
-| Maula pistol | Spring-fired, silent, poison darts, accurate to 40 m. Concealable, Quiet. | Needle pistol | 1d10 R, Pen 0, Accurate, Toxic (5) | 3 / 0 / poison (§3, Poison) |
-| Rifle (non-lasgun) | Projectile rifle (the Rifle skill covers it) | Autogun / stub weapons | 1d10+3 I, Pen 0 | 6 / 0 |
-| Slow-pellet stunner | Named in DC; behavior vs shields **open** | ? | ? | ? Ask: can it pass a shield? |
+Prices are in coin, on the same scale as TBE silver. Columns are TBE's: CL Choose Location, CS Circumvent Shield, Dis Disarm, T Trip. Against a Holtzman field, CS costs 1 more.
 
 ### Melee
 
-| Dune item | Setting behavior (DC) | OW analog | OW stats | TBE Dmg / Pierce / notes |
-|---|---|---|---|---|
-| Blade (dagger, sword, rapier) | Penetrates a shield if used correctly. Plasteel or damasteel. | TBE dagger / rapier / broadsword | TBE native | 1 / 2 (Defensive) / 4; Slow Strike |
-| Kindjal | 18-22 cm curved blade that slips through shields. Common among noble Houses. | TBE shortsword (or dagger) | TBE native | 2 / 0 |
-| Bodkin | Tiny stabbing blade. Concealable, Quiet. | TBE dagger | TBE native | 1 / 0 (Piercing 5 on a prone or grappled foe) |
-| Crysknife | Sandworm tooth, often poisoned, effective against shields. Minimum Quality 1. Sacred. | TBE dagger + poison | TBE native | 1-2 / 0 / poison |
-| Pulse-sword | Vibro-blade that disrupts thinking-machine circuitry. Draws worms on Arrakis. | TBE broadsword + OW mono upgrade | TBE 4, OW mono Pen +2 | 4 / 2? |
+| Item | Use TBE's | Dmg | CL / CS / Dis / T | Price | Notes |
+|---|---|---|---|---|---|
+| Bodkin | Dagger | 1 | 2 / 2 / 5 / 6 | 20 | Easy to hide. Piercing 5 on a prone or grappled foe. |
+| Kindjal | Shortsword | 2 | 2 / 2 / 5 / 6 | 60 | The House sidearm |
+| Crysknife | Shortsword | 2 | 2 / 2 / 5 / 6 | Never sold | Often carries venom. Showing one to outsiders has consequences. |
+| Rapier | Rapier | 2 | 2 / 2 / 4 / 7 | 100 | Defensive: +10 to parry |
+| Sword | Broadsword | 4 | 3 / 3 / 4 / 5 | 100 | |
+| Pulse-sword | Broadsword | 4 | 3 / 3 / 4 / 5 | 300 | Piercing 2. On open sand, it calls worms as a shield does. |
 
-### Armor and defense
+- **Crysknife changed.** I had it as a dagger. DC gives it the kindjal's length, so it now has the kindjal's numbers.
+- **A fine blade** from mustering out has one TBE masterwork improvement.
 
-| Dune item | Setting behavior (DC) | OW analog | OW AP | TBE AP |
+### Ranged
+
+All get the +20 firearm bonus (assumption A2). None can be fired from inside a shield.
+
+| Item | Dmg | CL / CS | Ammo | Price | Notes |
+|---|---|---|---|---|---|
+| Lasgun | 6 | 5 / no | D12 | 400 | Hitting a shield triggers the Great Convention rule in §2 |
+| Laspistol | 4 | 5 / no | D10 | 250 | Same |
+| Projectile rifle | 6 | 5 / no | D10 | 200 | |
+| Maula pistol | 3 | 5 / no | D8 | 150 | Silent, easy to hide, to 40 m. Darts can carry venom. |
+| Stunner | 1 | 5 / 5 | D8 | 200 | Slow pellets: may use Circumvent Shield. Carries sleep drug. |
+
+Ammo is TBE's Supply Die, instead of counting shots.
+
+### Armor and shields
+
+Armor prices are per piece, as in TBE.
+
+| Item | Use TBE's | AP | Price | Penalties |
 |---|---|---|---|---|
-| Body armor (soldier) | Used by soldiers without shields. Heavier armor raises Difficulty and the complication range on movement. | Flak vest / Guard flak | Body 3 / All 4 | 3 / 4 |
-| Heavy armor | Same, heavier | Carapace / TBE mail-plate | 5-6 / TBE 5-7 | 5-6, with TBE's armor penalties (e.g. mail: Stealth, Dodge −10) |
-| Jubba cloak | Survival and heat regulation, not protection | none | none | none |
-| Stillsuit | Water recovery (survival gear) | none | none | none; it belongs in the survival rules |
-| Personal shield | §2 | Force field (reference only) | none | §2 |
-| Semi-shield | §2 | none | none | §2 |
+| Vest (body only) | Leather | 3 | 60 | None |
+| Battle dress | Reinforced Leather | 4 | 100 | Stealth, Dodge and Athletics -5 |
+| Heavy armor | Scale | 6 | 250 | Stealth, Dodge and Athletics -15, Perception -10 with the helmet |
+| Semi-shield | §2 | | 250 | Body and one side. You choose the side each round. |
+| Personal shield | §2 | | 500 | You can't fire out |
 
 ### Poison
 
-- **DC:** crysknife poison raises the asset's Quality, and maula darts carry poison.
-- **OW Toxic (X):** after damage gets through, the victim makes a Toughness test at −10×X or takes an extra 1d10 that armor can't stop.
-- **TBE proposal (speculative):** if a hit draws blood, the victim rolls Endurance at −10×X. On a failure, the poison deals its rating as a Damaging hazard to the struck location.
+TBE has its own poison format (p.191-192), so I dropped the Only War conversion. A coated weapon holds one dose, spent on the first wound it causes.
 
-## 4. What the simulator needs next
+| Poison | Resist | If not | Delivery | Onset | Price |
+|---|---|---|---|---|---|
+| Venom (crysknife, dart) | Endurance DoS vs 6 | A second wound in the same place, 6 WP less your SLs | Coating | Instant | 80 |
+| Weak venom | Endurance DoS vs 3 | Same, 3 WP less your SLs | Coating | Instant | 40 |
+| Sleep drug | Endurance vs 1 | Out for an hour | Pellet or coating | 3 rounds | 40 |
+| Chaumas (food), chaumurky (drink) | Endurance DoS vs 10 | A Body wound, 10 WP less your SLs | Swallowed | 1 minute | 150 |
 
-1. A **native OW model** (`native_ow.py`), built like `native.py`: d100 with degrees of success, 1d10+X damage, minus AP and Toughness Bonus, against Wounds and critical tables. It checks firearm pacing only, since melee uses TBE's own numbers.
-2. ~~A melee path in TBE~~ **Done**: `sim/dune.py` + `sim/dune.toml`. Parry is an opposed roll, with Melee or Dodge as the defense skill. The defender's SL reduce the DoS, which is the existing opposed cascade.
-3. ~~Shields~~ **Done**: TBE shield AP, Circumvent Shield, Holtzman full and semi shields. Results are in `sim/out/dune/report.md`.
-4. **Calibration order**:
-   1. firearms (the T2K anchor checks the keys)
-   2. melee vs OW
-   3. the Slow Strike cost, so shielded duels last as long as unshielded ones, or longer
-   4. poison
+**Poison snooper** (100): finds poison in food or drink before you taste it, no roll. A poisoner has to beat the snooper first, or use something it doesn't know.
 
-## 5. Questions for the designer
+### Assassin's tools
 
-1. Do slow-pellet stunners pass shields? (Dune lore suggests yes, but DC's listing doesn't say.)
-2. ~~Slow Strike as maneuver or threshold~~ Settled: it is TBE's own Circumvent Shield maneuver.
-3. ~~TBE parry~~ Settled: an opposed roll with Melee or Dodge skill.
-5. ~~Holtzman CS surcharge~~ Settled: +1 (`keys.holtzman_cs_surcharge`). Light blades are 1.2-1.4x slower against a full shield, broadsword 1.45-1.9x, two-handed longsword 1.7-2.5x.
-6. What does the rapier's Defensive trait do? It isn't modelled yet.
-4. Shield plus armor: allow it with a penalty, or forbid it?
+- **Hunter-seeker** (600, rarely for sale): someone hidden nearby steers it with Stealth, against your Dodge. It wounds for 1 and carries venom. It can barely see: stand still, and it needs a Hard (-20) roll to find you. It drifts slowly enough to use Circumvent Shield, at 3 SL.
+- **Poisoned tooth** (200): everyone close by, you included, resists Endurance DoS vs 10. A snooper misses it.
+
+### Desert kit
+
+- **Stillsuit** (200): with one, thirst costs nothing for weeks. Without one, take 2 Fatigue for each day in open desert.
+- **Bad fit:** 1 Fatigue a day, until someone who knows fixes it (Survival).
+- **Jubba cloak** (30): a tent, a hammock and shade. Counts as Gear.
+
+## 4. What the simulator says
+
+Duel between equals at skill 50. Shots are dodged at 30%. 5,000 fights per cell, 30 rounds at most. Mean rounds, with the share that finish if under 98%:
+
+| Weapon | Nothing | Vest | Battle dress | Semi-shield | Full shield |
+|---|---|---|---|---|---|
+| Kindjal | 8.5 | 10.2 | 14.3 (76%) | 8.9 | 11.5 (95%) |
+| Crysknife, venom | 5.0 | 6.2 | 10.1 (90%) | 5.8 | 7.5 |
+| Rapier | 8.4 | 10.0 | 14.3 (76%) | 8.9 | 11.8 (95%) |
+| Sword | 6.5 | 8.4 | 12.5 (90%) | 8.7 | 12.3 (88%) |
+| Pulse-sword | 6.6 | 7.6 | 8.4 | 9.0 | 12.1 (88%) |
+| Laspistol | 3.5 | 4.5 | 6.1 | 5.9 | Never |
+| Maula, venom | 2.2 | 3.0 | 4.1 | 3.8 | Never |
+| Stunner | 4.0 | 5.2 | 6.5 | 5.7 | 9.6 (96%) |
+
+- **Shields hold:** nothing fast gets through. A stunner can, and ends a shielded fight about two rounds sooner than a kindjal.
+- **Venom** takes roughly a third off a shielded duel.
+- **Battle dress slows knives badly.** The pulse-sword is the answer to it, and no better than a sword against a shield.
+- **Shield over armor:** with armor counting, up to 39% of duels at skill 50 stalled (kindjal against battle dress under a shield). With "finds the gap", they run like any shielded duel.
+- **Rapier:** no better than a kindjal on attack. If the defender holds one, duels run about a round longer.
+
+Not simulated: prices, hunter-seeker, swallowed poison, thirst, worms.
+
+Rerun: `python3 sim/dune.py --out sim/out/dune_gear --trials 5000 --set run.skills=[50] --set 'run.weapons=[...]' --set 'run.targets=[...]'`, with names from `sim/dune.toml`.
+
+## 5. Still open
+
+1. **Low-skill duels drag.** At skill 30, most shielded fights still don't finish in 30 rounds. Gear doesn't fix that.
+2. **Firearm pace.** The +20 came from Twilight: 2000. Nothing Dune-native has tested it.

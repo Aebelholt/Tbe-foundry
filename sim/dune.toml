@@ -19,6 +19,7 @@ out_dir = "sim/out/dune"
 
 [keys]
 holtzman_cs_surcharge = 1      # Circumvent Shield vs a Holtzman field costs weapon CS + this (designer ruling)
+slow_blade_finds_gap = true    # PROPOSED: a hit that circumvents a Holtzman field ignores worn armor
 firearm_bonus = 20             # PROVISIONAL: calibrated vs T2K 4e, not vs Dune/Only War
 damage_mult = 3
 armor_mult = 3
@@ -63,6 +64,7 @@ prone = false
 
 [defender]
 parry = "mirror"     # defence % = attacker's skill (duel of equals); or a number
+parry_bonus = 0      # 10 = the defender holds a Defensive weapon (rapier, parrying dagger)
 ranged_defence = 30  # Dodge % vs ranged attacks (T2K average soldier: C/D)
 endurance = 30
 toughness = 0
@@ -108,6 +110,64 @@ dmg = 6
 cl_cost = 5
 cs_cost = 5              # TBE missile CS; cannot pass a Holtzman field anyway
 
+# ---- gear pass (v0.2). Not in the default run; see handoff/DUNE_GEAR_DRAFT.md for the command.
+# venom = X in "Endurance DoS vs X" (TBE poison format); one dose, spent on the first wound.
+# drug_delay = rounds until a failed Endurance roll puts the target out.
+# slow = a pellet slow enough to use Circumvent Shield against a Holtzman field.
+[weapon.crysknife]       # same length as a kindjal (DC p.195), so the same numbers
+melee = true
+dmg = 2
+cl_cost = 2
+cs_cost = 2
+
+[weapon.crysknife_venom]
+melee = true
+dmg = 2
+cl_cost = 2
+cs_cost = 2
+venom = 6
+
+[weapon.kindjal_venom3]
+melee = true
+dmg = 2
+cl_cost = 2
+cs_cost = 2
+venom = 3
+
+[weapon.pulse_sword]     # broadsword + Only War mono (Pen 2)
+melee = true
+dmg = 4
+cl_cost = 3
+cs_cost = 3
+pierce = 2
+
+[weapon.lasgun_pistol]
+melee = false
+dmg = 4
+cl_cost = 5
+cs_cost = 5
+
+[weapon.maula]
+melee = false
+dmg = 3
+cl_cost = 5
+cs_cost = 5
+
+[weapon.maula_venom]
+melee = false
+dmg = 3
+cl_cost = 5
+cs_cost = 5
+venom = 6
+
+[weapon.stunner]
+melee = false
+slow = true
+dmg = 1
+cl_cost = 5
+cs_cost = 5              # TBE missile CS
+drug_delay = 3
+
 # ------------------------------------------------ targets
 # armor: location -> AP. shield_ap: TBE shield. holtzman: covered locations.
 [target.none]
@@ -126,4 +186,18 @@ holtzman = ["Body", "L Arm", "L Leg"]
 
 [target.holtzman_full]
 armor = {}
+holtzman = ["Body", "R Arm", "L Arm", "R Leg", "L Leg", "Head"]
+
+[target.vest]            # Only War flak vest, 1:1
+armor = { Body = 3 }
+
+[target.battle_dress]    # Only War Guard flak
+armor = { Body = 4, "R Arm" = 4, "L Arm" = 4, "R Leg" = 4, "L Leg" = 4, Head = 4 }
+
+[target.shield_vest]     # Holtzman field over a vest
+armor = { Body = 3 }
+holtzman = ["Body", "R Arm", "L Arm", "R Leg", "L Leg", "Head"]
+
+[target.shield_dress]    # Holtzman field over battle dress
+armor = { Body = 4, "R Arm" = 4, "L Arm" = 4, "R Leg" = 4, "L Leg" = 4, Head = 4 }
 holtzman = ["Body", "R Arm", "L Arm", "R Leg", "L Leg", "Head"]

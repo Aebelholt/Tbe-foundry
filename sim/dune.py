@@ -41,16 +41,31 @@ def defence(w, skill, cfg):
     d = cfg["defender"]
     if not w["melee"]:
         return d["ranged_defence"]
-    return skill if d["parry"] == "mirror" else d["parry"]
+    return (skill if d["parry"] == "mirror" else d["parry"]) + d.get("parry_bonus", 0)
+
+
+def dose(t, w, loc, cfg, rng):
+    """One dose, spent on the first wound. Venom: Endurance DoS vs X, the rest is
+    a second wound in the same place. Drug: Endurance vs 1 or out after a delay.
+    Returns rounds until the target drops, or None."""
+    r = tbe.resolve(tbe.d100(rng), t.endurance, cfg["tbe"])
+    if w.get("venom"):
+        tbe.apply_wound(t, loc, max(0, w["venom"] - r.sl), rng, cfg["tbe"])
+    return w["drug_delay"] if w.get("drug_delay") and not r.success else None
 
 
 def fight(w, skill, tname, cfg, rng):
     t = target(tname, cfg)
     dfn = defence(w, skill, cfg)
-    log = []
+    log, dosed, drops = [], not (w.get("venom") or w.get("drug_delay")), None
     for rnd in range(1, cfg["run"]["max_rounds"] + 1):
-        log.append(tbe.attack(t, w, skill + w["bonus"], dfn, cfg, rng))
-        if tbe.incapacitated(t, cfg["incapacitation"]):
+        out = tbe.attack(t, w, skill + w["bonus"], dfn, cfg, rng)
+        log.append(out)
+        if out["wounded"] and not dosed:
+            dosed = True
+            delay = dose(t, w, out["wound_loc"], cfg, rng)
+            drops = rnd + delay if delay else None
+        if tbe.incapacitated(t, cfg["incapacitation"]) or (drops and rnd >= drops):
             return rnd, log, t.dead
     return None, log, False
 

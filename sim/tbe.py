@@ -142,7 +142,7 @@ def effective_ap(target, loc, weapon, keys, pierce_maneuver, rules):
     mod = weapon["armor_mod"]
     if mod > 0 and (worn > 0 or keys["plus_mod_hits_unarmored"]):
         worn += mod * keys["ap_per_plus"]
-    pierce = -mod * keys["pierce_per_minus"] if mod < 0 else 0
+    pierce = weapon.get("pierce", -mod * keys["pierce_per_minus"] if mod < 0 else 0)
     if pierce_maneuver and worn >= rules["pierce_armor_min_ap"]:
         pierce = pierce + rules["pierce_armor_value"] if keys["pierce_stacks"] else max(pierce, rules["pierce_armor_value"])
     return max(0, worn - pierce)   # Piercing only bypasses worn armor
@@ -156,9 +156,12 @@ def circumvent_cost(target, weapon, keys):
 
 def hit_wp(target, loc, weapon, dos, pierce, circumvent, keys, rules):
     """WP one hit deals at loc, with shields. Holtzman: ranged never harms a
-    covered location; melee harms it only with Circumvent Shield."""
-    if loc in target.holtzman and not (weapon.get("melee") and circumvent):
+    covered location; melee, or a slow pellet (weapon.slow), harms it only with
+    Circumvent Shield."""
+    if loc in target.holtzman and not ((weapon.get("melee") or weapon.get("slow")) and circumvent):
         return 0
+    if loc in target.holtzman and keys.get("slow_blade_finds_gap"):
+        return wound_wp(weapon["dmg"], dos, 0, keys)
     ap = effective_ap(target, loc, weapon, keys, pierce, rules)
     if not circumvent:
         ap += target.shield_ap
@@ -304,6 +307,7 @@ def attack(target, weapon, skill, dodge, cfg, rng):
     for hloc, hwp in hits:
         if hwp > 0:
             out["wounded"] = True
+            out.setdefault("wound_loc", hloc)
             out["wp"] += hwp
             out["impaired"] |= apply_wound(target, hloc, hwp, rng, rules)
     return out
