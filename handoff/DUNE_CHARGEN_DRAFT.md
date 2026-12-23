@@ -85,7 +85,21 @@ Don't forget the TBE Human bonus: one Savvy skill, one Expertise level, one Tale
 
 After that, Talents raise them, at 5 XP each: Inner Strength (+1 Resolve), Combat Awareness (+1 Initiative), Tough (+1 Toughness), Not Today, Death (+2 Death Threshold).
 
-**The two Ability Scores** [TBE, p.86] each also give one Expertise level, one Talent off their list and a descriptor.
+**Ability Scores** [TBE, p.86]: Strength, Dexterity and the rest have no numbers. Pick the **two** your character is gifted in, or roll 1D6 twice. Each one gives:
+
+- **+5** to every skill on its line
+- **one Expertise level** in one of those skills
+- **one Talent** off its line
+- **a descriptor**, a word like Nimble or Shrewd. It works as a trait that can only help.
+
+| D6 | Score | Skills (Dune names) | Talents |
+|---|---|---|---|
+| 1 | **Strength** | Melee: Medium, Melee: Heavy, Thrown, Athletics, Pilot, Intimidate | Powerful Blow, Sweeping Attack, Strong Back |
+| 2 | **Dexterity** | Dodge, Melee: Light, Firearms, Ride, Sleight of Hand, Stealth | Combat Awareness, Quick and Quiet, Quickdraw |
+| 3 | **Constitution** | Might, Endurance, Survival, Track, Craft: Practical | Enduring Watch, Not Today Death, Mettle |
+| 4 | **Intelligence** | Locks & Traps, Protocol, Wit, History, Forbidden Tech, Commerce, Common Lore | Tactician, Travel Planner, Inner Strength |
+| 5 | **Wisdom** | Perception, Willpower, Insight, Craft: Artistic, Faith, Heal, Ecology | Combat Awareness, Fearless, I See Your Mind |
+| 6 | **Charisma** | Deceive, Inspire, Perform, Persuade, Seduce, Streetwise | Feint, Press the Point, Allow Me To Introduce |
 
 **Expertise** [TBE, p.54] is a floor under a success: Ex2 gives at least 2 SL, Ex3 at least 3. It does nothing on a failure. Write it beside the skill.
 
