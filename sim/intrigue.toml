@@ -14,7 +14,7 @@ success = 11             # static outcome table: 6 cost, 11 success, 16 benefits
 victory = 15             # contest
 repeat_max = 2           # same skill at most twice in a row, never right after it failed
 leverage_per_roll = 3
-strikes = 2              # Suspicion hits before you are caught: TBE 1, ours 2 (suspected, then caught)
+strikes = 2              # Suspicion hits before you are caught: TBE 1; designer ruling 2 (suspected, then caught)
 
 [audience]               # Tolerance before the solo bonus, by stance
 Hostile = 2

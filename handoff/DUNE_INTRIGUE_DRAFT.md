@@ -65,7 +65,7 @@ A secret does one of these at a time:
 
 - Roll whatever skill fits the moment. Every 3 SLs is one clue.
 - After the allowed failures, roll D10 after every roll. Equal to or under the rolls so far, and you're noticed.
-- **First time, you're suspected. Second time, you're caught.** [NEW, TBE catches you on the first]
+- **First time, you're suspected. Second time, you're caught.** [NEW, settled. TBE catches you on the first.]
 - **You can leave** any time before that, and keep your clues.
 
 | Security [NEW] | To reach the goal | Failures allowed | Rolls |
@@ -160,4 +160,3 @@ Not tested: the plan's pace in play, agents, Status swings, Special Reactions.
 
 1. **How long is a turn?** A week suits politics. A day suits one city.
 2. **How hard should the plan push?** Dropping the D10 to a D8 makes it move faster.
-3. **Second strike:** keep the warning step, or use TBE's one strike for a harsher game?

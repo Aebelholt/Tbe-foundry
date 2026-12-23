@@ -44,6 +44,7 @@ Mark each line ✅ (agree), ✏️ (correct it) or ❌ (wrong).
 - Holtzman shields add a +1 surcharge.
 - A blade that circumvents a Holtzman field ignores worn armor.
 - Pressing: when both duelists are under 40, each round in a row without a wound gives both +10 to attack, up to +30.
+- Infiltration: the first Suspicion hit is a warning, the second means caught.
 - Parry is a Melee or Dodge roll, and the defender's SL reduce the DoS.
 - Stepped DoS against armor (from T2K).
 
