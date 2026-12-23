@@ -85,6 +85,28 @@ yield = true
 press = 0
 surcharge = 1
 pc_resolve = true
+[option.solo]                  # book_resolve plus Solo Constitution: D20 Wound Die for you (p.483)
+unbalance = true
+yield = true
+press = 0
+surcharge = 1
+pc_resolve = true
+pc_wound_die = 20
+[option.solo_yield]            # and you give up once half your Death Threshold is gone
+unbalance = true
+yield = true
+press = 0
+surcharge = 1
+pc_resolve = true
+pc_wound_die = 20
+pc_yields_at = 0.5
+[option.resolve_yield]         # same choice without Solo Constitution
+unbalance = true
+yield = true
+press = 0
+surcharge = 1
+pc_resolve = true
+pc_yields_at = 0.5
 [option.adopted]               # designer ruling: book, plus pressing when both skills are under press_below
 unbalance = true
 yield = true

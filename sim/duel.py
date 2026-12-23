@@ -74,6 +74,7 @@ def duel_once(match, opt, w, duel, cfg, rng):
     tn = duel["run"]["target"]
     pc = Fighter(match["pc"], dune.target(tn, cfg))
     pc.t.resolve_vs_shock = opt.get("pc_resolve", False)
+    pc.t.wound_die = opt.get("pc_wound_die", 0)
     npc = Fighter(match["npc"], dune.target(tn, cfg), match["ferocity"])
     step = opt["press"] if max(match["pc"], match["npc"]) < opt.get("press_below", 1000) else 0
     quiet = 0
@@ -91,6 +92,8 @@ def duel_once(match, opt, w, duel, cfg, rng):
             wounded |= hurt
             if out:
                 return rnd, who, out
+            if d is pc and pc.t.total_wp >= opt.get("pc_yields_at", 9) * pc.t.death_threshold:
+                return rnd, who, "yield"
         quiet = 0 if wounded else quiet + 1
     return None, None, None
 
@@ -111,6 +114,7 @@ def sweep(duel, cfg):
                          "done": sum(x < cap for x in length) / n,
                          "pc_wins": sum(who == "pc" for _, who, _ in res) / n,
                          "pc_loses": sum(who == "npc" for _, who, _ in res) / n,
+                         "dead": sum(who == "npc" and how == "dead" for _, who, how in res) / n,
                          "yields": sum(how == "yield" for _, _, how in res) / n})
     return rows
 
@@ -119,14 +123,14 @@ def report(rows, duel):
     r, cap = duel["run"], duel["run"]["max_rounds"]
     L = [f"# Two-sided duel, {r['weapon']} against {r['target']} on both sides ({r['trials']} fights per cell)", "",
          f"Median and slowest-tenth rounds count unfinished fights as over {cap}. Options are in `sim/duel.toml`.", "",
-         "| match | option | median rounds | slowest tenth | done by 10 | done by " + str(cap) + " | you win | you lose | ends in yielding |",
-         "|---|---|---|---|---|---|---|---|---|"]
+         "| match | option | median rounds | slowest tenth | done by 10 | done by " + str(cap) + " | you win | you lose | you die outright | ends in yielding |",
+         "|---|---|---|---|---|---|---|---|---|---|"]
     f = lambda x: f"{cap}+" if x > cap else f"{x:g}"
     for m in duel["match"]:
         for x in rows:
             if x["match"] == m["name"]:
                 L.append(f"| {x['match']} | {x['option']} | {f(x['median'])} | {f(x['p90'])} | {x['by10']:.0%} | {x['done']:.0%} "
-                         f"| {x['pc_wins']:.0%} | {x['pc_loses']:.0%} | {x['yields']:.0%} |")
+                         f"| {x['pc_wins']:.0%} | {x['pc_loses']:.0%} | {x['dead']:.0%} | {x['yields']:.0%} |")
     return "\n".join(L) + "\n"
 
 

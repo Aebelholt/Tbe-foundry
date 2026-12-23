@@ -23,7 +23,7 @@ Mark each line ✅ (agree), ✏️ (correct it) or ❌ (wrong).
    - **Lasgun hitting a shield:** the Great Convention event, which is a setting rule, not a combat result.
    - Evidence: `sim/out/dune/report.md`.
 5. **Validation: simulate before playing.** There is no reference engine yet, so we judge slowdown ratios against an unshielded target.
-6. **Play layer (later):** the master spec's GM rules plus the solo kit's loop of adapter, `ready` checks, saves and recorded rulings.
+6. **Play layer (later):** the master spec's GM rules plus the solo kit's loop of adapter, `ready` checks, saves and recorded rulings. Drafted in `DUNE_SOLO_LOOP_DRAFT.md`.
 
 ## 2. Scope line
 
@@ -62,6 +62,7 @@ Mark each line ✅ (agree), ✏️ (correct it) or ❌ (wrong).
 | A8 | A fight ends at Shock or death | `dune.toml` |
 | A9 | DT 20, Toughness 0 (TBE starting human) | `dune.toml` |
 | A12 | Stunner pellets can circumvent a Holtzman field | `dune.toml`, gear draft |
+| A15 | Solo loop additions tagged [NEW] | `DUNE_SOLO_LOOP_DRAFT.md` |
 | A14 | Intrigue additions tagged [NEW] | `DUNE_INTRIGUE_DRAFT.md` |
 | A13 | Faction talent mechanics | `DUNE_TALENTS_DRAFT.md` |
 | A10 | Dune canon wins any conflict with a TBE or Only War number | gear draft |

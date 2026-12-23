@@ -72,6 +72,14 @@ class Duel(unittest.TestCase):
         for pc, npc in ((40, 35), (35, 40), (50, 50)):
             self.assertEqual(lives(pc, npc, "adopted"), lives(pc, npc, "book"))
 
+    def test_yielding_early_saves_your_life(self):
+        w, m = dune.weapon("kindjal", CFG, 0), {"pc": 70, "npc": 80, "ferocity": 4}
+
+        def deaths(opt):
+            rng = random.Random(1)
+            return sum(duel.duel_once(m, D["option"][opt], w, D, CFG, rng)[1:] == ("npc", "dead") for _ in range(1000))
+        self.assertLess(deaths("solo_yield"), deaths("solo") / 2)
+
     def test_even_fight_is_even(self):
         rng, w = random.Random(1), dune.weapon("kindjal", CFG, 0)
         m = {"pc": 50, "npc": 50, "ferocity": 2}

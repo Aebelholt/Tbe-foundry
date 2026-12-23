@@ -125,6 +125,7 @@ class Target:
     prone: bool = False
     resolve_spent: bool = False
     shield_ap: int = 0            # TBE shield: AP vs every attack unless circumvented
+    wound_die: int = 0            # 0 = the rules' Wound Die; 20 = Solo Constitution (p.483)
     holtzman: tuple = ()          # locations covered by a Holtzman field (all six = full shield)
 
     @property
@@ -193,7 +194,7 @@ def apply_wound(target, loc, wp, rng, rules):
     if target.total_wp >= target.death_threshold:
         target.dead = True
 
-    die = rules["wound_die"]
+    die = target.wound_die or rules["wound_die"]
     face = rng.randint(1, die)
     impaired = face != die and face + target.toughness <= target.wp[loc]
     if not impaired:
