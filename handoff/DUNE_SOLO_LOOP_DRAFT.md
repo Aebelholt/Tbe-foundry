@@ -94,6 +94,7 @@ DICE
 - The enemy's plan: add --sealed, then read the last line of sealed.log yourself.
   Tell the player only that the roll was made, and show the trace if it moves.
 - Roll only when a table or a rule calls for it. No spare rolls.
+- Before you quote odds, check them against the sheet in play, not a typical one.
 - Before a roll, say the skill, the modifier and what failure costs.
 - Failure changes the situation. Never soften it, and never let it dead-end.
 

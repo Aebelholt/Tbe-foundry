@@ -64,6 +64,8 @@ A lie that works becomes a secret about you. Write down who believes it, and wha
 | 11-15 | Yes |
 | 16+ | Yes, and something you didn't ask for |
 
+**A friend** needs one roll, not an audience, when you ask for something that costs them. 1-2 SL is a small help, once. 3 or more is what you asked for. [NEW]
+
 ### Contest: you and a rival, in front of someone who decides [TBE, competitive encounter p.254]
 
 - Take turns. SLs build your case or cut theirs. First to 15 wins.
@@ -76,6 +78,8 @@ A lie that works becomes a secret about you. Write down who believes it, and wha
 - After the allowed failures, roll D10 after every roll. Equal to or under the rolls so far, and you're noticed.
 - **First time, you're suspected. Second time, you're caught.** [NEW, settled. TBE catches you on the first.]
 - **You can leave** any time before that, and keep your clues.
+- **Getting out** [NEW, from the third test] is free with what you know and what fits in a sleeve. Carrying something bigger is one more roll. If it fails, you're out, but you choose: drop it, or be suspected. If you already were, you're caught.
+- **A critical success** [NEW] also gives you a Fact you weren't looking for, about the place or someone in it. Once per infiltration.
 
 | Security [NEW] | To reach the goal | Failures allowed | Rolls |
 |---|---|---|---|
@@ -123,7 +127,8 @@ One turn is **a week**, or **a day** when the story stays in one city. Choose wh
 ## 6. When it turns to blades
 
 - **Draw in an audience and it's over.** Your SLs are lost. [TBE p.259]
-- **Challenge.** An insult in public can be answered with a duel. Use the duel rules in the gear draft, §5. Refusing costs 1 Status. [NEW]
+- **Challenge.** An insult in public can be answered with a duel. Use the duel rules in the gear draft, §5. Refusing costs 1 Status. At Status 0, everyone in the web who hears of it drops one stance instead. [NEW]
+- **After a duel** [NEW]: the terms are kept, whoever lost. The loser's stance stays where it was. Give back something you won, or could have used, and it rises one step.
 - **Kanly** [DC]: a declared feud, with rules on weapons and on who may be harmed. Break them, and your enemy starts the Landsraad contest with 4 SLs. [NEW]
 - **Poison** is an infiltration. Reaching the goal delivers it. The snooper is part of the security.
 

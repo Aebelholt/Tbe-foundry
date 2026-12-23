@@ -90,4 +90,4 @@ Mark each line ✅ (agree), ✏️ (correct it) or ❌ (wrong).
 - Every gear item has TBE stats with a source or a recorded ruling.
 - Shielded and unshielded duels at skill 50 end in about 6 rounds (set by you; met with shields, median 6; unshielded not rechecked two-sided).
 - Skill-30 fighters don't stall, or stalling is an accepted feature with a way out (Withdraw, Compel Surrender).
-- One full solo session is played with the kit loop, and its scorecard is filled in. *Session 1 played, see `PLAYTEST_LOG.md`. Combat, infiltration, contest and travel still to try.*
+- One full solo session is played with the kit loop, and its scorecard is filled in. *Three played, see `PLAYTEST_LOG.md`. Contest and travel still to try.*
