@@ -50,6 +50,8 @@ Every number is tunable: `sim/house.toml` and `sim/chargen.toml`.
 
 ### Name the crisis
 
+Running the House after this: `DUNE_HOUSE_PLAY_DRAFT.md`.
+
 Answer four questions before you roll a life:
 
 1. What is lost, or about to be?
@@ -259,5 +261,4 @@ The rolls link up: the secret from the second term is the half that's true.
 ## Open
 
 1. **Which House, and what year?** Roll or choose. I haven't assumed either.
-2. **House play.** SIFRP's House Fortunes roll could run the House between adventures. Left out until you want it.
-3. **Age rolls.** T2K also wears down attributes with age. I left it out because TBE's Old band already charges for it.
+2. **Age rolls.** T2K also wears down attributes with age. I left it out because TBE's Old band already charges for it.

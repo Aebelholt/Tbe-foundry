@@ -99,7 +99,7 @@ Write it before you start. Four to six steps, each **because of** the one before
 
 ## 5. An intrigue turn
 
-One turn is about a week. In solo play this is your loop.
+One turn is **a week**, or **a day** when the story stays in one city. Choose when an act starts. It holds until the act ends or you leave the city. In solo play this is your loop.
 
 1. **Ask:** what am I trying to get, and who stands closest to it?
 2. **Move once:** an audience, a contest, an infiltration, or lying low.
@@ -158,5 +158,4 @@ Not tested: the plan's pace in play, agents, Status swings, Special Reactions.
 
 ## 9. Open
 
-1. **How long is a turn?** A week suits politics. A day suits one city.
-2. **How hard should the plan push?** Dropping the D10 to a D8 makes it move faster.
+1. **How hard should the plan push?** Dropping the D10 to a D8 makes it move faster.

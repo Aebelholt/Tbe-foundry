@@ -53,6 +53,7 @@ Each turn is one move, run as one or two scenes.
 3. **Play it.** Start late. Leave when the question is answered.
 4. **Write what changed:** a secret, a link, a stance or a wound.
 5. **Roll for the plan.** The GM moves it if it's due, and shows you the trace.
+6. **Every fourth weekly turn,** roll the House's fortune (`DUNE_HOUSE_PLAY_DRAFT.md`).
 
 ### Close
 1. **The Spread test:** can I name what I'm after, and am I closer or further? Two sessions of "no" in a row, and the next one opens on the enemy's plan.
@@ -138,6 +139,8 @@ OPEN QUESTION  the one the last session stopped on
 CHARACTER      wounds, Impaired, Resolve, Fatigue, Status, coin, supply dice
 WEB            per card: wants / hides / stance / reaction / links
 SECRETS        grade, about whom, held or spent, who knows I have it
+HOUSE          seven resources, steward, open troubles, turns since the fortune roll
+SUCCESSOR      who takes over, and what they know
 PLAN           turns since last step, steps shown so far (never the next one)
 LIST           goals, threads, people
 RULINGS        the question, what we decided, session
@@ -151,6 +154,7 @@ SPREAD         closer / further / no, per session
 - Do wounds, Resolve and supply dice have numbers?
 - Does every enemy have a "Right about" in the sealed file?
 - Is the plan's turn count written down?
+- Is a successor named?
 
 ## 7. Staying alive
 
@@ -167,7 +171,7 @@ Shielded kindjal duels, 4,000 per cell, from `sim/duel.py`. "Lose" includes dyin
 - **So yield.** At 10 Wound Points with a Death Threshold of 20, the GM stops and asks: "Do you give up?" [NEW]
 - **A yield is honored** in a duel, unless their card says otherwise.
 - **Losing costs something.** The winner takes one: a secret, a promise, a Status, or something you carry. [NEW]
-- **Death is yours to confirm.** If the dice kill you and you'd rather go on, the winner takes two, and one of them is permanent. [NEW]
+- **Dead is dead.** The House sends a successor. See `DUNE_HOUSE_PLAY_DRAFT.md` §5.
 
 ## 8. Fitting thirteen sessions
 
@@ -175,6 +179,3 @@ Shielded kindjal duels, 4,000 per cell, from `sim/duel.py`. "Lose" includes dyin
 - That covers your middle act and spills into both ends. Use the first two or three sessions to plant, and keep the last three for the offer and what follows.
 - **If a session runs long,** stretch the middle. The last act stays its size.
 
-## 9. Open
-
-1. **Is "death is yours to confirm" too soft?** Without it, one bad duel can end the campaign.

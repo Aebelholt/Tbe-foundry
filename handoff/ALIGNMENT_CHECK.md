@@ -29,9 +29,10 @@ Mark each line ✅ (agree), ✏️ (correct it) or ❌ (wrong).
 
 | In (as I understand it) | Out | Unsure, you decide |
 |---|---|---|
-| Personal combat: duels and skirmishes | Dune's 2d20 dice, Momentum and Threat | |
-| Gear stats and shields | Only War's combat engine | Warfare and mass battle |
-| Poison, desert hazards, worms as Damaging hazards | Copyrighted book text in the repo | House or architect-level play |
+| Personal combat: duels and skirmishes | Dune's 2d20 dice, Momentum and Threat, and mass battle | |
+| Gear stats and shields | Only War's combat engine | |
+| Poison, desert hazards, worms as Damaging hazards | Copyrighted book text in the repo | |
+| Running the House: monthly fortune, troubles, one order (`DUNE_HOUSE_PLAY_DRAFT.md`) | | |
 | Solo play with an LLM GM | | |
 | Many worlds: homeworlds can be visited, and Arrakis is one of them (`DUNE_TRAVEL_DRAFT.md`) | | |
 | Intrigue and espionage: TBE ch.13 plus a web, secrets and an enemy plan (`DUNE_INTRIGUE_DRAFT.md`) | | |
@@ -48,6 +49,12 @@ Mark each line ✅ (agree), ✏️ (correct it) or ❌ (wrong).
 - Infiltration: the first Suspicion hit is a warning, the second means caught.
 - The enemy's plan is written before play and stays sealed from the player.
 - The campaign isn't only about Arrakis.
+- An intrigue turn is a week, or a day when the story stays in one city. Fixed for the act.
+- A trip between worlds uses the turn's move.
+- Dead is dead.
+- The GM rolls with `play/roll.py`: open rolls shown, plan rolls sealed.
+- Duels between equals at skill 50 should run about 6 rounds.
+- Dune canon (*Adventures in the Imperium*) beats any TBE or Only War number.
 - Parry is a Melee or Dodge roll, and the defender's SL reduce the DoS.
 - Stepped DoS against armor (from T2K).
 
@@ -65,11 +72,11 @@ Mark each line ✅ (agree), ✏️ (correct it) or ❌ (wrong).
 | A8 | A fight ends at Shock or death | `dune.toml` |
 | A9 | DT 20, Toughness 0 (TBE starting human) | `dune.toml` |
 | A12 | Stunner pellets can circumvent a Holtzman field | `dune.toml`, gear draft |
+| A17 | House play tagged [NEW]: troubles, leaning, successor | `DUNE_HOUSE_PLAY_DRAFT.md` |
 | A16 | Travel additions tagged [NEW]: passage prices, world cards, Danger Die | `DUNE_TRAVEL_DRAFT.md` |
 | A15 | Solo loop additions tagged [NEW] | `DUNE_SOLO_LOOP_DRAFT.md` |
 | A14 | Intrigue additions tagged [NEW] | `DUNE_INTRIGUE_DRAFT.md` |
 | A13 | Faction talent mechanics | `DUNE_TALENTS_DRAFT.md` |
-| A10 | Dune canon wins any conflict with a TBE or Only War number | gear draft |
 
 ## 4. Pre-mortem: if this fails, it fails here
 
@@ -81,6 +88,6 @@ Mark each line ✅ (agree), ✏️ (correct it) or ❌ (wrong).
 ## 5. Proposed definition of done (v1)
 
 - Every gear item has TBE stats with a source or a recorded ruling.
-- Shielded and unshielded duels at skill 50 end inside a target round band that you set.
+- Shielded and unshielded duels at skill 50 end in about 6 rounds (set by you; met with shields, median 6; unshielded not rechecked two-sided).
 - Skill-30 fighters don't stall, or stalling is an accepted feature with a way out (Withdraw, Compel Surrender).
 - One full solo session is played with the kit loop, and its scorecard is filled in.

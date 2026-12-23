@@ -32,7 +32,7 @@ Only the Guild crosses between stars. Folding space takes no time. Waiting for t
 - **Nobody fights.** Your enemy may be parked beside you. Break the truce and you lose passage, and perhaps your House does too.
 
 **What it costs you** [NEW]
-- The trip is your move for that turn. Roll for the enemy's plan as usual.
+- The trip is your move for that turn. If your act ran on days, it runs on weeks from now on. Roll for the enemy's plan as usual.
 - An audience on board is allowed, if the Guild arranges the room.
 - The passage from mustering out covers one cabin, one way.
 
@@ -112,7 +112,7 @@ Built like infiltration: collect SLs, get one warning, then it comes.
 | 3-5 | Clear, but it takes something: your vehicle, your water, a companion |
 | 0-2 | Caught |
 
-**Caught** depends on what caught you. A patrol takes you prisoner. A worm kills you, unless you use the "death is yours to confirm" rule in the solo loop draft, §7.
+**Caught** depends on what caught you. A patrol takes you prisoner. A worm kills you. Dead is dead.
 
 ### What notices you
 
@@ -173,5 +173,4 @@ Not tested: prices, storms, ornithopters, Fatigue from taking cover, water.
 ## 9. Open
 
 1. **Which era?** It decides who holds Arrakis, and whether some of these Houses still stand.
-2. **Is a turn per trip right?** It makes each trip matter. A free trip suits a faster, wider campaign.
-3. **Riding worms:** left out. If you play Fremen, it needs its own rule.
+2. **Riding worms:** left out. If you play Fremen, it needs its own rule.

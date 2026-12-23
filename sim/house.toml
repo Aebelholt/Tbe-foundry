@@ -144,3 +144,14 @@ name = "Windfall"
 mods = [1, 2, 1, 1, 1, 2, 2]
 good = true
 crisis = "Sudden wealth, a find or a match. Everyone now has a claim on it."
+
+# Running the House: one fortune roll a month. Rules text: handoff/DUNE_HOUSE_PLAY_DRAFT.md. Used by sim/fortune.py.
+[fortune]
+months = [6, 24]          # a thirteen-session campaign is about 6 months on weekly turns
+stewards = [35, 50, 65]
+law_low = [20, -10]       # Law this low or lower: modifier
+law_high = [51, 10]       # Law this high or higher: modifier
+good_sl = 4               # this many SL is a boon, not just growth
+ignored = 3               # trouble left alone until the next roll costs another D3
+lean = 5                  # points spent when you lean on the House
+low = 10                  # at or under this a resource is failing
