@@ -9,7 +9,7 @@ Every number is tunable: `sim/house.toml` and `sim/chargen.toml`.
 - **T2K** Player's Manual p.30-39: the term loop and the war roll.
 - **CT** (Traveller Book 1) p.9-14: enlistment, draft, survival, mustering out.
 - **SIFRP** (A Song of Ice and Fire RPG) ch.6: House resources and history.
-- **DC** (Dune: Adventures in the Imperium core) p.86-98: House type, domains, enemies. p.108-121: factions, archetypes. DC wins any conflict.
+- **DC** (Dune: Adventures in the Imperium core) p.86-98: House type, domains, enemies. p.108-121: factions, archetypes. DC wins over the other game books. Frank Herbert's novels win over DC.
 - **Enc** (The Dune Encyclopedia) p.473-474, 519-521, 661-662: class, Mentats, Suk. Colour only.
 
 **Tags:** [TBE], [T2K], [CT], [SIFRP] and [DC] are rules as sourced. [NEW] is my proposal, not agreed.

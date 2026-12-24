@@ -1,7 +1,7 @@
 # Dune gear for TBE: draft v0.2
 
 Each item has three layers:
-- **Setting behavior** (Dune: Adventures in the Imperium Core Rulebook): what the item does in the fiction. This always wins.
+- **Setting behavior** (Dune: Adventures in the Imperium Core Rulebook): what the item does in the fiction. This wins over the other game books. Frank Herbert's novels win over it.
 - **Reference stats** (Only War Core Rulebook): the nearest 40k equivalent's numbers.
 - **TBE stats**: provisional. §3 is the play list. §4 shows what the simulator says about it.
 

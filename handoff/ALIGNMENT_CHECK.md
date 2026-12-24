@@ -10,7 +10,7 @@ Mark each line ✅ (agree), ✏️ (correct it) or ❌ (wrong).
 
 1. **Engine: TBE core, unchanged.** That means the d100 roll, success levels, crits, the opposed roll, two-die hit location, wounds, Shock and the death threshold.
    - Implemented in `sim/tbe.py` and checked by 40 tests.
-2. **Setting truth: Dune: Adventures in the Imperium.** It decides what exists and how it behaves. Its 2d20 system is not used.
+2. **Setting truth: Frank Herbert's novels, then Dune: Adventures in the Imperium.** They decide what exists and how it behaves. Its 2d20 system is not used.
    - Sources: DC p.23 (lasguns and shields), p.174 (skirmish), p.194-196 (assets).
 3. **Numbers come from the nearest proven source:**
    - Melee comes from TBE's own weapon table: Dmg and maneuver costs (CL, CS, Dis, T).
@@ -54,7 +54,7 @@ Mark each line ✅ (agree), ✏️ (correct it) or ❌ (wrong).
 - Dead is dead.
 - The GM rolls with `play/roll.py`: open rolls shown, plan rolls sealed.
 - Duels between equals at skill 50 should run about 6 rounds.
-- Dune canon (*Adventures in the Imperium*) beats any TBE or Only War number.
+- Dune canon (the novels, then *Adventures in the Imperium*) beats any TBE or Only War number.
 - Parry is a Melee or Dodge roll, and the defender's SL reduce the DoS.
 - Stepped DoS against armor (from T2K).
 

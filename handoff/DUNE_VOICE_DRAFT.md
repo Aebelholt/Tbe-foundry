@@ -11,7 +11,6 @@ How the GM's prose should sound. All of it is [NEW] and tunable. Frank Herbert's
 3. **People watch each other.** Herbert's rooms are full of trained eyes. A pause, a hand or a wrong word is noticed, and somebody uses it.
 4. **Belief is ordinary.** They swear by something, fast for something and avoid saying something. No one explains why.
 5. **One strange word a paragraph, at most.** Its meaning should be plain from what people do with it. No glossaries.
-
 6. **Strange customs, plain words.** The oddness is in what people do and take for granted. The sentence stays simple. Give each scene one custom nobody explains, and let the player work it out.
 7. **They want different things from us.** Bloodline over love, form over comfort, the House over the self. At least once a scene, someone gives the wrong answer by our lights and nobody else in the room is surprised.
 
