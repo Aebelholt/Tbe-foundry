@@ -70,22 +70,22 @@ Each is a quarrel with two sides, and both have a case. Take what you like from 
 
 ## 4. Court tag
 
-The court is wherever the House eats together. For a Nascent House it may be one table.
+The court is wherever the House eats together. For a Nascent House it may be one table. Read it like a world tag: both sides have a case.
 
-| D12 | Tag | The quarrel | Someone in it |
-|---|---|---|---|
-| 1 | **Two heirs** | The elder is lawful, the younger is loved | A tutor who taught both, and has chosen |
-| 2 | **The old lord lingers** | He gave up the seat and kept the keys | A servant who still brings him the reports first |
-| 3 | **Rule from the other room** | The concubine decides, the lord announces | A captain who takes orders only from the lord's mouth |
-| 4 | **Bought counsel** | The best adviser came as a gift from another House | Whoever they replaced |
-| 5 | **The ward** | A child of an enemy House, held as surety, raised as family | The child, now old enough to be asked |
-| 6 | **Empty chests** | The House is poorer than anyone may know | The steward, who lends it their own money |
-| 7 | **The dead have servants** | The staff served the last lord, and keep his rules | The housekeeper with his keys |
-| 8 | **Marriage for sale** | One match would save them. The one to be married has asked for a year | An envoy who's told it's always next week |
-| 9 | **The captain is loved** | The troops cheer the wrong name | The captain, who hasn't noticed, or says so |
-| 10 | **Faith at table** | The chaplain is right too often to dismiss | A cook who hears confessions |
-| 11 | **The lord's hands shake** | Illness, spice or poison. Three people have three answers | A doctor asked to sign something |
-| 12 | **The empty chair** | Someone is never mentioned, and a place is laid | The one who forgot, once, and said the name |
+| D12 | Tag | The quarrel | Against you | Would help | A thing | A place |
+|---|---|---|---|---|---|---|
+| 1 | **Two heirs** | The elder is lawful, the younger is loved | A tutor who taught both, and has chosen | The younger, who doesn't want it | A will, resealed | The nursery, still furnished |
+| 2 | **The old lord lingers** | He gave up the seat and kept the keys | The new lord's friend, tired of waiting | A servant who takes him the reports first | The keys | A bedroom where business is done |
+| 3 | **Rule from the other room** | The concubine decides, the lord announces | A captain who takes orders only from the lord's mouth | The concubine's scribe | An order in the wrong hand | The door between their rooms |
+| 4 | **Bought counsel** | The best adviser was a gift from another House | The adviser, who has never once lied | Whoever they replaced | The deed of gift | The map room, locked from inside |
+| 5 | **The ward** | A child of an enemy House, held as surety, raised as family | An aunt who remembers what the child is for | The child, now old enough to be asked | Letters from home, never handed over | The best room, with a guard |
+| 6 | **Empty chests** | The House is poorer than anyone may know. Sell something, or keep up the show? | A creditor who has begun to count the silver | The steward, who lends it their own money | The second set of books | The treasury, swept clean |
+| 7 | **The dead have servants** | The staff served the last lord, and keep his rules | The housekeeper with his keys | A cook hired last year | His last order, still being carried out | The table, set his way |
+| 8 | **Marriage for sale** | One match would save them. The one to be married has asked for a year | An envoy who's told it's always next week | The one to be married | The contract, with one name blank | The gallery where they're shown to guests |
+| 9 | **The captain is loved** | The troops cheer the wrong name | A cousin who has started a list | The captain, who hasn't noticed, or says so | A medal nobody authorized | The barracks yard at payday |
+| 10 | **Faith at table** | The chaplain is right too often to dismiss | The chaplain | A cook who hears confessions | A sermon, delivered a day early | The chapel, fuller than the hall |
+| 11 | **The lord's hands shake** | Illness, spice or poison. Three people have three answers | A brother who says he's worried | A doctor asked to sign something | A cup kept back unwashed | The audience chamber, lamps turned low |
+| 12 | **The empty chair** | Someone is never mentioned, and a place is laid. Forgive them, or strike the name? | Whoever sent them away | The one who forgot, once, and said the name | A letter returned unopened | The chair |
 
 ## 5. A village
 
@@ -184,5 +184,4 @@ Real rolls. The dice were thrown before the tables were written.
 ## 9. Open
 
 - Is one swap enough?
-- **Rival Houses acting on their own.** SWN has a turn for that (p.214-217), a small wargame. I left it out, since House fortunes and the enemy's plan already do most of the job. One line a month per rival might be enough.
-- Court tags are thin beside the world tags. *Worlds Without Number* may do this better, but it isn't among the uploads.
+- **Rival Houses acting on their own.** SWN has a faction turn (p.214-217), a small wargame with too much to track. AWN's settlements do it lighter (p.104-111): one thing they're good at, one problem, one action a month, and the problem can spoil it. That could fit in five lines beside the House's fortune roll. Not built.
