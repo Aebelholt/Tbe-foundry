@@ -82,6 +82,6 @@ ALSO
 - **Not written:** Hellstrike as mass combat, a Kaitain page.
 - **The real campaign hasn't begun.** No House and no character has been rolled. Ilse Karran and House Merrow were a test.
 
-**Settled:** the game is set before *Dune*. The hook roll is secret. The accuser's trap, filing under oath and the Judge's Ban are law (`DUNE_INTRIGUE_DRAFT.md`, §9).
+**Settled:** the game starts in 10,172, nineteen years before *Dune* (`DUNE_YEARS_BEFORE_DRAFT.md`). The hook roll is secret. The accuser's trap, filing under oath and the Judge's Ban are law (`DUNE_INTRIGUE_DRAFT.md`, §9).
 
-**Still to decide:** the starting year (`DUNE_YEARS_BEFORE_DRAFT.md` suggests three), and the House. The opening trouble (`DUNE_SEEDS_DRAFT.md` has twenty). How many acts, with three suggested.
+**Still to decide:** the House. The opening trouble (`DUNE_SEEDS_DRAFT.md` has twenty). How many acts, with three suggested.

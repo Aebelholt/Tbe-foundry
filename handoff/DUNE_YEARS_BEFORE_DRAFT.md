@@ -1,4 +1,4 @@
-# The years before *Dune*: draft v0.2
+# The years before *Dune*: draft v0.3
 
 What happened first. *Dune* starts in **10,191**. The first half is the novel, by PDF page (D). Most of its dates are from its Appendix IV. **What the Encyclopedia adds** is further down, by its printed page (E). It isn't Herbert's. Where the two clash, the novel wins.
 
@@ -89,10 +89,25 @@ Good enough to play on, and never proof. A scholar in it can be wrong, and some 
 
 The rest is in `DUNE_ENCYCLOPEDIA.md`.
 
-## Three good places to start [NEW, pick one or none]
+## The campaign starts in 10,172 [settled]
 
-- **10,156. A new Emperor.** The old one was poisoned and everyone is guessing. Houses are choosing sides. Leto is sixteen. In the Encyclopedia he's about to take his first planet.
-- **About 10,172. The doubled generals.** Too many officers, too little money for training. The Emperor still has no son, and his wife is alive. Every House with a boy is counting. If you use the Encyclopedia, Leto has been Duke for nine years and the court can't stand him, the Fenring marriage is being bargained over, and Pardot Kynes is planting in secret.
-- **10,190. The last year.** Everyone feels something coming. You know what it is. Your character doesn't.
+Nineteen years before *Dune*. Too many officers, too little money for training. The Emperor has no legal son, and his wife is alive. Every House with a boy is counting.
 
-I'd take **10,172**. `DUNE_SEEDS_DRAFT.md` has twenty troubles for it. There's room for your House to matter, and nothing from the novel can overrule you for years.
+| Who | Age | Where they stand |
+|---|---|---|
+| **Shaddam IV** | 38 | On the throne sixteen years. He has just finished doubling his generals. (D 331) |
+| **The Empress, Anirul** | 40 (E 239) | Four years to live. (D 331) |
+| **Count Fenring** | 39 | Unmarried, and the Sisterhood has a bride for him. Not yet on Arrakis. (D 331, E 295, 299) |
+| **Baron Harkonnen** | 62 | Has held Arrakis about sixty years. (D 3, 331) |
+| **Rabban** | 40 | (D 332) |
+| **Leto Atreides** | 32 | Unmarried. Duke for nine years, and disliked at court. (D 331, E 95-96) |
+| **Jessica** | 18 | Still at school on Wallach IX. Three more years. (D 65, 331) |
+| **Gurney Halleck** | | With Leto for seven years. (E 96) |
+| **Pardot Kynes** | 51 | Planting in secret on Arrakis. (E 46, 309) |
+| **Yueh** | 90 | Sixty years a doctor. (D 25) |
+
+**Not born yet:** Paul, and Feyd-Rautha, who comes in 10,174. (E 394)
+
+**What's coming, and you know it:** Paul and the war on Ginaz around 10,175, the Empress's death in 10,176. Your character knows none of this.
+
+`DUNE_SEEDS_DRAFT.md` has twenty troubles for this year.
