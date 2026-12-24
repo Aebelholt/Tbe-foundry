@@ -28,7 +28,7 @@ The GM says what it was in one line. A gain is news. A loss is somebody's doing.
 
 ## 2. Trouble [NEW]
 
-Trouble is a new card in the web, with a person on it who wants something.
+Trouble is a new card in the web, with a person on it who wants something. If you rolled villages, it comes from one of them (`DUNE_HOMEWORLD_DRAFT.md`, §7).
 
 - **Fix it yourself** before the next fortune roll. It takes at least one move. The House gets back what it lost.
 - **Leave it,** and the resource drops another D3. Then it's over, and people remember who didn't come.

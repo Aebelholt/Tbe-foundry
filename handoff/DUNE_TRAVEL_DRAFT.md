@@ -71,7 +71,7 @@ Rulers and settings are from DC, in my words. *Hunts* and *Forbids* are [NEW], d
 | **Tleilax** | Closed, devout, biotech | The Tleilaxu | The people | The holy city, to all outsiders |
 | **Wallach IX** | Bene Gesserit school | The Sisterhood | Being read | Nothing. They simply know. |
 
-**A homeworld can be any of these,** or one you make up. Then it's your canon, so write its card yourself.
+**A homeworld can be any of these,** or one you make up. Then it's your canon. `DUNE_HOMEWORLD_DRAFT.md` rolls one up, and you write its card.
 
 ## 4. Journeys [TBE, p.198-216]
 

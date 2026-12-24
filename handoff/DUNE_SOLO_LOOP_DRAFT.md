@@ -22,7 +22,7 @@ This is written without your solo kit in hand. Where the two disagree, the kit's
 
 In this order:
 
-1. **The House, then your character up to the crisis** (`DUNE_CHARGEN_DRAFT.md`).
+1. **The House, its homeworld** (`DUNE_HOMEWORLD_DRAFT.md`), **then your character up to the crisis** (`DUNE_CHARGEN_DRAFT.md`).
 2. **Three goals** (below).
 3. **A successor.** Name one of the people you've met on the way.
 4. **Five cards** for the web. You know what your character would know. What they hide goes in the sealed file.

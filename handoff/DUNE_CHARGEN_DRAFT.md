@@ -64,7 +64,7 @@ If the event was a gain, the crisis is whoever wants to take it away.
 ## The steps
 
 1. **Concept.** One line. One skill at 30 in each category, the rest at 20. Two Ability Scores. 5 Attribute points. Everyone is Human. [TBE]
-2. **Homeworld.** Sets your background and language.
+2. **Homeworld.** Sets your background and language. Roll the place in `DUNE_HOMEWORLD_DRAFT.md`.
 3. **House and birth rank.** Sets allegiance and Status.
 4. **Faction**, if any. One at most. [DC]
 5. **Origin and Youth events.** One roll each. [TBE]
@@ -118,7 +118,7 @@ Pick a world, then the TBE background that fits the life you had there. The worl
 | Barbarian | Fremen sietch |
 | Wanderer | Smuggler crews, Guild-side families |
 
-**Any world works.** You can go back to it in play: see `DUNE_TRAVEL_DRAFT.md` §3.
+**Any world works.** For one that isn't in canon, or a canon world's court and villages, use `DUNE_HOMEWORLD_DRAFT.md`. You can go back to it in play: see `DUNE_TRAVEL_DRAFT.md` §3.
 
 **Language [NEW]:** Galach 70, plus one other at 20. Fremen swap them: own tongue 70, Galach 20.
 
