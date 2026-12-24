@@ -5,6 +5,7 @@ Roll this right after the House, so the crisis lands on a real place. About ten 
 **Where the shape comes from:**
 - **SWN** (*Stars Without Number*, Revised, p.131-161): two tags a world, each with people, a thing and a place.
 - **AWN** (*Ashes Without Number*, p.112-134): the same for one settlement.
+- **WWN** (*Worlds Without Number*, p.166-172): a court is a few people, and each has something holding them up.
 - **PW** (*The Perilous Wilds*, p.50): a village has one good thing, one problem, an oath and an enmity.
 - **PV** (*The Perilous Void*, p.56-60): land and climate first, for looks.
 
@@ -14,7 +15,7 @@ Every entry below is [NEW], mine and unplayed. Only the shapes are theirs. D is 
 
 1. **Land** (D12). One roll.
 2. **Two world tags** (D20 twice). Reroll a double.
-3. **One court tag** (D12).
+3. **One court tag** (D12), and **three people** who matter in it (D12 and D12 each).
 4. **Villages** (six rolls each). How many depends on Lands: one at 10 or less, two at 11-30, three above that.
 5. **Tie it together** (§6). This is where it becomes one place.
 
@@ -87,6 +88,29 @@ The court is wherever the House eats together. For a Nascent House it may be one
 | 11 | **The lord's hands shake** | Illness, spice or poison. Three people have three answers | A brother who says he's worried | A doctor asked to sign something | A cup kept back unwashed | The audience chamber, lamps turned low |
 | 12 | **The empty chair** | Someone is never mentioned, and a place is laid. Forgive them, or strike the name? | Whoever sent them away | The one who forgot, once, and said the name | A letter returned unopened | The chair |
 
+### Three who matter
+
+Roll both columns three times. Reroll a double. One of them is the person your tag names, if it fits.
+
+| D12 | Who | What holds them up |
+|---|---|---|
+| 1 | The lord or lady | The only lawful blood for a seat |
+| 2 | The heir | They pay the wages |
+| 3 | The concubine, or the one married for the treaty | The guards answer to them first |
+| 4 | The Mentat | They know what the House did |
+| 5 | The swordmaster or captain | Nobody else can do their work |
+| 6 | The doctor | The last voice the lord hears at night |
+| 7 | The chaplain, or a Sister | They speak for a school, a faith or the Guild |
+| 8 | The steward | They hold the House's debt |
+| 9 | The ward or hostage | Someone in every kitchen tells them things |
+| 10 | An old relative with no office | The villages would rise for them |
+| 11 | A cousin from the cadet line | A promise the old lord made, before witnesses |
+| 12 | Another House's envoy | Nobody knows, and it's rude to ask |
+
+- **Put the second column on their card,** under "can't do without" (intrigue draft, §1).
+- **They stay in play until it breaks.** Win an argument with them and they're back next week. Break what holds them up and they're finished. That's a goal, never a roll. [NEW]
+- **Killing one** needs a reason nobody has done it yet. At court that's usually kanly, or who'd inherit.
+
 ## 5. A village
 
 Roll six dice: **D12, D12, D12, D6, D6, D20.**
@@ -119,7 +143,9 @@ Roll six dice: **D12, D12, D12, D6, D6, D20.**
 
 ### The custom
 
-One each. Nobody there would explain it. **At home you grew up with it,** so you do it without thinking, and strangers get it wrong. Decide why it's done, or leave it. Away from home, the GM writes the reason in the sealed file, and you find it out or you don't.
+One each. It should cost somebody something in play. If you can't see how, reroll it. (WWN p.128 makes the same point: strangeness that nobody has to deal with is scenery.)
+
+Nobody there would explain it. **At home you grew up with it,** so you do it without thinking, and strangers get it wrong. Decide why it's done, or leave it. Away from home, the GM writes the reason in the sealed file, and you find it out or you don't.
 
 | D20 | |
 |---|---|
@@ -165,11 +191,17 @@ Answer these in a line each. If one has no answer, that's a hole, so change some
 
 ## 8. An example [invented, throwaway]
 
-Real rolls. The dice were thrown before the tables were written.
+Real rolls. The dice were thrown before the tables were written, except the three at court, which came after.
 
 **Land 8. World 2 and 11. Court 8.** Canyons, New lords, Closed country, Marriage for sale.
 
 > The ruling House came down into the canyons two generations ago and built its hall on the old one. It never learned why the ninth canyon is closed. The wardens say they'll explain on the day the families marry. The bride has asked for a year.
+
+**At court: 5 and 9, 3 and 11, 6 and 12.**
+
+> The **captain** hears everything, because someone in every kitchen talks to them. The **one married for the treaty** holds a promise the old lord made before witnesses: no more matches without their word. The **doctor** can't be dismissed, and nobody will say why.
+
+Ending the promise means finding the last witness, or making one lie.
 
 **Village one: 11, 2, 10, 6, 6, 19.** It tends graves and has its own healer. It took in another village and there isn't room. It keeps an oath to someone dead and a grudge against your name. Bread is broken behind your back.
 
@@ -184,4 +216,4 @@ Real rolls. The dice were thrown before the tables were written.
 ## 9. Open
 
 - Is one swap enough?
-- **Rival Houses acting on their own.** SWN has a faction turn (p.214-217), a small wargame with too much to track. AWN's settlements do it lighter (p.104-111): one thing they're good at, one problem, one action a month, and the problem can spoil it. That could fit in five lines beside the House's fortune roll. Not built.
+- **Rival Houses acting on their own.** SWN has a faction turn (p.214-217), a small wargame with too much to track. AWN's settlements do it lighter (p.104-111): one thing they're good at, one problem, one action a month, and the problem can spoil it. That could fit in five lines beside the House's fortune roll. WWN's own faction rules are free to reuse (its SRD is CC0). Not built.

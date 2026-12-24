@@ -14,7 +14,7 @@ Every person, group, place or event that matters gets a card. Draw a line betwee
 |---|---|
 | **Wants** | One line |
 | **Hides** | One secret, or "ask" until you find out |
-| **Can't do without** | Factions only. One route, resource or relationship. [NEW] |
+| **Can't do without** | Factions, and the three who matter at your own court (`DUNE_HOMEWORLD_DRAFT.md`, §4). One route, resource or relationship. [NEW] |
 | **Right about** | Needed for any enemy |
 | **Stance** | Hostile, Wary, Neutral or Friendly |
 | **Reaction** | One approach that works on them, one that backfires |
