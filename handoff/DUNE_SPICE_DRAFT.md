@@ -2,7 +2,7 @@
 
 One page. Spice shows you what's coming, and then you can't do without it. Every number is [NEW] unless a source is named.
 
-**Sources:** *Dune* (D), *Dune Messiah* (M), *Heretics* (H), with PDF pages. *Sand and Dust* (SD) p.70-72. TBE's poison format, p.191-192. The novels win.
+**Sources:** *Dune* (D), *Dune Messiah* (M), *Heretics* (H), *God Emperor* (G), *Chapterhouse* (C), with PDF pages. *Sand and Dust* (SD) p.70-72. TBE's poison format, p.191-192. The novels win.
 
 ## 1. Three ways to take it
 
@@ -28,13 +28,14 @@ Then:
 - **It's true, and it happens unless you act.** If you do nothing, no roll stops it.
 - **You get what you'd see and hear.** No names you don't know, no reasons, no odds.
 - **The cost:** 2 Fatigue, and Hook. Until you've slept, -20 to Insight. You keep answering people before they've spoken.
+- **Look twice and it sets.** If you ask about the same thing again, nothing you do can stop it. Prophets make their predictions come true (C 323). [NEW]
 - **One vision a turn.** A second dose the same turn gives only the cost.
 
 Everyone with prescience is blind to someone. If the enemy has prescience or a Guild Steersman at their side, you see nothing, and that tells you something. [NEW, after D 314 and M 14-16]
 
 ## 3. The hook
 
-Each time Hook goes up, the GM rolls a D10 in secret. **Equal to or under Hook, and you're hooked for good.** You aren't told. You find out the first week you go without. Jessica's body knew before she did (D 129).
+Each time Hook goes up, the GM rolls a D10 in secret. **Equal to or under Hook, and you're hooked.** You aren't told. You find out the first week you go without. Jessica's body knew before she did (D 129).
 
 | Hook | 1 | 2 | 3 | 4 | 5 | 6 |
 |---|---|---|---|---|---|---|
@@ -46,13 +47,27 @@ Each time Hook goes up, the GM rolls a D10 in secret. **Equal to or under Hook, 
 
 ## 4. Without
 
-Count the weeks since your last ration. A heavy dose counts as one.
+Count the weeks since your last ration. A heavy dose counts as one. Each week, roll Endurance against a Body wound, less your SLs:
 
-- **Each week,** roll Endurance against a Body wound of 2 WP times the weeks so far, less your SLs.
-- **These wounds** don't get infected, and they don't heal until you've had spice.
+| | WP each week | How it ends |
+|---|---|---|
+| **Under fifty** | 1 times the weeks so far | Live through six weeks and it lets you go. Hook goes to 5. |
+| **Fifty or older** | 2 times the weeks so far | It doesn't. You find spice or you die. |
+
+- **These wounds** don't get infected, and they don't heal until you've had spice or it has let you go.
 - **From week two,** no Resolve comes back.
 
-It kills (M 8). With 20 WP, most people die in week five or six, whatever their Endurance. When turns are weeks, that's five turns to find more. From `sim/spice.py`.
+**Why age matters:** the Sisterhood teaches that withdrawal can kill you if it comes in late middle age (C 217). Without spice, billions would die (M 8). Fifty is [NEW].
+
+**The odds,** with 20 WP, from `sim/spice.py`. Fifty or older, you die in week five or six, whatever your Endurance. Under fifty:
+
+| Lives through it | Unhurt | Carrying 6 WP of wounds |
+|---|---|---|
+| Endurance 30 | 88% | 1% |
+| Endurance 50 | 98% | 37% |
+| Endurance 70 | 100% | 81% |
+
+So you can break the habit while you're young and whole. It takes six turns, and you finish them badly hurt.
 
 ## 5. Who holds the supply
 
@@ -64,6 +79,8 @@ It kills (M 8). With 20 WP, most people die in week five or six, whatever their 
 
 **Is the price right?** One market price in *Dune* is 620,000 solaris for ten grams (D 42). At two grams a heavy dose, 200 coin makes a coin worth about 620 solaris. It holds up well enough for a price list.
 
+**This card is for the time before *Dune*.** Later, one man doles it out, and later still it's cheap. See `DUNE_ERA_DRAFT.md`.
+
 ## 6. Left out
 
 - **Spice essence and the Water of Life.** Untrained, they kill you. For a Bene Gesserit, that's a whole story, not a dose.
@@ -74,3 +91,4 @@ It kills (M 8). With 20 WP, most people die in week five or six, whatever their 
 - **The secret roll.** It breaks our rule that you always see your own side. I think it's worth it here. The other way is to roll it in the open.
 - **-20 to Insight** is there so visions and reading people don't stack. -10 is gentler.
 - **Two weeks' grace** before the wounds start, if withdrawal comes on too hard.
+- **Six weeks, and fifty years,** are both guesses. Longer or younger makes it harder to quit.

@@ -20,6 +20,12 @@ class Spice(unittest.TestCase):
         self.assertGreaterEqual(min(weeks), 5)
         self.assertEqual(sorted(weeks)[100], 5)
 
+    def test_six_weeks_can_only_just_kill_the_healthy(self):
+        # 1+2+3+4+5+6 = 21, one over: a single SL saves you.
+        lived = [spice.survives(50, random.Random(s))[0] for s in range(500)]
+        self.assertGreater(sum(lived), 480)
+        self.assertFalse(spice.survives(0, random.Random(3), wounds=21)[0])
+
 
 if __name__ == "__main__":
     unittest.main()

@@ -172,5 +172,5 @@ Not tested: prices, storms, ornithopters, Fatigue from taking cover, water.
 
 ## 9. Open
 
-1. **Which era?** It decides who holds Arrakis, and whether some of these Houses still stand.
+1. **Which era?** See `DUNE_ERA_DRAFT.md`. It decides who holds Arrakis, and whether some of these Houses still stand.
 2. **Riding worms:** left out. If you play Fremen, it needs its own rule.

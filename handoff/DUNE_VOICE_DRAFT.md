@@ -25,6 +25,8 @@ How the GM's prose should sound. All of it is [NEW] and tunable. Frank Herbert's
 - **The price of a towel (83-84).** Guests on Arrakis wash their hands, spill the water and drop the towels in the puddle. Beggars wait outside for the wringings. The Duke is disgusted and ends it. A servant is dismayed, because she was going to sell them. One custom, three positions.
 - **The gift that looks like an insult (61).** A Fremen leader spits on the Duke's table. Men start to rise. One line explains it: he has given up his body's water. The danger comes first, the meaning after.
 - **Everybody reads everybody (90).** A banker says the right words, and Jessica sees the pulse at his temple. In play, give that line only for what the player's character could notice. Never write what others think.
+- **A rite that has outlived its people (*God Emperor*, 6 and 123).** The Museum Fremen do every old ritual flawlessly and are nothing like the ones who made them. Ask of any ceremony: who still means it?
+- **Who may travel (*God Emperor*, 220).** The Emperor's people walk, because walkers are easier to rule. How someone arrives says who allowed it.
 
 ## Swaps
 

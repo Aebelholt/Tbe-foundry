@@ -5,7 +5,8 @@
 import random
 
 THRESHOLD = 20          # Death Threshold of a middling human (TBE p.174): over it kills
-STEP = 2                # a week without costs STEP x weeks, less your SLs
+OLD, YOUNG = 2, 1       # a week without costs this times the weeks so far, less your SLs
+FREE_AFTER = 6          # under fifty, it lets go after this many weeks
 
 
 def hooked_after(n, start=0):
@@ -23,7 +24,13 @@ def endurance(skill, rng):
     return max(1, r // 10) if ok else 0
 
 
-def weeks_to_die(skill, rng, threshold=THRESHOLD, step=STEP):
+def survives(skill, rng, threshold=THRESHOLD, wounds=0):
+    """Under fifty: do you live through the six weeks? wounds = WP you already carry."""
+    total = wounds + sum(max(0, YOUNG * w - endurance(skill, rng)) for w in range(1, FREE_AFTER + 1))
+    return total <= threshold, total - wounds
+
+
+def weeks_to_die(skill, rng, threshold=THRESHOLD, step=OLD):
     total, week = 0, 0
     while total <= threshold:
         week += 1
@@ -36,7 +43,10 @@ def main(trials=20000, seed=10191):
     for skill in (30, 50, 70):
         rng = random.Random(seed)
         w = sorted(weeks_to_die(skill, rng) for _ in range(trials))
-        print(f"Endurance {skill}: dead in week {w[trials // 20]}-{w[-trials // 20]}, median {w[trials // 2]}")
+        print(f"Endurance {skill}, fifty or older: dead in week {w[trials // 20]}-{w[-trials // 20]}, median {w[trials // 2]}")
+        for wounds in (0, 6, 12):
+            r = [survives(skill, rng, wounds=wounds) for _ in range(trials)]
+            print(f"  under fifty, {wounds} WP already: lives {sum(a for a, _ in r) / trials:.0%}, mean {sum(b for _, b in r) / trials:.0f} WP more")
 
 
 if __name__ == "__main__":

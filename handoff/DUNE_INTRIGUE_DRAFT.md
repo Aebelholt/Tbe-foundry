@@ -239,7 +239,12 @@ Shields protect a trained fighter from an untrained one. Between good fighters, 
 
 ## 7. Dune in the room [NEW]
 
-- **Truthsayer:** in the truthtrance, they know every lie. No roll. The trance takes a dangerous drug, so it's for hearings and high councils. Outside it, they read you with Insight like anyone else, and they're good at it. You can still mislead with true words: Protocol or Wit at -20.
+- **Truthsayer:** they always know whether you believe what you're saying. No roll, no drug. [*Dune*, *Chapterhouse*]
+  - **It has limits.** They know that you're lying, and not what the truth is. If you believe something false, it reads as true.
+  - **In the truthtrance,** which takes a dangerous drug, they also know which part was the lie. It's for hearings and high councils. [NEW split]
+  - **True words can still mislead:** Protocol or Wit at -20.
+  - **Sending someone who believes it** is the old way around one. It costs you that person's trust when they find out.
+  - **The Sisterhood can teach a way past it.** Nobody else can. [*Chapterhouse*]
 - **Voice:** resolves at once, outside the count. The audience ends, and they turn Hostile when they realize. That matches TBE on mind magic (p.259).
 - **Prediction:** a Mentat can name the plan's next step. If it's right, the Favor counts against that step.
 - **Hyperawareness:** good for reading a card's *Reaction* or *Hides*.
