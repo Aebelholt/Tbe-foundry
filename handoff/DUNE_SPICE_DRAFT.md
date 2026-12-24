@@ -1,0 +1,76 @@
+# Spice: draft v0.1
+
+One page. Spice shows you what's coming, and then you can't do without it. Every number is [NEW] unless a source is named.
+
+**Sources:** *Dune* (D), *Dune Messiah* (M), *Heretics* (H), with PDF pages. *Sand and Dust* (SD) p.70-72. TBE's poison format, p.191-192. The novels win.
+
+## 1. Three ways to take it
+
+| | What it is | Price | Hook |
+|---|---|---|---|
+| **A trace** | Spiced coffee at a good table | You're a guest | None |
+| **A ration** | A pinch every day, the noble habit | 25 coin a week | +1 a month |
+| **A heavy dose** | Enough to see by | 200 coin | +1 each |
+
+**On Arrakis** the ration is free, because it's in everything you eat (D 68, 128). You can't refuse it. Hook goes up by 1 a month.
+
+**The ration** gives +20 on Endurance against poison and infection. (D 68, for poison. Infection is [NEW].) It also gives a very long life, up to three times ours (SD 72).
+
+## 2. A heavy dose: see what's coming
+
+Take it before a scene or at the start of a turn. Ask one:
+
+- **What does my enemy do next?** The GM reads you the next step of the sealed plan, as an image.
+- **How does this scene go wrong?** The GM decides that first, writes it down, and then shows you.
+
+Then:
+
+- **It's true, and it happens unless you act.** If you do nothing, no roll stops it.
+- **You get what you'd see and hear.** No names you don't know, no reasons, no odds.
+- **The cost:** 2 Fatigue, and Hook. Until you've slept, -20 to Insight. You keep answering people before they've spoken.
+- **One vision a turn.** A second dose the same turn gives only the cost.
+
+Everyone with prescience is blind to someone. If the enemy has prescience or a Guild Steersman at their side, you see nothing, and that tells you something. [NEW, after D 314 and M 14-16]
+
+## 3. The hook
+
+Each time Hook goes up, the GM rolls a D10 in secret. **Equal to or under Hook, and you're hooked for good.** You aren't told. You find out the first week you go without. Jessica's body knew before she did (D 129).
+
+| Hook | 1 | 2 | 3 | 4 | 5 | 6 |
+|---|---|---|---|---|---|---|
+| Hooked by now | 10% | 28% | 50% | 70% | 85% | 94% |
+
+- **Coming down:** a clean month takes 1 off Hook, if it hasn't taken hold.
+- **Hooked:** you have the trait *Spice Addicted*. You need the ration every week.
+- **Hook 6 or more:** your eyes are blue, edge to edge. On Arrakis nobody looks twice. Anywhere else, everyone knows what you are and what you need. Contact lenses hide it (H 30), 30 coin, and Perception beats them.
+
+## 4. Without
+
+Count the weeks since your last ration. A heavy dose counts as one.
+
+- **Each week,** roll Endurance against a Body wound of 2 WP times the weeks so far, less your SLs.
+- **These wounds** don't get infected, and they don't heal until you've had spice.
+- **From week two,** no Resolve comes back.
+
+It kills (M 8). With 20 WP, most people die in week five or six, whatever their Endurance. When turns are weeks, that's five turns to find more. From `sim/spice.py`.
+
+## 5. Who holds the supply
+
+- **On a card,** "Can't do without: spice" is the strongest line there is. Cut the supply and you have 2 leverage on them a month. So does anyone who cuts yours.
+- **As a gift,** a heavy dose is worth 1 leverage with one person, once. A second one is an insult, or an arrangement.
+- **Your House can pay** your ration: lean on Wealth once every other month. The head of the House will know, and may ask what they're buying.
+- **Hoarding is forbidden** (SD 70), and every House does it. Five heavy doses are private. Ten or more are a stockpile, a secret worth a **Proof** to whoever sees it.
+- **If the House falls,** the hoard is what you bargain with (SD 70).
+
+**Is the price right?** One market price in *Dune* is 620,000 solaris for ten grams (D 42). At two grams a heavy dose, 200 coin makes a coin worth about 620 solaris. It holds up well enough for a price list.
+
+## 6. Left out
+
+- **Spice essence and the Water of Life.** Untrained, they kill you. For a Bene Gesserit, that's a whole story, not a dose.
+- **Navigators.** They live in the gas. They're people to deal with, not something to become.
+
+## Tunable
+
+- **The secret roll.** It breaks our rule that you always see your own side. I think it's worth it here. The other way is to roll it in the open.
+- **-20 to Insight** is there so visions and reading people don't stack. -10 is gentler.
+- **Two weeks' grace** before the wounds start, if withdrawal comes on too hard.

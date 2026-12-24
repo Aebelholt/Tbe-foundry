@@ -206,9 +206,35 @@ One turn is **a week**, or **a day** when the story stays in one city. Choose wh
 - **Kanly** [*Dune*]: a declared feud between Houses. Bystanders are off limits, and so are some weapons.
   - **Declare it** in writing, to the House and to the Landsraad. From then on, killing their agents on your ground is lawful.
   - **The Judge of the Change** watches. Only the High Council can overrule them, and only with the Emperor present.
-  - **The duel:** each asks whether the other is ready, in the old words. One blade each, no shields. [NEW, from the one kanly duel in *Dune*]
+  - **The duel:** the Houses agree terms first, below. Then each fighter asks whether the other is ready, in the old words.
   - **Cheating is expected.** Hidden needles, drugged blades. It counts only if someone proves it.
   - **Break the rules and get caught,** and your enemy starts the Landsraad contest with 4 SLs. [NEW]
+
+**Terms of a duel** [NEW]. The seconds sit down with the Judge and settle five things. Whoever was challenged settles the first, then you take turns.
+
+| Term | Choices |
+|---|---|
+| **Shields** | On or off |
+| **Blades** | One, or one in each hand. Whose, and who inspects them |
+| **The end** | First blood, yielding, or death |
+| **Ground** | Where, when, and who watches |
+| **The stake** | What the loser's House gives |
+
+- **Settle any open term you like** when it's your turn. The other side hears it, and can fight it.
+- **Overturn one term each:** spend 1 leverage, or win one opposed Protocol roll. Then you settle that term instead.
+- **What you ask for shows.** Refuse shields, and they'll wonder what's on your blade.
+- **Walk away from the table** after declaring kanly, and it counts as refusing the duel.
+
+**What the shield term does.** Kindjals, holding 3 Resolve back. From `sim/duel.py`:
+
+| You v them | Shields on: you win | Off: you win | Rounds, on / off |
+|---|---|---|---|
+| 30 v 50 | 20% | 46% | 14 / 7 |
+| 50 v 50 | 79% | 82% | 7 / 4 |
+| 70 v 80 | 61% | 62% | 5 / 4 |
+
+Shields protect a trained fighter from an untrained one. Between good fighters, they only buy time. The numbers leave out poison, which wants a bare arm.
+
 - **Poison** is an infiltration. Reaching the goal delivers it. The snooper is part of the security.
 
 ## 7. Dune in the room [NEW]

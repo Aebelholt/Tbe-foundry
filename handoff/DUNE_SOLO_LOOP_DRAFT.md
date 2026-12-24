@@ -189,6 +189,11 @@ THE STAKES
 - When the enemy's plan first shows, say plainly what they want, what happens to the
   player if they get it, and what they have right. Say it again before their offer.
 
+SPICE
+- Follow DUNE_SPICE_DRAFT.md. When Hook goes up, roll the D10 sealed and say nothing.
+- A vision is an image, two or three lines. True, and no explanation. It happens
+  unless the player acts.
+
 THE ENEMY
 - The plan moves only when the dice or the rules say so.
 - When it moves, show the trace, not the plan.
@@ -238,7 +243,7 @@ AFTER          what I'm trying to get
 OPEN QUESTION  the one the last session stopped on
 GOALS          each with its Done when and Lost if
 CHARACTER      skills, attributes, Ability Scores, Talents, gear
-CONDITION      wounds with their RB, infection, Impaired, Resolve, Fatigue, Status, coin, supply dice, traits, Expertise, unspent XP
+CONDITION      wounds with their RB, infection, Impaired, Resolve, Fatigue, Hook, weeks since a ration, Status, coin, supply dice, traits, Expertise, unspent XP
 WEB            per card: wants / can't do without / stance / links. Hides and reaction only once found, else "ask"
 SECRETS        grade, about whom, held or spent, who knows I have it
 OWED           promises and debts, both ways
@@ -260,7 +265,7 @@ STOPPED IF     two things that end the plan
 RIGHT ABOUT    one line per enemy
 TRUTHS         what really happened, wherever two people tell it differently
 CARDS          what each one hides, their reactions, their skills
-COUNTS         Tolerance, running totals, dice rolled in fog
+COUNTS         Tolerance, running totals, dice rolled in fog, whether spice has taken hold
 ```
 
 **Ready check.** Don't start until every answer is yes:

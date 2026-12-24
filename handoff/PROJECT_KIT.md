@@ -66,7 +66,7 @@ ALSO
 
 ## 4. Files to upload
 
-- **Rules:** the eight `DUNE_*_DRAFT.md` files, `DUNE_CANON_CHECK.md` and `PLAYTEST_LOG.md`.
+- **Rules:** the nine `DUNE_*_DRAFT.md` files, `DUNE_CANON_CHECK.md` and `PLAYTEST_LOG.md`.
 - **Dice:** `play/roll.py`, `play/duel_table.py`, and the `sim/` files they use: `tbe.py`, `dune.py`, `run.py`, `native.py`, `dune.toml`, `duel.toml`. Keep the two folders.
 - **Setup:** `chargen.py` and `house.py` in `sim/`, with their `.toml` files. They roll the House and the life.
 - **Your books:** Frank Herbert's novels (*Dune*, *Messiah* and *Heretics* so far), the TBE core, the Dune core, Power and Pawns, The Great Game, the Encyclopedia.
@@ -77,8 +77,8 @@ ALSO
 ## 5. Where things stand
 
 - **Tested in play:** audiences, infiltration, a duel, a contest, a hearing by its first rules, lies, the enemy's plan and its offer.
-- **Never played:** the tuned hearing, goals written in their form, Dying, wound care as rewritten, travel, House fortunes, this voice.
-- **Not written:** spice (facts in the canon check), Hellstrike as mass combat, a Kaitain page.
+- **Never played:** the tuned hearing, goals written in their form, Dying, wound care as rewritten, travel, House fortunes, duel terms, spice, this voice.
+- **Not written:** Hellstrike as mass combat, a Kaitain page.
 - **The real campaign hasn't begun.** No House and no character has been rolled. Ilse Karran and House Merrow were a test.
 
 **Still to decide:** era and House. How many acts, with three suggested.

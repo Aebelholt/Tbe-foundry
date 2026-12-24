@@ -11,7 +11,7 @@ Checked with word searches and by reading the passages they found, not by readin
 | Shield in a storm | It won't save you | The storm's static kills shields (D 296) | It goes dead |
 | Drug on a blade | Nothing about snoopers | A sleep drug on a blade gets past one (D 316) | It does here too |
 | Truthsayer | Always knows | Has to be qualified, and in a trance brought on by a dangerous drug (D 9, 99, 343) | Certain only in the trance |
-| Kanly | Two lines | An old ritual question, a formal blade, no shields in the one duel we see (D 313-317). Judged by the Judge of the Change (D 337) | Its own short procedure |
+| Kanly | Two lines | An old ritual question, a formal blade, no shields in the one duel we see (D 313-317). Judged by the Judge of the Change (D 337) | Its own short procedure. The Houses agree on shields, because the novels show one duel and state no rule |
 
 ## Holds
 
@@ -24,8 +24,6 @@ Checked with word searches and by reading the passages they found, not by readin
 
 Pulse-swords, semi-shields as we have them, and nearly everything about life on Kaitain. The three novels don't contradict them. The lore channel should tag them T2.
 
-## For the spice card, when we write it
+## Spice
 
-- Mildly addictive in small amounts. Severely above two grams a day for a body of 70 kilos (D glossary, Melange).
-- Withdrawal kills (M 8). Addicts don't leave their supply (D 156).
-- It turns the eyes blue in blue (D 136).
+See `DUNE_SPICE_DRAFT.md`, which has its own page references.
