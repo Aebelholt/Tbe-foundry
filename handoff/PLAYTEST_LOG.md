@@ -97,3 +97,5 @@ An enemy with a fair offer, a lie confessed, and the hearing. The act ended with
 | The player had to ask what the hearing was about | Say the stakes in plain words when the enemy's plan starts, and again before the offer |
 
 **Not tested:** a lost hearing, Dying, wound treatment as rewritten, travel, the Suspicion Die, House fortunes.
+
+**Fixed after:** both sides get the same number of turns, the judge's liking counts once a side, answering earns +1 SL, "something more" has a list, and the GM says the stakes twice. The prose read as an English village, so there's now a voice guide (`DUNE_VOICE_DRAFT.md`). None of this has been played.

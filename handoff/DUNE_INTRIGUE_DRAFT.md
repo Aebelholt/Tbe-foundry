@@ -103,14 +103,26 @@ A lie that works becomes a secret about you. Write down who believes it, and wha
 
 ### Hearing: a contest with witnesses [TBE, the Trial p.264]
 
-Everyone gets their say, so nobody wins at 15.
+Everyone gets their say, so nobody wins at 15. Three rules are [NEW], from the fifth test: equal turns, the judge's liking once, and answering.
 
 1. **Before.** The GM says the stakes, then seals three things: the judge's lean (0-4), one Reaction each way, and a skill for every speaker.
 2. **Openings.** The accuser, then you. These SLs go to your own count.
-3. **Their case.** One roll for each witness, with the witness's own skill, to build or cut. With no witness, the accuser speaks once.
+3. **Their case.** One roll for each witness, with the witness's own skill, to build or cut. Then the accuser speaks until both sides will have had as many turns. [NEW]
 4. **Your case.** The same for your witnesses. Then you, once.
 5. **Closings.** One roll each.
-6. **Verdict.** Read the lead in the table above. If it's a tie, one more roll each.
+6. **Verdict.** Read the lead in the first table under Contest. If it's a tie, one more roll each.
+
+- **What the judge likes** gives its +2 SL once a side. What they dislike bites every time. [NEW]
+- **Answering** [NEW]: cut their count and you get +1 SL. Nothing drops below 0, so answer someone who has built something, and build when they haven't.
+- **Something more,** on a lead of 10+. Pick one: an enemy withdraws, someone in the room becomes a new card at Friendly, or the judge says a thing that binds others too. [NEW]
+
+| Your chance to win, with two witnesses to their one | Challenging, 65 | Hard, 80 |
+|---|---|---|
+| Social 70 with Ex2, +20 on each roll | 85% | 67% |
+| Social 60, +10 on each roll | 63% | 40% |
+| The first of those, by the rules in the fifth test | 98% | 96% |
+
+From `sim/hearing.py`, 8,000 hearings a cell. It leaves out the same-skill rule, leverage and published secrets.
 
 Solo, the GM keeps both counts and rolls the other side with `--sealed`. The room tells you who's ahead. For a judge who's hard to read, add D10 to each side at the end. [TBE option]
 
@@ -155,6 +167,7 @@ An agent infiltrates for you with skill 50, one scene per turn. If caught, you l
 
 Write it before you start. Four to six steps, each **because of** the one before.
 
+- **Say the stakes twice** [NEW]: in plain words when the first trace appears, and again before the offer. What do they want, what happens to you if they get it, and what do they have right?
 - Each step says **what they do** and **what trace it leaves**. The trace is a free clue.
 - **Stopped if:** two things that would end the plan for good. You must be able to find out about both. They're sealed with the plan, and they never change.
 - **Marked step:** mark at least one step that ends an act when it lands (solo loop, §2).

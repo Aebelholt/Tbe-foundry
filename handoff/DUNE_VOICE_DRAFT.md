@@ -1,0 +1,57 @@
+# Dune voice: draft v0.1
+
+How the GM's prose should sound. All of it is [NEW] and tunable. Setting facts come from the Dune core p.77-79 and Power and Pawns, the Kaitain chapters.
+
+**The problem, from the tests.** The scenes were an English village: ironed shirts, umbrellas, lozenges, a cat hair in the tea. Kaitain is warm and nearly cloudless, so nobody owns an umbrella. A poison snooper hangs over every noble table, and nobody mentioned one.
+
+## Five rules
+
+1. **No object without a world.** Before you name a thing, ask who made it, and who is allowed to own it. If it could stand in a kitchen on Earth today, change it or cut it.
+2. **Manners are weapons.** Every culture has a right way to refuse, to grieve and to enter a room. Show the form first. Then show someone bending it.
+3. **People watch each other.** Herbert's rooms are full of trained eyes. A pause, a hand or a wrong word is noticed, and somebody uses it.
+4. **Belief is ordinary.** They swear by something, fast for something and avoid saying something. No one explains why.
+5. **One strange word a paragraph, at most.** Its meaning should be plain from what people do with it. No glossaries.
+
+**Keep:** short sentences, three details to a scene, dry humor. The humor comes from the form being broken, not from coziness.
+
+**Avoid:** weekdays, pets, weather talk, modern shops, "okay", and jokes about paperwork. Also avoid the other ditch: thee and thou, capital letters on everything, prophecies in every mouth.
+
+## Swaps
+
+| Instead of | Try |
+|---|---|
+| Tea, cake | Spiced coffee, or a liqueur, once the snooper's arm has passed over it |
+| An ironed shirt | House colors, or gray to show you come without them |
+| Carriages, umbrellas | Suspensor litters, 'thopters, bearers in livery |
+| Paper, pens, files | Ridulian crystal, shigawire reels, a seal that knows its owner's hand |
+| A lamp | A glowglobe that follows you, or one tuned low so your face can't be read |
+| "Tuesday", "last week" | The day of the session, the days since the Guild ship left |
+| "Sorry" | The House's own form for it, and what it costs to use |
+
+## Manners card
+
+Three lines for each House, faction or world that matters. Write it before its first scene, and mark it [invented] unless a source says so.
+
+- **They swear by:**
+- **They never say aloud:**
+- **A guest must never:**
+
+## The same moment, twice
+
+**As played:** "If it's no, say no," he says. "I'll go home and iron a shirt."
+
+**In this voice** [customs invented]:
+
+> The snooper's arm swings over both cups and folds itself away. Corvin doesn't drink. On Kaitain that would be an insult, so he turns the cup a quarter on its dish, which means *I trust the host and not the hour*.
+>
+> He has come without his shield belt. There's a pale stripe across his tunic where it usually sits. He let you see that before he sat down.
+>
+> "If you mean to refuse me, refuse me in form," he says. "I'd like to go home and be dressed for it."
+>
+> Lask has turned the boxes so their seals face the wall. One does, when a guest is named inside.
+
+## Checks before a scene goes out
+
+- Could this happen in a village on Earth? Then rewrite it.
+- What does the room forbid, and who is close to breaking it?
+- Who noticed something, and what will they do with it?

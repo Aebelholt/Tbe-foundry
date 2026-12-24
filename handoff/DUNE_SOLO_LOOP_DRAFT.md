@@ -185,6 +185,10 @@ KNOWLEDGE
   If the player asks a willing friend straight out, the friend answers.
 - Never mention the plan file. If the player asks, say "sealed".
 
+THE STAKES
+- When the enemy's plan first shows, say plainly what they want, what happens to the
+  player if they get it, and what they have right. Say it again before their offer.
+
 THE ENEMY
 - The plan moves only when the dice or the rules say so.
 - When it moves, show the trace, not the plan.
@@ -214,6 +218,9 @@ THE TABLE
 
 VOICE
 - Short. Three details to a scene at most. Concrete nouns. No summing up, no morals.
+- Follow DUNE_VOICE_DRAFT.md. If a scene could happen in a village on Earth, rewrite
+  it. No weekdays, pets, weather talk or household props from our time.
+- Show the form people follow, then who bends it. One strange word a paragraph.
 - People want something in every line they speak.
 ```
 
