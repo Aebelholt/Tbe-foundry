@@ -58,7 +58,7 @@ Sources:
 | 5-8 | Everyone in the building, or within a long shot outdoors |
 | 9-10 | A district is gone. From far off, nobody can tell it from an atomic. |
 
-**Afterwards:** the Great Convention bans it as it bans atomics. If it's traced to your House, you face the Landsraad, and they start the contest with 4 SLs. On a 9-10, your House is finished if you lose. In the deep desert there may be nobody left to trace it.
+**Afterwards:** the Great Convention bans it as it bans atomics, and the penalty for those is your planet (D 294). If it's traced to your House, you face the Landsraad, and they start the contest with 4 SLs. On a 9-10, your House is finished if you lose. In the deep desert there may be nobody left to trace it.
 
 ## 3. Item list
 
@@ -70,7 +70,7 @@ Prices are in coin, on the same scale as TBE silver. Columns are TBE's: CL Choos
 |---|---|---|---|---|---|
 | Bodkin | Dagger | 1 | 2 / 2 / 5 / 6 | 20 | Easy to hide. Piercing 5 on a prone or grappled foe. |
 | Kindjal | Shortsword | 2 | 2 / 2 / 5 / 6 | 60 | The House sidearm |
-| Crysknife | Shortsword | 2 | 2 / 2 / 5 / 6 | Never sold | Often carries venom. Showing one to outsiders has consequences. |
+| Crysknife | Shortsword | 2 | 2 / 2 / 5 / 6 | Never sold | Often carries venom. Showing one to outsiders has consequences. An unfixed one falls apart after a week away from a body (D 36). |
 | Rapier | Rapier | 2 | 2 / 2 / 4 / 7 | 100 | Defensive: +10 to parry |
 | Sword | Broadsword | 4 | 3 / 3 / 4 / 5 | 100 | |
 | Pulse-sword | Broadsword | 4 | 3 / 3 / 4 / 5 | 300 | Piercing 2. On open sand, it calls worms as a shield does. |
@@ -112,14 +112,17 @@ TBE has its own poison format (p.191-192), so I dropped the Only War conversion.
 |---|---|---|---|---|---|
 | Venom (crysknife, dart) | Endurance DoS vs 6 | A second wound in the same place, 6 WP less your SLs | Coating | Instant | 80 |
 | Weak venom | Endurance DoS vs 3 | Same, 3 WP less your SLs | Coating | Instant | 40 |
-| Sleep drug | Endurance vs 1 | Out for an hour. On a blade, a snooper doesn't flag it. | Pellet or coating | 3 rounds | 40 |
+| Sleep drug | Endurance vs 1 | Pellet: out for an hour. On a blade: -20 to every roll this scene, and a snooper doesn't flag it (D 316). | Pellet or coating | 3 rounds | 40 |
+| Residual poison | None. You learn of it later. | You die in a few days without the antidote | In food, once | Stays for life | 400 |
 | Chaumas (food), chaumurky (drink) | Endurance DoS vs 10 | A Body wound, 10 WP less your SLs | Swallowed | 1 minute | 150 |
+
+**Residual poison** is a leash. The antidote goes in every meal, and a snooper can't see it. Stop the antidote and you've done the murder (D 152, 214). [NEW price]
 
 **Poison snooper** (100): finds poison in food or drink before you taste it, no roll. A poisoner has to beat the snooper first, or use something it doesn't know.
 
 ### Assassin's tools
 
-- **Hunter-seeker** (600, rarely for sale): someone hidden nearby steers it with Stealth, against your Dodge. It wounds for 1 and carries venom. It can barely see: stand still, and it needs a Hard (-20) roll to find you. It drifts slowly enough to use Circumvent Shield, at 3 SL.
+- **Hunter-seeker** (600): the usual tool, and every noble child learns about it (D 44). Someone hidden nearby steers it with Stealth, against your Dodge. No venom: it burrows. It wounds for 1, and 3 more WP each round until someone cuts it out (Heal). [NEW numbers] It can barely see: stand still, and it needs a Hard (-20) roll to find you. It drifts slowly enough to use Circumvent Shield, at 3 SL.
 - **Poisoned tooth** (200): everyone close by, you included, resists Endurance DoS vs 10. A snooper misses it.
 
 ### Desert kit

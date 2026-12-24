@@ -33,7 +33,7 @@ Only the Guild crosses between stars. Folding space takes no time. Waiting for t
 
 **What it costs you** [NEW]
 - The trip is your move for that turn. If your act ran on days, it runs on weeks from now on. Roll for the enemy's plan as usual.
-- An audience on board is allowed, if the Guild arranges the room.
+- An audience on board works only with people in the same ship as you. Nobody crosses the hold (D 30-31). To talk to anyone else, catch them in port.
 - The passage from mustering out covers one cabin, one way.
 
 ## 3. Arriving on a world [NEW]
@@ -138,11 +138,12 @@ When something notices, roll D10 once for what it is:
 | 10 | **The ground:** a dust basin, or drum sand. Drum sand turns the next hit into a worm. |
 
 - **A shield or pulse-sword** switched on brings a worm at once, with no sign first. [*Dune* for the shield, DC for the pulse-sword, no-sign rule NEW]
-- **On rock** you're safe from worms. That's what "clear" means.
+- **On rock** you're safe from worms. That's what "clear" means. The edge isn't rock enough: a big one reaches the first ledge (D 174). Get up high or deep in.
+- **In a closed basin** a shield still calls one, but it may not get in. Five Sardaukar lived long enough there to lose a fight (D 136, 140).
 - **Thumper** (50): a lure, used once.
 - **Your own shield,** switched on and thrown: a lure too, and you've lost the shield. The worm that comes is maddened, and neither water nor another lure stops it. [NEW, after *Children of Dune*]
 - **Sandstorm:** a Damaging zone, 3 a round without shelter.
-- **Coriolis storm:** 10 a round without shelter. Its static kills shields, and nothing flies.
+- **Coriolis storm:** 10 a round without shelter. Its static kills shields. Only the desperate fly: they ride the top of it, four hours or so, Pilot at -40, and the ship is scrap when it lands (D 147-158). [NEW number]
 - **No stillsuit:** 2 Fatigue a day, on top of the journey. Two days is a problem. Four can kill.
 - **Water is coin.** A liter buys what 10 coin would, and more from someone thirsty.
 

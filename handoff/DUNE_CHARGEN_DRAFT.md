@@ -128,7 +128,7 @@ Were you born under the House you rolled, sworn to it later, or raised by its en
 
 | Birth rank | Status | Comes with |
 |---|---|---|
-| Bondsman | 0 | Someone who holds your papers |
+| Bondsman (*pyon*) | 0 | A world you may not leave. By law you belong to it, not to a person. [D 340] |
 | Freedman or artisan | 1 | Nothing owed |
 | Merchant family | 2 | A debt or a partner |
 | House Minor, cadet line | 3 | A duty, and a rival House |
@@ -139,7 +139,7 @@ House Major heirs sit at TBE Status 8 or 9, so they're out for a starting charac
 
 Bene Gesserit, Mentat, Suk, Guild Agent or Fremen. DC allows one per character and asks for a mandatory talent. Here:
 - It fills your House slot or sits beside it. Two loyalties means two sets of orders.
-- **School factions** (Bene Gesserit, Mentat, Suk, Guild): your first term is the matching career.
+- **School factions** (Bene Gesserit, Mentat, Suk, Guild): your first term is the matching career. You've been at the school since you were small (D 5, 31). At 18 you're placed, not enrolled.
 - **Fremen:** Barbarian background. No fixed career.
 - The mandatory talent uses up your first career Talent, whether or not you were promoted.
 

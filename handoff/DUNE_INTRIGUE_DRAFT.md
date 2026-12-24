@@ -38,6 +38,7 @@ A secret does one of these at a time:
 - **Hold.** Tell them you have it, and don't use it. They won't move against you openly. They will try to get it back.
 - **Trade.** Swap it for a secret of the same grade, an introduction or a favor.
 - **Publish.** It's spent, for a head start in a contest: Rumor 1 SL, Fact 3, Proof 4. One a side in each contest. The rest can still be pressed. [NEW] The one it ruins becomes an Adversary.
+- **File it.** A *proces verbal* is half a charge: more than talk, less than a trial (D 339). Your Fact counts 4 SLs instead of 3. But if you lose that contest, nothing you publish against them counts again. The Baron is counting on exactly that (D 213). [NEW]
 - **Use it as a way in.** Lowers security one step, if it fits the place.
 
 ### Two accounts [NEW]
@@ -105,7 +106,7 @@ A lie that works becomes a secret about you. Write down who believes it, and wha
 
 Everyone gets their say, so nobody wins at 15. Three rules are [NEW], from the fifth test: equal turns, the judge's liking once, and answering.
 
-0. **Who judges?** Between Houses, both must accept the judge and the ground. The GM names three judges, with what each is known for. Each side strikes one. [*Children of Dune*, the striking is NEW]
+0. **Who judges?** Between Great Houses, the last word is the Landsraad's High Council (D 336). Below that, both sides must accept the judge and the ground. The GM names three judges, with what each is known for. Each side strikes one. [*Children of Dune*, the striking is NEW]
 1. **Before.** The GM says the stakes, then seals three things: the judge's lean (0-4), one Reaction each way, and a skill for every speaker.
 2. **Openings.** The accuser, then you. These SLs go to your own count.
 3. **Their case.** One roll for each witness, with the witness's own skill, to build or cut. Then the accuser speaks until both sides will have had as many turns. [NEW]
@@ -204,7 +205,7 @@ One turn is **a week**, or **a day** when the story stays in one city. Choose wh
 - **Draw in an audience and it's over.** Your SLs are lost. [TBE p.259]
 - **Challenge.** An insult in public can be answered with a duel. Use the duel rules in the gear draft, §5. Refusing costs 1 Status. At Status 0, everyone in the web who hears of it drops one stance instead. [NEW]
 - **After a duel** [NEW]: the terms are kept, whoever lost. The loser's stance stays where it was. Give back something you won, or could have used, and it rises one step.
-- **Kanly** [*Dune*]: a declared feud between Houses. Bystanders are off limits, and so are some weapons.
+- **Kanly** [*Dune*]: a declared feud between Houses, under strict limits. The rules were made to protect bystanders (D 337). That's the law. In practice Houses bend it: Duke Leto has the families of dead agents turned out on forged papers, and his staff smile (D 59). It counts when someone proves it.
   - **Declare it** in writing, to the House and to the Landsraad. From then on, killing their agents on your ground is lawful.
   - **The Judge of the Change** watches. Only the High Council can overrule them, and only with the Emperor present.
   - **The duel:** the Houses agree terms first, below. Then each fighter asks whether the other is ready, in the old words.
@@ -234,9 +235,14 @@ One turn is **a week**, or **a day** when the story stays in one city. Choose wh
 | 50 v 50 | 79% | 82% | 7 / 4 |
 | 70 v 80 | 61% | 62% | 5 / 4 |
 
-Shields protect a trained fighter from an untrained one. Between good fighters, they only buy time. The numbers leave out poison, which wants a bare arm.
+Shields protect a trained fighter from an untrained one. Between good fighters, they only buy time.
+
+**Habit.** Someone trained behind a shield defends well without one, and strikes too slowly (D 197). With shields off, a House-trained fighter has -10 to attack until they've wounded someone. Fremen, gladiators and smugglers don't. The table leaves this out, and between two House fighters it mostly evens out. [NEW, untested]
+
+The numbers leave out poison, which wants a bare arm.
 
 - **Poison** is an infiltration. Reaching the goal delivers it. The snooper is part of the security.
+  - **Without a declared feud,** killing a member of a Great House by treachery breaks the Convention (D 334). If it's proved, they start the Landsraad contest with 4 SLs. [NEW number]
 
 ## 7. Dune in the room [NEW]
 
@@ -246,8 +252,9 @@ Shields protect a trained fighter from an untrained one. Between good fighters, 
   - **True words can still mislead:** Protocol or Wit at -20.
   - **Sending someone who believes it** is the old way around one. It costs you that person's trust when they find out.
   - **Not knowing** works too. Have it done, and tell them not to tell you how. Then "I don't know where she is" is true. [*Children of Dune*]
+  - **Verite** is a drug that makes it impossible to lie (D 343). Endurance DoS vs 10, 300 coin, lasts a scene. The Truthsayer isn't needed, and the law doesn't like it. [NEW numbers]
   - **The Sisterhood can teach a way past it.** Nobody else can. [*Chapterhouse*]
-- **Voice:** resolves at once, outside the count. The audience ends, and they turn Hostile when they realize. That matches TBE on mind magic (p.259).
+- **Voice:** resolves at once, outside the count. The audience ends, and when they realize, the GM reads their *Reaction*. Most turn Hostile. Hawat went away impressed (D 103). That matches TBE on mind magic (p.259).
 - **Prediction:** a Mentat can name the plan's next step. If it's right, the Favor counts against that step.
 - **Hyperawareness:** good for reading a card's *Reaction* or *Hides*.
 - **Guildsman:** the meeting it buys counts as an introduction.

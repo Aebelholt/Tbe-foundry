@@ -24,7 +24,7 @@ DC says what each talent does (p.111-113, p.126-132). The TBE mechanics are mine
 | 3-5 | One short act that puts nobody in danger |
 | 6+ | One act against their own interest, or a dangerous one |
 
-- Once per target per scene. The deaf are immune. Those trained against it get +20.
+- Once per target per scene. The deaf are immune. Those trained against it get +20. Anyone who knows what you are can forbid you to speak, and that's a defense (D 196, 281).
 - **Cost:** win or lose, the target knows afterward that something was done to them. Anyone listening who knows the Voice knows what you are.
 
 **HYPERAWARENESS.** Once per scene, after a successful Perception or Insight roll, ask one more question, plus one per 3 SLs. It can be about anything in sight, however small.
@@ -50,13 +50,17 @@ Any one of the first four is your **First**.
 - **Solo:** write it before the oracle rolls. Never edit it.
 
 **VERIFY.** Once per scene, spend 1 Resolve and test one statement against what you know. It is true, false, or your data can't settle it.
-- **Solo:** one oracle roll. The result is canon.
+- **It's only as good as the data.** Hawat is certain Jessica is the traitor, and he's wrong (D 135, 151). If your enemy has planted something, the answer fits the plant. [NEW]
+- **Solo:** the GM checks the sealed file first. If nothing there touches it, one oracle roll, and the result is canon.
 
 **TWISTED.** *Creation only.* +20 to any roll to find how a person can be hurt. Once per scene, a success also gives 1 leverage on them. **Cost:** -20 to Inspire. If it gets out, lose 1 Status.
 
 ## Suk
 
 **IMPERIAL CONDITIONING. First.** You can't willingly harm or kill a human. No roll, order or Compel Surrender changes that.
+- **It can be broken, with the right lever** (D 13, 116). Name one person you couldn't bear to watch suffer. The GM seals whether your enemy knows the name. If they use it, the choice is yours, and it's a real one. [NEW]
+- **Almost everyone believes it can't be.** So nobody will suspect you, and nobody will believe you if you ask for help.
+- **You're marked:** a diamond tattoo on the forehead, long hair in a silver ring (D 25).
 - You may still Dodge, parry, stand in the way and treat anyone.
 - +20 to Social rolls to show you mean no harm.
 - Ignore up to -20 in penalties on Heal rolls.
@@ -92,4 +96,3 @@ Either of the first two is your **First**.
 
 - **Voice** can end a scene. Raise the DoS steps if it does so too often.
 - **Mentat Discipline** is the strongest first pick on the Mentat list.
-- **Imperial Conditioning** has no way to be broken yet. Whether it can be is a story question, so it's yours.

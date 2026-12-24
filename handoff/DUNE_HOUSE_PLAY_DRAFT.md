@@ -69,6 +69,7 @@ If the crisis is Doom, or the House is finished, stop rolling fortunes. There's 
 - **What was carried:** each resource above 10 can be leaned on once, ever. Then it's gone.
 - **The name** is worth fighting for. If you win it back, the House returns as Nascent: every resource you haven't spent keeps its number, the rest start at 5. Fortune rolls begin again.
 - **A successor** can't be sent. Name someone who got out.
+- **Or run.** The Guild knows a sanctuary world, Tupile, where beaten Houses go (D 343). It will take yours, with its shields and atomics, for one resource above 10. You're safe, and you're out of the game: no Landsraad, no name, no feud. Your enemy will watch for the packing (D 12). [NEW price]
 
 ## 5. When you die [NEW, suggestion]
 

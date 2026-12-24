@@ -66,7 +66,7 @@ ALSO
 
 ## 4. Files to upload
 
-- **Rules:** the ten `DUNE_*_DRAFT.md` files, `DUNE_CANON_CHECK.md` and `PLAYTEST_LOG.md`.
+- **Rules:** the twelve `DUNE_*_DRAFT.md` files, `DUNE_CANON_CHECK.md` and `PLAYTEST_LOG.md`.
 - **Dice:** `play/roll.py`, `play/duel_table.py`, and the `sim/` files they use: `tbe.py`, `dune.py`, `run.py`, `native.py`, `dune.toml`, `duel.toml`. Keep the two folders.
 - **Setup:** `chargen.py` and `house.py` in `sim/`, with their `.toml` files. They roll the House and the life.
 - **Your books:** Frank Herbert's six novels, the TBE core, the Dune core, Power and Pawns, The Great Game, the Encyclopedia.
@@ -83,4 +83,4 @@ ALSO
 
 **Settled:** the game is set before *Dune*. The hook roll is secret.
 
-**Still to decide:** how many years before, and the House. How many acts, with three suggested.
+**Still to decide:** the starting year (`DUNE_YEARS_BEFORE_DRAFT.md` suggests three), and the House. How many acts, with three suggested.

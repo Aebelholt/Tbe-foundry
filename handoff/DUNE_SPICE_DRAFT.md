@@ -29,9 +29,12 @@ Then:
 
 - **It's true, and it happens unless you act.** If you do nothing, no roll stops it.
 - **You get what you'd see and hear.** No names you don't know, no reasons, no odds.
+- **One detail is wrong.** The GM picks which, writes it down, and tells you afterward. Paul sees Idaho beside him in the desert, and Idaho is dead by then (D 159). Looking changes what you see (D 193). [NEW]
 - **The cost:** 2 Fatigue, and Hook. Until you've slept, -20 to Insight. You keep answering people before they've spoken.
 - **Look twice and it sets.** If you ask about the same thing again, nothing you do can stop it. Prophets make their predictions come true (C 323). [NEW]
 - **One vision a turn.** A second dose the same turn gives only the cost.
+
+**You can't look into a fight,** or anywhere else that many quick choices meet. It's a blur (D 198).
 
 Everyone with prescience is blind to someone. If the enemy has prescience or a Guild Steersman at their side, you see nothing, and that tells you something. [NEW, after D 314 and M 14-16]
 
@@ -45,7 +48,7 @@ Each time Hook goes up, the GM rolls a D10 in secret. **Equal to or under Hook, 
 
 - **Coming down:** a clean month takes 1 off Hook, if it hasn't taken hold.
 - **Hooked:** you have the trait *Spice Addicted*. You need the ration every week.
-- **Hook 6 or more:** your eyes are blue, edge to edge. On Arrakis nobody looks twice. Anywhere else, everyone knows what you are and what you need. Contact lenses hide it (H 30), 30 coin, and Perception beats them.
+- **Hook 6 or more:** your eyes are blue, edge to edge. On Arrakis it's a rank. Fremen think nothing of it, but smugglers trust you less the bluer you are (D 270). Anywhere else, everyone knows what you are and what you need. Contact lenses hide it (H 30), 30 coin, and Perception beats them.
 
 ## 4. Without
 
@@ -59,6 +62,8 @@ Count the weeks since your last ration. A heavy dose counts as one. Each week, r
 - **These wounds** don't get infected, and they don't heal until you've had spice or it has let you go.
 - **From week two,** no Resolve comes back.
 
+**On Arrakis it never lets go.** If you were hooked there, both rows end the same way: you take spice with you, or you die. Paul says so at fifteen, and Jessica believes him (D 129). A ration off-world is a habit. Arrakis is a change. [NEW split, to fit *Dune* and *Chapterhouse* together]
+
 **Why age matters:** the Sisterhood teaches that withdrawal can kill you if it comes in late middle age (C 217). Without spice, billions would die (M 8). Fifty is [NEW].
 
 **The odds,** with 20 WP, from `sim/spice.py`. Fifty or older, you die in week five or six, whatever your Endurance. Under fifty:
@@ -69,7 +74,7 @@ Count the weeks since your last ration. A heavy dose counts as one. Each week, r
 | Endurance 50 | 98% | 37% |
 | Endurance 70 | 100% | 81% |
 
-So you can break the habit while you're young and whole. It takes six turns, and you finish them badly hurt.
+So off Arrakis, you can break the habit while you're young and whole. It takes six turns, and you finish them badly hurt.
 
 ## 5. Who holds the supply
 
@@ -79,13 +84,13 @@ So you can break the habit while you're young and whole. It takes six turns, and
 - **Hoarding is forbidden** (SD 70), and every House does it. Five heavy doses are private. Ten or more are a stockpile, a secret worth a **Proof** to whoever sees it.
 - **If the House falls,** the hoard is what you bargain with (SD 70).
 
-**Is the price right?** One market price in *Dune* is 620,000 solaris for ten grams (D 42). At two grams a heavy dose, 200 coin makes a coin worth about 620 solaris. It holds up well enough for a price list.
+**Is the price right?** The highest price on record in *Dune* is 620,000 solaris for ten grams (D 338). At two grams a heavy dose, 200 coin makes a coin worth about 620 solaris, at the peak. In a normal year it's worth less. Good enough for a price list.
 
 **This card is for the time before *Dune*.** Later, one man doles it out, and later still it's cheap. See `DUNE_ERA_DRAFT.md`.
 
 ## 6. Left out
 
-- **Spice essence and the Water of Life.** Untrained, they kill you. For a Bene Gesserit, that's a whole story, not a dose.
+- **Spice essence and the Water of Life.** Untrained, they kill you. Once a Reverend Mother has changed the Water, a whole sietch can share it (D 234). For a Bene Gesserit, that's a whole story, not a dose.
 - **Navigators.** They live in the gas. They're people to deal with, not something to become.
 
 ## Tunable

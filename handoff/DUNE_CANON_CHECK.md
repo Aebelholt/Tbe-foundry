@@ -1,6 +1,6 @@
 # Canon check: our rules against Herbert
 
-Checked with word searches and by reading the passages they found, not by reading the books through. All six novels: *Dune* (D), *Dune Messiah* (M), *Children of Dune* (CD), *God Emperor of Dune* (G), *Heretics of Dune* (H), *Chapterhouse: Dune* (C). Numbers are pages of the PDF files, not of a printed book.
+*Dune* was read cover to cover, by four readers with a quarter each, and the claims behind every rule change were checked against the text. The others were checked with word searches and the passages those found. All six novels: *Dune* (D), *Dune Messiah* (M), *Children of Dune* (CD), *God Emperor of Dune* (G), *Heretics of Dune* (H), *Chapterhouse: Dune* (C). Numbers are pages of the PDF files, not of a printed book.
 
 ## Changed
 
@@ -14,6 +14,24 @@ Checked with word searches and by reading the passages they found, not by readin
 | Withdrawal | Kills everyone | Billions would die (M 8), but it's late middle age that makes it deadly (C 217) | Under fifty, you can break it |
 | Visions | True unless you act | Prophets make predictions come true (C 323) | The same, and looking twice fixes it |
 | Kanly | Two lines | An old ritual question, a formal blade, no shields in the one duel we see (D 313-317). Judged by the Judge of the Change (D 337) | Its own short procedure. The Houses agree on shields, because the novels show one duel and state no rule |
+
+## Changed after the full reading of *Dune*
+
+| Rule | We had | *Dune* | Now |
+|---|---|---|---|
+| Visions | True in every detail | Right in outline, wrong in places (D 159, 193). Blind in a fight (D 198) | One detail is wrong. No looking into fights |
+| Withdrawal | Under fifty, you can break it | After Arrakis, stopping kills (D 129) | Off Arrakis only |
+| Suk conditioning | Nothing breaks it | The Baron did, through the doctor's wife (D 13, 116) | A named lever |
+| Mentat's Verify | Always right | Hawat is certain and wrong (D 135, 151) | As good as the data |
+| Kanly and bystanders | Off limits | The law's intent (D 337), not the practice (D 59) | Law you can break and be caught at |
+| Hunter-seeker | Venom | It burrows (D 44) | It burrows |
+| Sleep drug on a blade | Out for an hour | It slows you (D 316) | -20 |
+| Audience on a Heighliner | If the Guild arranges it | You can't leave your ship (D 30-31) | Same ship only |
+| Bondsman | Someone holds your papers | A ward of the planet (D 340) | A world you may not leave |
+| A fallen House | Fights on, or ends | Can flee to Tupile, or go renegade (D 12, 343) | A third way out |
+| Water at the Duke's table | Each flagon, a year | All of it together, a year (D 83) | Corrected |
+
+**Still ours, against the book:** *Dune* shows one kanly duel, claimed aloud and fought within minutes. No terms, no Judge in sight (D 313-315). Our five terms are an addition you chose.
 
 ## Changes with the era
 
