@@ -68,7 +68,7 @@ ALSO
 
 - **Rules:** the eight `DUNE_*_DRAFT.md` files, and `PLAYTEST_LOG.md`.
 - **Dice:** `play/roll.py`, `play/duel_table.py`, and the `sim/` files they use: `tbe.py`, `dune.py`, `run.py`, `native.py`, `dune.toml`, `duel.toml`. Keep the two folders.
-- **Setup:** `chargen.py`, `house.py` and `fortune.py` in `sim/`, with their `.toml` files. They roll the House, the life and the House's luck.
+- **Setup:** `chargen.py` and `house.py` in `sim/`, with their `.toml` files. They roll the House and the life.
 - **Your books:** the TBE core, the Dune core, Power and Pawns, The Great Game, the Encyclopedia.
 - **Leave out:** the test saves, anything sealed, `sim/out/`.
 
