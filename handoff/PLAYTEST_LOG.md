@@ -82,4 +82,18 @@ All sources and drafts read for gaps, then every must-have checked a second time
 - **Wounds and dying:** treated once, infection, sepsis, the Dying clock, who can help.
 - **Scripts:** death came one point early. A useless arm, a dropped blade and a stunned head had no effect on turns. Sword and pulse-sword crashed. All fixed, tables rerun.
 
-None of it has been played yet.
+## Session 5
+
+An enemy with a fair offer, a lie confessed, and the hearing. The act ended with its goal won.
+
+- **Worked:** the three-layer offer. One leverage for what moves someone. The enemy's last step landing in the middle of a settled deal. The hearing as a scene, one voice at a time.
+- **Resolve per act held up:** 8 left at the start, 0 at the end, all of it chosen.
+
+| To look at | Why |
+|---|---|
+| The hearing ran one way | The player's side has five rolls and the other side three. A Hard opponent rolled well every time and still finished on 0. |
+| A cut against a low count is partly wasted | Nothing drops below 0, so building is nearly always better for whoever is ahead |
+| "Something more" is left to the GM | A short list to pick from might help |
+| The player had to ask what the hearing was about | Say the stakes in plain words when the enemy's plan starts, and again before the offer |
+
+**Not tested:** a lost hearing, Dying, wound treatment as rewritten, travel, the Suspicion Die, House fortunes.
