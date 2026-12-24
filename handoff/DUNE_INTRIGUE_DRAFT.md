@@ -292,6 +292,40 @@ A character with 60 in their best skill for the job and 50 in the next.
 
 Not tested: the plan's pace in play, agents, Status swings, Special Reactions.
 
-## 9. Open
+## 9. The old law [optional, none of it in force until you say so]
+
+From the *Dune Encyclopedia* (E, printed page), which isn't Herbert's. The numbers are [NEW] and untested. Pick what you like, one at a time.
+
+**A. The accuser's trap** (E 577-578). It explains why the Baron goes pale at two words (D 213).
+- **How:** a paper turns up accusing *you* of treason, unsigned. You call your enemy as your witness.
+- **They refuse:** contempt of court, and prison until they talk.
+- **They talk:** a Truthsayer sits in. You get one question. If the answer hurts them, you have Proof.
+- **You need** a Fact about them first, or you don't know what to ask.
+- **It costs:** your case is never closed. It's a Fact about you, held by the court, for good.
+- **It works on you too.**
+
+**B. Filing it properly** (E 458). Only the head of a House may file a *proces verbal*, under oath, before a Truthsayer. So for *File it* in §2, you have to convince your own lord first, and they have to believe it.
+- The Encyclopedia has both A and B. My reading: B is the law, and A is what lawyers made of it centuries later.
+
+**C. War of Assassins** (E 63, 371, 684). The other lawful way to fight, for Houses that want gain more than blood.
+- **Declare it** to the Emperor's court, the Guild and the Landsraad. A Judge is named.
+- **Agree the number** of killers, the same for each side, and a list of who may be killed. Nobody else.
+- **Each killer is one infiltration** against a name on the list.
+- **It ends** when one House gives up everything but its lives, or has none left.
+- **Kanly is personal.** This isn't. One lord meets another in kanly. Here, neither has to leave the table.
+
+**D. The Judge's Ban** (E 489). The Judge can freeze a feud. Whoever strikes next is a traitor and can lose everything. Asking for one is an audience, with the Judge as Neutral.
+
+**E. Kanly in the old form** (E 488). Knives, no shields, to the death. Both sides use set words. The winner gets a small share, and the crown takes most of the rest.
+- Your rule is that the Houses agree terms, and it stands. With E, a side can demand the old form instead of bargaining, and refusing it costs 1 Status.
+
+**F. Counting votes** (E 373-374, 430). The Landsraad has 1,000: the Emperor 100, the Great Houses 400, the lesser ones 400, the Guild 100.
+- **A Great House** has one to ten. Say Influence divided by 10, rounded down, at least 1. Lesser Houses vote in forty blocs.
+- **The Guild publishes the count** before each session. It's said to take gifts.
+- **To rise to a Great House:** three sponsors, and a majority of all 1,000 at three sessions running. That's a whole campaign's goal.
+
+**I'd take A, B and D.** A gives you a weapon that cuts both ways. B puts your own lord in the scene. D gives the enemy a clean way to stop you. F only matters if your House wants to rise.
+
+## 10. Open
 
 1. **How hard should the plan push?** Dropping the D10 to a D8 makes it move faster.

@@ -51,8 +51,12 @@ Shields, spice, the Landsraad and the Convention. See `DUNE_ERA_DRAFT.md`.
 
 ## Only in the game books
 
-Pulse-swords, semi-shields as we have them, and nearly everything about life on Kaitain. The novels don't contradict them. The lore channel should tag them T2.
+Pulse-swords, and nearly everything about life on Kaitain. The novels don't contradict them. **Half-shields are Herbert's:** an arena slave wears one (D 217-219). The lore channel should tag them T2.
 
 ## Spice
 
 See `DUNE_SPICE_DRAFT.md`, which has its own page references.
+
+## The Encyclopedia
+
+Read cover to cover. Its clashes with the novels, and an index of every entry, are in `DUNE_ENCYCLOPEDIA.md`.
