@@ -137,11 +137,11 @@ When something notices, roll D10 once for what it is:
 | 9 | **People:** smugglers, Fremen, a House patrol |
 | 10 | **The ground:** a dust basin, or drum sand. Drum sand turns the next hit into a worm. |
 
-- **A shield or pulse-sword** switched on brings a worm at once, with no sign first. [DC, no-sign rule NEW]
+- **A shield or pulse-sword** switched on brings a worm at once, with no sign first. [*Dune* for the shield, DC for the pulse-sword, no-sign rule NEW]
 - **On rock** you're safe from worms. That's what "clear" means.
 - **Thumper** (50): a lure, used once.
 - **Sandstorm:** a Damaging zone, 3 a round without shelter.
-- **Coriolis storm:** 10 a round without shelter. A shield won't save you, and nothing flies.
+- **Coriolis storm:** 10 a round without shelter. Its static kills shields, and nothing flies.
 - **No stillsuit:** 2 Fatigue a day, on top of the journey. Two days is a problem. Four can kill.
 - **Water is coin.** A liter buys what 10 coin would, and more from someone thirsty.
 

@@ -47,10 +47,18 @@ Sources:
 | Slow Blade talent | TBE's Shield Maneuver: Circumvent Shield costs 1 less SL with one Combat skill. |
 | Semi-shield | The wearer declares the covered locations (Body plus one side, per DC). Hits there count as a full shield. Attackers reach the gaps with Choose Location or a lucky roll, which uses TBE's two-die hit location directly. **Built** (simulated as Body, L Arm and L Leg). |
 | Shield plus armor | **The slow blade finds the gap.** A hit that circumvents a Holtzman field ignores worn armor. Armor under a shield still costs its penalties, so few bother. **Settled.** Switch: `keys.slow_blade_finds_gap`. |
-| Shield on open sand [NEW] | Roll D6 each round it is on. On a 1, a worm is coming. |
+| Shield on open sand | It calls a worm at once. Travel draft, §6. [*Dune*] |
 | Shielded wearer firing | Not allowed |
 
-**The lasgun-shield interaction stays a setting rule, not a combat mechanic.** Per DC p.23, either the shield or the lasgun explodes (chosen at random) with pseudo-atomic force, and the Great Convention ends the House, and the game. It needs no stat line.
+**When a lasgun beam meets a shield, both explode.** The novels say so, and that the size can't be predicted. They overrule DC p.23, where only one goes. The table is [NEW]:
+
+| D10 | |
+|---|---|
+| 1-4 | Whoever fired and whoever wore the shield die. Nobody else. |
+| 5-8 | Everyone in the building, or within a long shot outdoors |
+| 9-10 | A district is gone. From far off, nobody can tell it from an atomic. |
+
+**Afterwards:** the Great Convention bans it as it bans atomics. If it's traced to your House, you face the Landsraad, and they start the contest with 4 SLs. On a 9-10, your House is finished if you lose. In the deep desert there may be nobody left to trace it.
 
 ## 3. Item list
 
@@ -104,7 +112,7 @@ TBE has its own poison format (p.191-192), so I dropped the Only War conversion.
 |---|---|---|---|---|---|
 | Venom (crysknife, dart) | Endurance DoS vs 6 | A second wound in the same place, 6 WP less your SLs | Coating | Instant | 80 |
 | Weak venom | Endurance DoS vs 3 | Same, 3 WP less your SLs | Coating | Instant | 40 |
-| Sleep drug | Endurance vs 1 | Out for an hour | Pellet or coating | 3 rounds | 40 |
+| Sleep drug | Endurance vs 1 | Out for an hour. On a blade, a snooper doesn't flag it. | Pellet or coating | 3 rounds | 40 |
 | Chaumas (food), chaumurky (drink) | Endurance DoS vs 10 | A Body wound, 10 WP less your SLs | Swallowed | 1 minute | 150 |
 
 **Poison snooper** (100): finds poison in food or drink before you taste it, no roll. A poisoner has to beat the snooper first, or use something it doesn't know.

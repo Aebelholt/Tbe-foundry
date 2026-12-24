@@ -203,12 +203,17 @@ One turn is **a week**, or **a day** when the story stays in one city. Choose wh
 - **Draw in an audience and it's over.** Your SLs are lost. [TBE p.259]
 - **Challenge.** An insult in public can be answered with a duel. Use the duel rules in the gear draft, §5. Refusing costs 1 Status. At Status 0, everyone in the web who hears of it drops one stance instead. [NEW]
 - **After a duel** [NEW]: the terms are kept, whoever lost. The loser's stance stays where it was. Give back something you won, or could have used, and it rises one step.
-- **Kanly** [DC]: a declared feud, with rules on weapons and on who may be harmed. Break them, and your enemy starts the Landsraad contest with 4 SLs. [NEW]
+- **Kanly** [*Dune*]: a declared feud between Houses. Bystanders are off limits, and so are some weapons.
+  - **Declare it** in writing, to the House and to the Landsraad. From then on, killing their agents on your ground is lawful.
+  - **The Judge of the Change** watches. Only the High Council can overrule them, and only with the Emperor present.
+  - **The duel:** each asks whether the other is ready, in the old words. One blade each, no shields. [NEW, from the one kanly duel in *Dune*]
+  - **Cheating is expected.** Hidden needles, drugged blades. It counts only if someone proves it.
+  - **Break the rules and get caught,** and your enemy starts the Landsraad contest with 4 SLs. [NEW]
 - **Poison** is an infiltration. Reaching the goal delivers it. The snooper is part of the security.
 
 ## 7. Dune in the room [NEW]
 
-- **Truthsayer:** a lie told in front of one is known. No roll. You can still mislead with true words: Protocol or Wit at -20.
+- **Truthsayer:** in the truthtrance, they know every lie. No roll. The trance takes a dangerous drug, so it's for hearings and high councils. Outside it, they read you with Insight like anyone else, and they're good at it. You can still mislead with true words: Protocol or Wit at -20.
 - **Voice:** resolves at once, outside the count. The audience ends, and they turn Hostile when they realize. That matches TBE on mind magic (p.259).
 - **Prediction:** a Mentat can name the plan's next step. If it's right, the Favor counts against that step.
 - **Hyperawareness:** good for reading a card's *Reaction* or *Hides*.

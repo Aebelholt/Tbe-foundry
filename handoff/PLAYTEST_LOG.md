@@ -99,3 +99,5 @@ An enemy with a fair offer, a lie confessed, and the hearing. The act ended with
 **Not tested:** a lost hearing, Dying, wound treatment as rewritten, travel, the Suspicion Die, House fortunes.
 
 **Fixed after:** both sides get the same number of turns, the judge's liking counts once a side, answering earns +1 SL, "something more" has a list, and the GM says the stakes twice. The prose read as an English village, so there's now a voice guide (`DUNE_VOICE_DRAFT.md`). None of this has been played.
+
+**Checked against three novels:** see `DUNE_CANON_CHECK.md`. Six rules changed. None has been played.
