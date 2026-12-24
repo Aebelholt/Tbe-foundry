@@ -1,6 +1,8 @@
 # Which era? draft v0.1
 
-The era decides which of our rules exist. PDF pages: D *Dune*, M *Messiah*, G *God Emperor*, H *Heretics*, C *Chapterhouse*. Fit is my judgment. *Children of Dune* hasn't been checked.
+**Settled: before *Dune*.** The rest of this page is kept for later campaigns.
+
+The era decides which of our rules exist. PDF pages: D *Dune*, M *Messiah*, G *God Emperor*, H *Heretics*, C *Chapterhouse*. Fit is my judgment. *Children of Dune* (CD) falls between *Messiah* and *God Emperor*: the Landsraad still meets, and its commission hears feuds (CD 202, 282).
 
 | | **Before and during *Dune*** | **Messiah** | **God Emperor** | **Heretics, Chapterhouse** |
 |---|---|---|---|---|
@@ -12,6 +14,6 @@ The era decides which of our rules exist. PDF pages: D *Dune*, M *Messiah*, G *G
 | **Our rules that fit** | All of them | Most. Hearings go to Paul's priests | Audiences, spice, infiltration. No House wars, no shields | Audiences, infiltration. A new game for the rest |
 | **Armature it suits** | What a House will do to survive | What a holy war costs those who won it | Whether peace is worth obedience | What's worth saving when the rules are gone |
 
-**My pick: before *Dune*.** Every rule we've tested assumes it. You also know what's coming, and nobody in the fiction does.
+**Why before *Dune*:** every rule we've tested assumes it. You also know what's coming, and nobody in the fiction does.
 
 **Second choice: Messiah.** The Houses are still there, but everyone answers to a god who can see them plotting. A conspiracy needs a Steersman in the room to stay hidden (M 14). That would make the sealed plan part of the fiction.

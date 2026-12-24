@@ -105,6 +105,7 @@ A lie that works becomes a secret about you. Write down who believes it, and wha
 
 Everyone gets their say, so nobody wins at 15. Three rules are [NEW], from the fifth test: equal turns, the judge's liking once, and answering.
 
+0. **Who judges?** Between Houses, both must accept the judge and the ground. The GM names three judges, with what each is known for. Each side strikes one. [*Children of Dune*, the striking is NEW]
 1. **Before.** The GM says the stakes, then seals three things: the judge's lean (0-4), one Reaction each way, and a skill for every speaker.
 2. **Openings.** The accuser, then you. These SLs go to your own count.
 3. **Their case.** One roll for each witness, with the witness's own skill, to build or cut. Then the accuser speaks until both sides will have had as many turns. [NEW]
@@ -244,6 +245,7 @@ Shields protect a trained fighter from an untrained one. Between good fighters, 
   - **In the truthtrance,** which takes a dangerous drug, they also know which part was the lie. It's for hearings and high councils. [NEW split]
   - **True words can still mislead:** Protocol or Wit at -20.
   - **Sending someone who believes it** is the old way around one. It costs you that person's trust when they find out.
+  - **Not knowing** works too. Have it done, and tell them not to tell you how. Then "I don't know where she is" is true. [*Children of Dune*]
   - **The Sisterhood can teach a way past it.** Nobody else can. [*Chapterhouse*]
 - **Voice:** resolves at once, outside the count. The audience ends, and they turn Hostile when they realize. That matches TBE on mind magic (p.259).
 - **Prediction:** a Mentat can name the plan's next step. If it's right, the Favor counts against that step.

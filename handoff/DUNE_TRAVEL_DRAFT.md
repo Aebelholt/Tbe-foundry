@@ -59,7 +59,7 @@ Rulers and settings are from DC, in my words. *Hunts* and *Forbids* are [NEW], d
 
 | World | What it is | Rules it | Hunts | Forbids |
 |---|---|---|---|---|
-| **Arrakis** | Desert, spice | Changes with the era | Worms, storms, thirst | Spice you can't account for |
+| **Arrakis** | Desert, spice | Harkonnen, for the Emperor and CHOAM | Worms, storms, thirst | Spice you can't account for |
 | **Caladan** | Ocean, farms, vineyards | Atreides | Open sea and weather | Little. People talk to the Duke's men. |
 | **Giedi Prime** | Industry over a ruined world | Harkonnen | Patrols, slavers, bad air | Being off your permitted route |
 | **Ix** | Cities underground, machines | Vernius | Sealed doors, watching machines | Asking what a machine does |
@@ -140,6 +140,7 @@ When something notices, roll D10 once for what it is:
 - **A shield or pulse-sword** switched on brings a worm at once, with no sign first. [*Dune* for the shield, DC for the pulse-sword, no-sign rule NEW]
 - **On rock** you're safe from worms. That's what "clear" means.
 - **Thumper** (50): a lure, used once.
+- **Your own shield,** switched on and thrown: a lure too, and you've lost the shield. The worm that comes is maddened, and neither water nor another lure stops it. [NEW, after *Children of Dune*]
 - **Sandstorm:** a Damaging zone, 3 a round without shelter.
 - **Coriolis storm:** 10 a round without shelter. Its static kills shields, and nothing flies.
 - **No stillsuit:** 2 Fatigue a day, on top of the journey. Two days is a problem. Four can kill.
@@ -172,5 +173,5 @@ Not tested: prices, storms, ornithopters, Fatigue from taking cover, water.
 
 ## 9. Open
 
-1. **Which era?** See `DUNE_ERA_DRAFT.md`. It decides who holds Arrakis, and whether some of these Houses still stand.
+1. **How long before *Dune*?** The Harkonnens held Arrakis for eighty years before the Atreides came. Any year in that span works with this table.
 2. **Riding worms:** left out. If you play Fremen, it needs its own rule.

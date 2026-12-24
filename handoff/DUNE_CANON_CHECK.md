@@ -1,6 +1,6 @@
 # Canon check: our rules against Herbert
 
-Checked with word searches and by reading the passages they found, not by reading the books through. Five novels: *Dune* (D), *Dune Messiah* (M), *God Emperor of Dune* (G), *Heretics of Dune* (H), *Chapterhouse: Dune* (C). Numbers are pages of the PDF files, not of a printed book. Not seen: *Children of Dune*.
+Checked with word searches and by reading the passages they found, not by reading the books through. All six novels: *Dune* (D), *Dune Messiah* (M), *Children of Dune* (CD), *God Emperor of Dune* (G), *Heretics of Dune* (H), *Chapterhouse: Dune* (C). Numbers are pages of the PDF files, not of a printed book.
 
 ## Changed
 
@@ -21,6 +21,9 @@ Shields, spice, the Landsraad and the Convention. See `DUNE_ERA_DRAFT.md`.
 
 ## Holds
 
+- No shields in the desert, because of worms and storm static (CD 435). A shield's field maddens the worm it calls (CD 466).
+- You can beat a Truthsayer by believing it yourself (CD 262), or by not knowing (CD 185).
+- A Landsraad commission hears feuds, on neutral ground, before judges both sides approve (CD 282).
 - Peers unite against whoever breaks the Convention (C 422). A lasgun on a shield rivals a big fusion bomb (G 219).
 - A Guild Steersman hides people from prescience (M 14, G 184).
 - Slow blades pass a shield, and stunner darts sometimes do (D 23, 341, 342).

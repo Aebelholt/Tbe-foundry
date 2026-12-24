@@ -2,7 +2,7 @@
 
 One page. Spice shows you what's coming, and then you can't do without it. Every number is [NEW] unless a source is named.
 
-**Sources:** *Dune* (D), *Dune Messiah* (M), *Heretics* (H), *God Emperor* (G), *Chapterhouse* (C), with PDF pages. *Sand and Dust* (SD) p.70-72. TBE's poison format, p.191-192. The novels win.
+**Sources:** *Dune* (D), *Dune Messiah* (M), *Heretics* (H), *God Emperor* (G), *Chapterhouse* (C), *Children of Dune* (CD), with PDF pages. *Sand and Dust* (SD) p.70-72. TBE's poison format, p.191-192. The novels win.
 
 ## 1. Three ways to take it
 
@@ -11,6 +11,8 @@ One page. Spice shows you what's coming, and then you can't do without it. Every
 | **A trace** | Spiced coffee at a good table | You're a guest | None |
 | **A ration** | A pinch every day, the noble habit | 25 coin a week | +1 a month |
 | **A heavy dose** | Enough to see by | 200 coin | +1 each |
+
+**Merchants and clerks** sprinkle a little on one meal a day (CD 200). That's how billions come to need it. It's too slow to count in a campaign.
 
 **On Arrakis** the ration is free, because it's in everything you eat (D 68, 128). You can't refuse it. Hook goes up by 1 a month.
 
@@ -35,7 +37,7 @@ Everyone with prescience is blind to someone. If the enemy has prescience or a G
 
 ## 3. The hook
 
-Each time Hook goes up, the GM rolls a D10 in secret. **Equal to or under Hook, and you're hooked.** You aren't told. You find out the first week you go without. Jessica's body knew before she did (D 129).
+Each time Hook goes up, the GM rolls a D10 in secret. **Equal to or under Hook, and you're hooked.** **Settled:** you aren't told, though it breaks our rule that you see your own side. You find out the first week you go without. Jessica's body knew before she did (D 129).
 
 | Hook | 1 | 2 | 3 | 4 | 5 | 6 |
 |---|---|---|---|---|---|---|
@@ -88,7 +90,6 @@ So you can break the habit while you're young and whole. It takes six turns, and
 
 ## Tunable
 
-- **The secret roll.** It breaks our rule that you always see your own side. I think it's worth it here. The other way is to roll it in the open.
 - **-20 to Insight** is there so visions and reading people don't stack. -10 is gentler.
 - **Two weeks' grace** before the wounds start, if withdrawal comes on too hard.
 - **Six weeks, and fifty years,** are both guesses. Longer or younger makes it harder to quit.
