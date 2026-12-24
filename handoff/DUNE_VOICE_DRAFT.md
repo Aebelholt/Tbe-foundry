@@ -1,16 +1,21 @@
 # Dune voice: draft v0.1
 
-How the GM's prose should sound. All of it is [NEW] and tunable. Setting facts come from the Dune core p.77-79 and Power and Pawns, the Kaitain chapters.
+How the GM's prose should sound. All of it is [NEW] and tunable. Frank Herbert's novels win over every other source. Facts here come from the Dune core p.77-79 and Power and Pawns, the Kaitain chapters.
 
 **The problem, from the tests.** The scenes were an English village: ironed shirts, umbrellas, lozenges, a cat hair in the tea. Kaitain is warm and nearly cloudless, so nobody owns an umbrella. A poison snooper hangs over every noble table, and nobody mentioned one.
 
-## Five rules
+## Seven rules
 
 1. **No object without a world.** Before you name a thing, ask who made it, and who is allowed to own it. If it could stand in a kitchen on Earth today, change it or cut it.
 2. **Manners are weapons.** Every culture has a right way to refuse, to grieve and to enter a room. Show the form first. Then show someone bending it.
 3. **People watch each other.** Herbert's rooms are full of trained eyes. A pause, a hand or a wrong word is noticed, and somebody uses it.
 4. **Belief is ordinary.** They swear by something, fast for something and avoid saying something. No one explains why.
 5. **One strange word a paragraph, at most.** Its meaning should be plain from what people do with it. No glossaries.
+
+6. **Strange customs, plain words.** The oddness is in what people do and take for granted. The sentence stays simple. Give each scene one custom nobody explains, and let the player work it out.
+7. **They want different things from us.** Bloodline over love, form over comfort, the House over the self. At least once a scene, someone gives the wrong answer by our lights and nobody else in the room is surprised.
+
+**Open an act** with a short false quotation, as the novels do: a proverb, a trial record, a mother's advice. Two lines, marked [invented], never a real one.
 
 **Keep:** short sentences, three details to a scene, dry humor. The humor comes from the form being broken, not from coziness.
 
@@ -42,16 +47,19 @@ Three lines for each House, faction or world that matters. Write it before its f
 
 **In this voice** [customs invented]:
 
-> The snooper's arm swings over both cups and folds itself away. Corvin doesn't drink. On Kaitain that would be an insult, so he turns the cup a quarter on its dish, which means *I trust the host and not the hour*.
+> The glowglobe knows Lask, and dims. It doesn't know Corvin, so he stands in the full light until you say his name.
 >
-> He has come without his shield belt. There's a pale stripe across his tunic where it usually sits. He let you see that before he sat down.
+> He has cut the Vantry thread from his left cuff. The ends are still raw. People do that before a burial, or before they ask for something their dead would forbid.
 >
-> "If you mean to refuse me, refuse me in form," he says. "I'd like to go home and be dressed for it."
+> The snooper's arm passes over both cups and folds itself away. He turns his a quarter on its dish: *I trust the host and not the hour.*
 >
-> Lask has turned the boxes so their seals face the wall. One does, when a guest is named inside.
+> "If you mean to refuse me, do it in form," he says. "Three times. My mother will ask if I waited for the third."
+>
+> The boxes have faced the wall since he came up the stairs. No one lets the named look at themselves.
 
 ## Checks before a scene goes out
 
 - Could this happen in a village on Earth? Then rewrite it.
+- Which custom here would a visitor from Earth get wrong?
 - What does the room forbid, and who is close to breaking it?
 - Who noticed something, and what will they do with it?
