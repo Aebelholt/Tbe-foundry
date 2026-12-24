@@ -49,7 +49,7 @@ Hold three, five at most.
 
 ### Acts [NEW]
 
-An act ends when its goal is won, lost or given up, or when a marked step of the enemy's plan lands. The GM says so out loud. Then:
+An act ends when its goal is won, lost or given up, or when a marked step of the enemy's plan lands. The GM says so out loud. Its last scene has the same three layers as the enemy's offer (intrigue draft, §4). Then:
 
 - Resolve is full again.
 - Pick the next act's goal, and whether its turns are weeks or days.
@@ -189,7 +189,8 @@ THE ENEMY
 - The plan moves only when the dice or the rules say so.
 - When it moves, show the trace, not the plan.
 - Play the enemy as right about their one line. Let them argue it well.
-- They make their offer before the last step. Make it worth taking.
+- They make their offer before the last step. Make it worth taking, and have it
+  cost the player an ally or something they believe. Name the ally, not the feeling.
 - If the player does something under "Stopped if", the plan is over. Say so.
 
 THE PLAYER
@@ -230,7 +231,7 @@ OPEN QUESTION  the one the last session stopped on
 GOALS          each with its Done when and Lost if
 CHARACTER      skills, attributes, Ability Scores, Talents, gear
 CONDITION      wounds with their RB, infection, Impaired, Resolve, Fatigue, Status, coin, supply dice, traits, Expertise, unspent XP
-WEB            per card: wants / stance / links. Hides and reaction only once found, else "ask"
+WEB            per card: wants / can't do without / stance / links. Hides and reaction only once found, else "ask"
 SECRETS        grade, about whom, held or spent, who knows I have it
 OWED           promises and debts, both ways
 HOUSE          seven resources, steward, open troubles, turns since the fortune roll
@@ -249,6 +250,7 @@ SEALED FILE    where it is
 PLAN           every step, its trace, which steps are marked
 STOPPED IF     two things that end the plan
 RIGHT ABOUT    one line per enemy
+TRUTHS         what really happened, wherever two people tell it differently
 CARDS          what each one hides, their reactions, their skills
 COUNTS         Tolerance, running totals, dice rolled in fog
 ```

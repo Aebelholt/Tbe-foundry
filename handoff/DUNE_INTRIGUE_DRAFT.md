@@ -14,12 +14,14 @@ Every person, group, place or event that matters gets a card. Draw a line betwee
 |---|---|
 | **Wants** | One line |
 | **Hides** | One secret, or "ask" until you find out |
+| **Can't do without** | Factions only. One route, resource or relationship. [NEW] |
 | **Right about** | Needed for any enemy |
 | **Stance** | Hostile, Wary, Neutral or Friendly |
 | **Reaction** | One approach that works on them, one that backfires |
 
 - **You can only reach** cards linked to one you already have. New links come from clues, favors and introductions.
 - **Rank matters.** Someone 3 or more Status above you won't see you without an introduction.
+- **Hit what a faction can't do without,** and someone linked to it reacts next turn. They feel the loss, whether or not they know it was you. [NEW]
 - **Events** are cards with a date. When the date passes, the card is gone.
 
 ## 2. Secrets [TBE leverage, grades NEW]
@@ -37,6 +39,14 @@ A secret does one of these at a time:
 - **Trade.** Swap it for a secret of the same grade, an introduction or a favor.
 - **Publish.** It's spent, for a head start in a contest: Rumor 1 SL, Fact 3, Proof 4. One a side in each contest. The rest can still be pressed. [NEW] The one it ruins becomes an Adversary.
 - **Use it as a way in.** Lowers security one step, if it fits the place.
+
+### Two accounts [NEW]
+
+When something in the past matters, two people tell it differently. Each has a reason to.
+
+- Each version is a **Rumor**. Which one you repeat, and to whom, is your choice.
+- What really happened is in the sealed file before either of them speaks. A Fact or Proof settles it.
+- Two versions, no more. Only for events a goal or a card hangs on.
 
 ### Lies you've told [NEW, from the first test]
 
@@ -159,6 +169,7 @@ Write it before you start. Four to six steps, each **because of** the one before
 - Knock out what a step needs, and they have to go around it. Rewrite the next step.
 - **Do one of the two things under Stopped if,** and the plan is over. The GM says so, and the enemy has to live with it.
 - **Before the last step, they make you an offer.** It should be worth taking.
+- **Build the offer in three layers** [NEW]: what it does to the danger outside, which ally it hurts, and which of your traits or goals it goes against. If a layer is empty, the offer is too easy. The GM shows the first two. The third is yours to feel.
 
 ## 5. An intrigue turn
 
