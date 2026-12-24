@@ -78,10 +78,10 @@ ALSO
 ## 5. Where things stand
 
 - **Tested in play:** audiences, infiltration, a duel, a contest, a hearing by its first rules, lies, the enemy's plan and its offer.
-- **Never played:** the tuned hearing, goals written in their form, Dying, wound care as rewritten, travel, House fortunes, duel terms, spice, this voice.
+- **Never played:** the tuned hearing, goals written in their form, Dying, wound care as rewritten, travel, House fortunes, duel terms, spice, the old law, this voice.
 - **Not written:** Hellstrike as mass combat, a Kaitain page.
 - **The real campaign hasn't begun.** No House and no character has been rolled. Ilse Karran and House Merrow were a test.
 
-**Settled:** the game is set before *Dune*. The hook roll is secret.
+**Settled:** the game is set before *Dune*. The hook roll is secret. The accuser's trap, filing under oath and the Judge's Ban are law (`DUNE_INTRIGUE_DRAFT.md`, §9).
 
-**Still to decide:** the starting year (`DUNE_YEARS_BEFORE_DRAFT.md` suggests three), and the House. The opening trouble (`DUNE_SEEDS_DRAFT.md` has twenty). Which of the old laws you want (`DUNE_INTRIGUE_DRAFT.md`, §9). How many acts, with three suggested.
+**Still to decide:** the starting year (`DUNE_YEARS_BEFORE_DRAFT.md` suggests three), and the House. The opening trouble (`DUNE_SEEDS_DRAFT.md` has twenty). How many acts, with three suggested.

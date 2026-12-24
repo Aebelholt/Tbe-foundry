@@ -38,7 +38,7 @@ A secret does one of these at a time:
 - **Hold.** Tell them you have it, and don't use it. They won't move against you openly. They will try to get it back.
 - **Trade.** Swap it for a secret of the same grade, an introduction or a favor.
 - **Publish.** It's spent, for a head start in a contest: Rumor 1 SL, Fact 3, Proof 4. One a side in each contest. The rest can still be pressed. [NEW] The one it ruins becomes an Adversary.
-- **File it.** A *proces verbal* is half a charge: more than talk, less than a trial (D 339). Your Fact counts 4 SLs instead of 3. But if you lose that contest, nothing you publish against them counts again. The Baron is counting on exactly that (D 213). [NEW]
+- **File it.** A *proces verbal* is half a charge: more than talk, less than a trial (D 339). Only the head of a House can swear to one (§9). Your Fact counts 4 SLs instead of 3. But if you lose that contest, nothing you publish against them counts again. The Baron is counting on exactly that (D 213). [NEW]
 - **Use it as a way in.** Lowers security one step, if it fits the place.
 
 ### Two accounts [NEW]
@@ -210,6 +210,7 @@ One turn is **a week**, or **a day** when the story stays in one city. Choose wh
   - **The Judge of the Change** watches. Only the High Council can overrule them, and only with the Emperor present.
   - **The duel:** the Houses agree terms first, below. Then each fighter asks whether the other is ready, in the old words.
   - **Cheating is expected.** Hidden needles, drugged blades. It counts only if someone proves it.
+  - **The Judge can ban it.** Then nobody strikes until it's lifted (§9).
   - **Break the rules and get caught,** and your enemy starts the Landsraad contest with 4 SLs. [NEW]
 
 **Terms of a duel** [NEW]. The seconds sit down with the Judge and settle five things. Whoever was challenged settles the first, then you take turns.
@@ -292,39 +293,55 @@ A character with 60 in their best skill for the job and 50 in the next.
 
 Not tested: the plan's pace in play, agents, Status swings, Special Reactions.
 
-## 9. The old law [optional, none of it in force until you say so]
+## 9. The old law
 
-From the *Dune Encyclopedia* (E, printed page), which isn't Herbert's. The numbers are [NEW] and untested. Pick what you like, one at a time.
+From the *Dune Encyclopedia* (E, printed page), which isn't Herbert's. The numbers are [NEW] and unplayed.
 
-**A. The accuser's trap** (E 577-578). It explains why the Baron goes pale at two words (D 213).
-- **How:** a paper turns up accusing *you* of treason, unsigned. You call your enemy as your witness.
-- **They refuse:** contempt of court, and prison until they talk.
-- **They talk:** a Truthsayer sits in. You get one question. If the answer hurts them, you have Proof.
-- **You need** a Fact about them first, or you don't know what to ask.
-- **It costs:** your case is never closed. It's a Fact about you, held by the court, for good.
-- **It works on you too.**
+### In force
 
-**B. Filing it properly** (E 458). Only the head of a House may file a *proces verbal*, under oath, before a Truthsayer. So for *File it* in §2, you have to convince your own lord first, and they have to believe it.
-- The Encyclopedia has both A and B. My reading: B is the law, and A is what lawyers made of it centuries later.
+**The accuser's trap** (E 577-578). It explains why the Baron goes pale at two words (D 213).
 
-**C. War of Assassins** (E 63, 371, 684). The other lawful way to fight, for Houses that want gain more than blood.
+1. **You need** a Fact about someone. Without one, you don't know what to ask.
+2. **Spend your move.** A paper turns up accusing *you* of treason, unsigned. You call them as your witness. The court sits at your next turn.
+3. **They choose.** The GM settles which, sealed, before you hear.
+   - **They refuse:** prison for contempt, until they talk. The enemy's plan has to go on without them.
+   - **They talk:** you ask one question, with a Truthsayer listening. They can't lie, but they can answer narrowly. If the answer bears out your Fact, it becomes Proof.
+4. **The price:** your case is never closed. It's a Fact about you, held by the court, and anyone who gets hold of it can press it.
+
+- **Once for each person.** After that they have an answer ready.
+- **It works on you too.** An enemy who holds a Fact about you can do the same. You choose: prison, or one question from the GM.
+
+**Filing properly** (E 458). *File it*, in §2, takes the head of a House, under oath, before a Truthsayer.
+
+- **If that isn't you,** win your lord over first: one roll if they're Friendly, otherwise an audience. The request costs them something, so expect a price.
+- **They have to believe it.** The Truthsayer hears whether they do. If you've lied to your lord, they swear to it in good faith, and *Lies you've told* begins.
+- **If the contest is lost,** your lord's stance drops one step, on top of what §2 says. They swore. You didn't.
+
+The book describes both the oath and the unsigned paper. My reading: the oath is the law, and the trap is what lawyers made of it centuries later.
+
+**The Judge's Ban** (E 489). Once kanly is declared, the Judge can freeze it.
+
+- **Asking for one** is an audience with the Judge, who starts Neutral. Either side can ask. The Emperor or the High Council can also order it.
+- **While it lasts,** no killing and no duel, by either House. A step of the enemy's plan that needs open violence has to go another way. What nobody can prove still happens.
+- **Whoever strikes and is caught** is charged with treason. That's a hearing before the High Council, the other side starts with 4 SLs, and the stake is the House and everything it holds.
+- **It ends** when the act ends, or when the Judge is persuaded to lift it.
+
+### Optional, not in force
+
+**War of Assassins** (E 63, 371, 684). The other lawful way to fight, for Houses that want gain more than blood.
 - **Declare it** to the Emperor's court, the Guild and the Landsraad. A Judge is named.
 - **Agree the number** of killers, the same for each side, and a list of who may be killed. Nobody else.
 - **Each killer is one infiltration** against a name on the list.
 - **It ends** when one House gives up everything but its lives, or has none left.
 - **Kanly is personal.** This isn't. One lord meets another in kanly. Here, neither has to leave the table.
 
-**D. The Judge's Ban** (E 489). The Judge can freeze a feud. Whoever strikes next is a traitor and can lose everything. Asking for one is an audience, with the Judge as Neutral.
+**Kanly in the old form** (E 488). Knives, no shields, to the death. Both sides use set words. The winner gets a small share, and the crown takes most of the rest.
+- Your rule is that the Houses agree terms, and it stands. With this, a side can demand the old form instead of bargaining, and refusing it costs 1 Status.
 
-**E. Kanly in the old form** (E 488). Knives, no shields, to the death. Both sides use set words. The winner gets a small share, and the crown takes most of the rest.
-- Your rule is that the Houses agree terms, and it stands. With E, a side can demand the old form instead of bargaining, and refusing it costs 1 Status.
-
-**F. Counting votes** (E 373-374, 430). The Landsraad has 1,000: the Emperor 100, the Great Houses 400, the lesser ones 400, the Guild 100.
+**Counting votes** (E 373-374, 430). The Landsraad has 1,000: the Emperor 100, the Great Houses 400, the lesser ones 400, the Guild 100.
 - **A Great House** has one to ten. Say Influence divided by 10, rounded down, at least 1. Lesser Houses vote in forty blocs.
 - **The Guild publishes the count** before each session. It's said to take gifts.
 - **To rise to a Great House:** three sponsors, and a majority of all 1,000 at three sessions running. That's a whole campaign's goal.
-
-**I'd take A, B and D.** A gives you a weapon that cuts both ways. B puts your own lord in the scene. D gives the enemy a clean way to stop you. F only matters if your House wants to rise.
 
 ## 10. Open
 

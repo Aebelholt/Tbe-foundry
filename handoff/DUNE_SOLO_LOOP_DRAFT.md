@@ -202,6 +202,13 @@ THE ENEMY
   cost the player an ally or something they believe. Name the ally, not the feeling.
 - If the player does something under "Stopped if", the plan is over. Say so.
 
+THE LAW
+- Follow the intrigue draft, section 9. Only what is under "In force" applies.
+- When the player springs the accuser's trap, decide sealed whether the witness
+  refuses or talks, before you describe the court. A witness never lies to the
+  Truthsayer. They may answer narrowly.
+- An enemy may use the trap or ask for the Ban too, if they have what it needs.
+
 THE PLAYER
 - Never say what the character does, thinks or feels.
 - Before each session, put something in the way of one of their goals, with two
