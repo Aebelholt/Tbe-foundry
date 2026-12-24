@@ -1,6 +1,6 @@
 # Canon check: our rules against Herbert
 
-*Dune* was read cover to cover, by four readers with a quarter each, and the claims behind every rule change were checked against the text. The others were checked with word searches and the passages those found. All six novels: *Dune* (D), *Dune Messiah* (M), *Children of Dune* (CD), *God Emperor of Dune* (G), *Heretics of Dune* (H), *Chapterhouse: Dune* (C). Numbers are pages of the PDF files, not of a printed book.
+*Dune* was read cover to cover, by four readers with a quarter each, and the main claims behind the rule changes were checked against the text. Some smaller details rest on the readers' notes. The others were checked with word searches and the passages those found. All six novels: *Dune* (D), *Dune Messiah* (M), *Children of Dune* (CD), *God Emperor of Dune* (G), *Heretics of Dune* (H), *Chapterhouse: Dune* (C). Numbers are pages of the PDF files, not of a printed book.
 
 ## Changed
 
