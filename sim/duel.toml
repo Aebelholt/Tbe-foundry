@@ -128,3 +128,4 @@ surcharge = 0
 press_cap = 30
 unbalance_penalty = 20
 prone_bonus = 20
+off_hand_penalty = 20         # after the weapon arm is useless (p.167)

@@ -36,14 +36,23 @@ class Fighter:
 
     @property
     def disadvantaged(self):
-        return self.big_wound or self.t.prone or self.t.arm_useless or self.t.stunned
+        return self.big_wound or self.t.prone or self.t.arm_useless or self.t.stunned or self.t.dropped
+
+    def loses_turn(self):
+        """A stunned head, the floor or a dropped blade each cost one turn (p.173)."""
+        for state in ("stunned", "prone", "dropped"):
+            if getattr(self.t, state):
+                setattr(self.t, state, False)
+                return True
+        return False
 
 
 def strike(a, d, w, press, opt, duel, cfg, rng):
     """One attack. Returns (d is out: None/'shock'/'dead'/'yield', wounded)."""
     k, rules, keys = duel["keys"], cfg["tbe"], cfg["keys"]
     edge = k["prone_bonus"] if d.t.prone else 0
-    ar = tbe.resolve(tbe.d100(rng), a.skill + press + edge - a.penalty(k), rules)
+    off_hand = k["off_hand_penalty"] if a.t.weapon_arm_useless else 0
+    ar = tbe.resolve(tbe.d100(rng), a.skill + press + edge - off_hand - a.penalty(k), rules)
     dr = tbe.resolve(tbe.d100(rng), d.skill - d.penalty(k), rules)
     won, dos = tbe.opposed_attack(ar, dr)
     if not won:
@@ -85,13 +94,12 @@ def duel_once(match, opt, w, duel, cfg, rng):
             order.reverse()
         wounded = False
         for a, d, who in order:
-            if a.t.prone:                     # spends the turn getting up
-                a.t.prone = False
+            if a.loses_turn():
                 continue
             out, hurt = strike(a, d, w, press, opt, duel, cfg, rng)
             wounded |= hurt
             if out:
-                return rnd, who, out
+                return rnd, who, "dying" if out == "shock" and d.t.dying else out
             if d is pc and pc.t.total_wp >= opt.get("pc_yields_at", 9) * pc.t.death_threshold:
                 return rnd, who, "yield"
         quiet = 0 if wounded else quiet + 1
@@ -115,6 +123,7 @@ def sweep(duel, cfg):
                          "pc_wins": sum(who == "pc" for _, who, _ in res) / n,
                          "pc_loses": sum(who == "npc" for _, who, _ in res) / n,
                          "dead": sum(who == "npc" and how == "dead" for _, who, how in res) / n,
+                         "dying": sum(who == "npc" and how == "dying" for _, who, how in res) / n,
                          "yields": sum(how == "yield" for _, _, how in res) / n})
     return rows
 
@@ -123,14 +132,14 @@ def report(rows, duel):
     r, cap = duel["run"], duel["run"]["max_rounds"]
     L = [f"# Two-sided duel, {r['weapon']} against {r['target']} on both sides ({r['trials']} fights per cell)", "",
          f"Median and slowest-tenth rounds count unfinished fights as over {cap}. Options are in `sim/duel.toml`.", "",
-         "| match | option | median rounds | slowest tenth | done by 10 | done by " + str(cap) + " | you win | you lose | you die outright | ends in yielding |",
-         "|---|---|---|---|---|---|---|---|---|---|"]
+         "| match | option | median rounds | slowest tenth | done by 10 | done by " + str(cap) + " | you win | you lose | you die outright | you're left Dying | ends in yielding |",
+         "|---|---|---|---|---|---|---|---|---|---|---|"]
     f = lambda x: f"{cap}+" if x > cap else f"{x:g}"
     for m in duel["match"]:
         for x in rows:
             if x["match"] == m["name"]:
                 L.append(f"| {x['match']} | {x['option']} | {f(x['median'])} | {f(x['p90'])} | {x['by10']:.0%} | {x['done']:.0%} "
-                         f"| {x['pc_wins']:.0%} | {x['pc_loses']:.0%} | {x['dead']:.0%} | {x['yields']:.0%} |")
+                         f"| {x['pc_wins']:.0%} | {x['pc_loses']:.0%} | {x['dead']:.0%} | {x['dying']:.0%} | {x['yields']:.0%} |")
     return "\n".join(L) + "\n"
 
 

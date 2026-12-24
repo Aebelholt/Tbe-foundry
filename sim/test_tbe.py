@@ -114,6 +114,8 @@ class Wounds(unittest.TestCase):
     def test_death_threshold(self):
         t = tbe.Target(0, 20, 30, {})
         tbe.apply_wound(t, "Body", 20, random.Random(1), R)
+        self.assertFalse(t.dead)          # reaching it isn't exceeding it (p.174)
+        tbe.apply_wound(t, "Body", 1, random.Random(1), R)
         self.assertTrue(t.dead)
         self.assertEqual(t.lethality_level, 7)
 

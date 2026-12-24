@@ -35,7 +35,7 @@ A secret does one of these at a time:
 - **Press.** Spend its leverage for +10 a point, up to +30 on a roll, against the person it concerns or someone who cares. Now they know that you know.
 - **Hold.** Tell them you have it, and don't use it. They won't move against you openly. They will try to get it back.
 - **Trade.** Swap it for a secret of the same grade, an introduction or a favor.
-- **Publish.** It's spent, for a head start in a contest: Rumor 1 SL, Fact 3, Proof 4. The one it ruins becomes an Adversary.
+- **Publish.** It's spent, for a head start in a contest: Rumor 1 SL, Fact 3, Proof 4. One a side in each contest. The rest can still be pressed. [NEW] The one it ruins becomes an Adversary.
 - **Use it as a way in.** Lowers security one step, if it fits the place.
 
 ### Lies you've told [NEW, from the first test]
@@ -71,9 +71,53 @@ A lie that works becomes a secret about you. Write down who believes it, and wha
 
 ### Contest: you and a rival, in front of someone who decides [TBE, competitive encounter p.254]
 
-- Take turns. SLs build your case or cut theirs. First to 15 wins.
+- **Say the stakes first:** what a win, a costly win and a loss each mean. [TBE p.259]
+- Take turns. SLs build your case or cut theirs. No count drops below 0. First to 15 wins.
 - If the judge leans one way, that side starts with 1-4 SLs.
-- **Stakes** [NEW]: lose in public, lose 1 Status. Beat someone of higher Status in public, gain 1.
+- **How well you won** is your count minus theirs:
+
+| Lead | Result [TBE] |
+|---|---|
+| 1-5 | You win, and it costs you or you settle for less |
+| 6-9 | You win |
+| 10+ | You win, and something more |
+
+- **A critical failure** halves that side's count, rounding up. It does the same in an audience. [TBE p.22, 252]
+- **Changing approach binds the whole side,** whoever speaks. After a failure, or two uses in a row, use another skill. If you don't, the roll fails and still counts. [TBE p.256]
+- **Walk out,** and they win with something more. A settlement both accept isn't walking out. [NEW]
+- **Status** [NEW]: lose in public, lose 1. Beat someone of higher Status in public, gain 1.
+
+**What moves the listener**
+- **Reaction** [TBE p.258]: the approach they like gives +2 SL on a success. The one that backfires gives -2 SL, success or not. The worst kind just fails.
+- **Reading them** [TBE p.257]: one Insight roll earns 1 leverage per SL, once. In a hearing, it uses your side's turn.
+
+### Hearing: a contest with witnesses [TBE, the Trial p.264]
+
+Everyone gets their say, so nobody wins at 15.
+
+1. **Before.** The GM says the stakes, then seals three things: the judge's lean (0-4), one Reaction each way, and a skill for every speaker.
+2. **Openings.** The accuser, then you. These SLs go to your own count.
+3. **Their case.** One roll for each witness, with the witness's own skill, to build or cut. With no witness, the accuser speaks once.
+4. **Your case.** The same for your witnesses. Then you, once.
+5. **Closings.** One roll each.
+6. **Verdict.** Read the lead in the table above. If it's a tie, one more roll each.
+
+Solo, the GM keeps both counts and rolls the other side with `--sealed`. The room tells you who's ahead. For a judge who's hard to read, add D10 to each side at the end. [TBE option]
+
+### Their skills [TBE p.437-438]
+
+Write these down before anyone rolls.
+
+| Opponent | Main field | One other field | The rest | Ferocity |
+|---|---|---|---|---|
+| Easy | 35 | 35 | 35 | 1 |
+| Medium | 50 | 40 | 35 | 2 |
+| Challenging | 65 | 55 | 35 | 3 |
+| Hard | 80 | 70 | 50 | 4 |
+| Severe | 95 | 85 | 65 | 5 |
+| Extreme | 100+ | 90+ | 70+ | 6 |
+
+Fields are fighting, adventuring, social and lore. A duelist's tongue is not their main field.
 
 ### Infiltration: you go where you shouldn't [TBE, investigation p.268, Suspicion Die p.269]
 
@@ -102,6 +146,8 @@ An agent infiltrates for you with skill 50, one scene per turn. If caught, you l
 Write it before you start. Four to six steps, each **because of** the one before.
 
 - Each step says **what they do** and **what trace it leaves**. The trace is a free clue.
+- **Stopped if:** two things that would end the plan for good. You must be able to find out about both. They're sealed with the plan, and they never change.
+- **Marked step:** mark at least one step that ends an act when it lands (solo loop, §2).
 - The last step is what happens if you don't stop them.
 - **Right about:** one line you couldn't honestly argue with. It stays true at the end, whoever wins.
 
@@ -110,7 +156,8 @@ Write it before you start. Four to six steps, each **because of** the one before
 - It also advances at once when you're caught, or lose a public contest to them.
 
 **How you push back**
-- Knock out what a step needs, and they have to go around it. Rewrite the next step. Don't delete the plan.
+- Knock out what a step needs, and they have to go around it. Rewrite the next step.
+- **Do one of the two things under Stopped if,** and the plan is over. The GM says so, and the enemy has to live with it.
 - **Before the last step, they make you an offer.** It should be worth taking.
 
 ## 5. An intrigue turn

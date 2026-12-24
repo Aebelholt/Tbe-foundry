@@ -185,7 +185,7 @@ def sheet(r, name, cfg):
           f"- Talents: {r['talents']} from promotion (career lead: {lead})" + (f", {gap} from Adventuring or Miscellaneous." if gap else "."),
           "- Free for solo play: Enhanced Defense Solo, Solo Constitution, Lone Wanderer.",
           "- Expertise: one level for being Human, plus what background, Life Events and age give. Ex2 needs skill 40, Ex3 60, Ex4 80.",
-          "- Two or three Personality Traits (TBE p.110), and one goal to start with.",
+          "- Two or three Personality Traits (TBE p.110), and three goals: against the crisis, from a Life Event, and one apart from the enemy.",
           "- Rounding Out: one Talent and three Savvy skills. Being Human: one more of each.",
           "- Life Events, by the book."]
     return "\n".join(L)

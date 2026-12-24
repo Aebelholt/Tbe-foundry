@@ -121,6 +121,8 @@ class Target:
     unconscious: bool = False
     dead: bool = False
     arm_useless: bool = False
+    weapon_arm_useless: bool = False   # the right arm; the blade goes to the off-hand at -20 (p.167)
+    dropped: bool = False         # the blade is on the floor
     stunned: bool = False
     prone: bool = False
     resolve_spent: bool = False
@@ -191,7 +193,7 @@ def apply_wound(target, loc, wp, rng, rules):
         return False
     target.wp[loc] += wp
     target.total_wp += wp
-    if target.total_wp >= target.death_threshold:
+    if target.total_wp > target.death_threshold:      # exceeding it kills, reaching it doesn't (p.174)
         target.dead = True
 
     die = target.wound_die or rules["wound_die"]
@@ -209,8 +211,10 @@ def apply_wound(target, loc, wp, rng, rules):
     elif loc == "Body":
         shock = not resolve(d100(rng), target.endurance, rules).success
     elif "Arm" in loc:
+        target.dropped |= loc == "R Arm"
         if not odd:
-            target.arm_useless = True     # odd: drops what is held
+            target.arm_useless = True
+            target.weapon_arm_useless |= loc == "R Arm"
     elif "Leg" in loc:
         if odd:
             target.prone = True           # even: hobbled, no run/charge

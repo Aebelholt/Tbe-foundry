@@ -30,7 +30,9 @@ import dune  # noqa: E402
 import tbe  # noqa: E402
 
 RNG = random.SystemRandom()
-MOVES = ("cs", "unb", "com", "disarm", "trip")
+NAMES = {"sword": "broadsword"}
+FALL = {"bodkin": (5, 6), "kindjal": (5, 6), "crysknife": (5, 6), "rapier": (4, 7),      # disarm, trip: TBE p.132-133
+        "broadsword": (4, 5), "pulse_sword": (4, 5)}
 
 
 class Stop(Exception):
@@ -76,16 +78,23 @@ class Duel:
     @classmethod
     def new(cls, a, rng=RNG):
         cfg, _ = config()
+        weapon = a.weapon.replace("-", "_")
+        weapon = NAMES.get(weapon, weapon)
+        if weapon not in FALL:
+            raise Stop("weapon is one of: " + ", ".join(["sword", *FALL]))
+        for skill, ex in ((a.melee, a.ex), (a.dodge, a.dodge_ex)):
+            if ex and not 2 <= ex <= min(4, skill // 20):
+                raise Stop("Expertise is 2 at skill 40, 3 at 60, 4 at 80")
         t = lambda dt, tough, end, die: asdict(tbe.Target(
             toughness=tough, death_threshold=dt, endurance=end, worn_ap={}, wound_die=die,
             holtzman=tuple(tbe.LOCATIONS)))
-        s = {"weapon": a.weapon, "round": 0, "phase": "init", "turns": [], "roll": None, "over": "",
+        s = {"weapon": weapon, "round": 0, "phase": "init", "turns": [], "roll": None, "over": "",
              "you": {"name": a.name, "melee": a.melee, "dodge": a.dodge, "ex": a.ex, "dodge_ex": a.dodge_ex, "init": a.init,
                      "resolve": a.resolve, "penalty": 0, "armed": True, "big": False,
                      "t": t(a.dt, a.toughness, a.endurance, 20)},
              "foe": {"name": a.foe, "melee": a.foe_skill, "init": a.foe_init, "ferocity": a.ferocity,
                      "will": a.foe_will, "penalty": 0, "armed": True, "big": False, "half": False,
-                     "t": t(a.foe_dt, 0, a.foe_endurance, 0)}}
+                     "t": t(a.foe_dt, a.foe_toughness, a.foe_endurance, 0)}}
         s["you"]["t"]["wp"]["Body"], s["you"]["t"]["total_wp"] = a.wounds, a.wounds
         return cls(s, rng)
 
@@ -108,6 +117,24 @@ class Duel:
     def look(self):
         t, dt = self.f["foe"].total_wp, self.f["foe"].death_threshold
         return "unhurt" if not t else "cut" if t < dt / 4 else "badly hurt" if t < dt / 2 else "barely standing"
+
+    def off_hand(self, who):
+        return self.duel["keys"]["off_hand_penalty"] if self.f[who].weapon_arm_useless else 0
+
+    def maim(self, who, loc):
+        """What an Impaired place does at once (p.173)."""
+        t, lost = self.f[who], []
+        if t.dropped:
+            t.dropped, self.s[who]["armed"] = False, False
+            lost.append("the blade falls")
+        if t.weapon_arm_useless and "Arm" in loc:
+            lost.append("that arm is useless")
+        if t.stunned:
+            lost.append("stunned, so the next action is lost")
+        if t.prone and "Leg" in loc:
+            lost.append("a leg gives way")
+        if lost:
+            self.open.append(f"{self.s[who]['name']}: {', '.join(lost)}.")
 
     # ---------------------------------------------------------------- turns
     def init(self):
@@ -138,20 +165,28 @@ class Duel:
         self.s["turns"] = self.s["turns"][1:]
         self.s["phase"] = self.s["turns"][0] if self.s["turns"] else "init"
 
+    def reel(self):
+        self.f["you"].stunned = False
+        self.open.append("You're reeling. That turn is gone.")
+        self.done()
+
     def attack(self, favor=0):
         self.need("attack")
         self.s["fresh"] = False
         you, foe, me, them = self.s["you"], self.s["foe"], self.f["you"], self.f["foe"]
+        if me.stunned:
+            return self.reel()
         if me.prone:
             me.prone = False
             self.open.append("You get up. That's your turn.")
             return self.done()
         if not you["armed"]:
             you["armed"] = True
-            self.open.append("You pick up your blade. That's your turn.")
+            self.open.append("You pick up your blade" + (" in your other hand" if self.off_hand("you") else "") + ". That's your turn.")
             return self.done()
         edge = self.duel["keys"]["prone_bonus"] if them.prone else 0
-        a = roll(you["melee"] + edge + self.spend(favor) - self.take_penalty("you"), you["ex"], self.cfg, self.rng)
+        a = roll(you["melee"] + edge + self.spend(favor) - self.off_hand("you") - self.take_penalty("you"),
+                 you["ex"], self.cfg, self.rng)
         self.open.append(f"Your attack, {shown(a)}.")
         d = roll(foe["melee"] - self.take_penalty("foe"), 0, self.cfg, self.rng) if a.success else None
         won, dos = tbe.opposed_attack(a, d)
@@ -163,9 +198,9 @@ class Duel:
             return self.done()
         loc = tbe.general_location(a.roll % 10)
         cost = {"cs": tbe.circumvent_cost(them, self.w, self.cfg["keys"]), "unb": 1, "com": 3,
-                "cl": self.w["cl_cost"], "disarm": 5, "trip": 6}      # kindjal and crysknife, TBE p.132
+                "cl": self.w["cl_cost"], "disarm": FALL[self.s["weapon"]][0], "trip": FALL[self.s["weapon"]][1]}
         may = [m for m in cost if a.sl >= cost[m]]
-        if dos < 3 or not (foe["big"] or them.prone or them.arm_useless or them.stunned or not foe["armed"]):
+        if foe["ferocity"] >= 5 or dos < 3 or not (foe["big"] or them.prone or them.arm_useless or them.stunned or not foe["armed"]):
             may = [m for m in may if m != "com"]
         self.s["roll"] = {"loc": loc, "sl": a.sl, "dos": dos, "may": may, "n": 2 if a.crit else 1}
         self.s["phase"] = "land"
@@ -215,6 +250,8 @@ class Duel:
             self.s["over"] = f"{foe['name']} is {'dead' if them.dead else 'down'}"
             self.open.append(self.s["over"] + ".")
             return
+        if hurt:
+            self.maim("foe", loc)
         half = them.total_wp >= them.death_threshold / 2 and not foe["half"]
         foe["half"] |= half
         if hurt or half:
@@ -227,6 +264,8 @@ class Duel:
     def taunt(self, skill, favor=0, ex=0):
         self.need("attack")
         self.s["fresh"] = False
+        if self.f["you"].stunned:
+            return self.reel()
         a = roll(skill + self.spend(favor) - self.take_penalty("you"), ex, self.cfg, self.rng)
         d = roll(self.s["foe"]["will"] - self.take_penalty("foe"), 0, self.cfg, self.rng)
         won, dos = tbe.opposed_attack(a, d)
@@ -240,13 +279,17 @@ class Duel:
         self.need("foe")
         self.s["fresh"] = False
         foe, them, me = self.s["foe"], self.f["foe"], self.f["you"]
+        if them.stunned:
+            them.stunned = False
+            self.open.append(f"{foe['name']} is reeling, and does nothing.")
+            return self.done()
         if them.prone or not foe["armed"]:
             what = "gets up" if them.prone else "snatches the blade back up"
             them.prone, foe["armed"] = False, foe["armed"] if them.prone else True
             self.open.append(f"{foe['name']} {what}.")
             return self.done()
         edge = self.duel["keys"]["prone_bonus"] if me.prone else 0
-        a = roll(foe["melee"] + edge - self.take_penalty("foe"), 0, self.cfg, self.rng)
+        a = roll(foe["melee"] + edge - self.off_hand("foe") - self.take_penalty("foe"), 0, self.cfg, self.rng)
         self.sealed.append(f"foe attacks {shown(a)} vs {a.skill}")
         if not a.success:
             self.open.append(f"{foe['name']} attacks and misses.")
@@ -262,7 +305,7 @@ class Duel:
         you, me, foe = self.s["you"], self.f["you"], self.s["foe"]
         if how == "parry" and not you["armed"]:
             raise Stop("you have nothing to parry with")
-        skill, ex = (you["dodge"], you["dodge_ex"]) if how == "dodge" else (you["melee"], you["ex"])
+        skill, ex = (you["dodge"], you["dodge_ex"]) if how == "dodge" else (you["melee"] - self.off_hand("you"), you["ex"])
         d = roll(skill + self.spend(favor) - self.take_penalty("you"), ex, self.cfg, self.rng)
         a = tbe.Roll(**self.s["roll"])
         self.s["roll"] = None
@@ -283,6 +326,8 @@ class Duel:
         hurt = tbe.apply_wound(me, loc, wp, self.rng, self.cfg["tbe"])
         self.open.append(f"It gets in, {loc}: {wp} WP, {me.total_wp} of {me.death_threshold} in all"
                          + (". Impaired." if hurt else "."))
+        if hurt:
+            self.maim("you", loc)
         if me.dead or me.shock:
             self.s["before"], self.s["after"] = list(before), self.s["phase"]
             self.s["phase"] = "shock"
@@ -303,6 +348,8 @@ class Duel:
             self.open.append("You stay up.")
             return
         state = "Dying" if (me.dead and spend) or (not me.dead and me.dying) else "dead" if me.dead else "in Shock"
+        if state == "Dying":
+            self.open.append("Each round's end: Wound Die + Toughness must beat the rounds since you fell. Solo loop, section 7.")
         me.dead = me.dead and not spend
         self.s["over"] = f"{foe['name']} wins. You're {state}"
         self.open.append(self.s["over"] + ".")
@@ -338,7 +385,7 @@ def main(argv=None):
         ap.add_argument(f"--{name}", default=default)
     for name, default in (("melee", 50), ("dodge", 50), ("ex", 0), ("dodge-ex", 0), ("endurance", 30), ("resolve", 10), ("dt", 20),
                           ("toughness", 0), ("init", 10), ("wounds", 0), ("foe-skill", 50), ("ferocity", 3), ("foe-dt", 20),
-                          ("foe-endurance", 30), ("foe-will", 35), ("foe-init", 15)):
+                          ("foe-toughness", 0), ("foe-endurance", 30), ("foe-will", 35), ("foe-init", 15)):
         ap.add_argument(f"--{name}", type=int, default=default)
     a = ap.parse_args(argv)
     try:

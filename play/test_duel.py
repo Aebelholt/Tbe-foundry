@@ -11,7 +11,7 @@ sys.path.insert(0, str(Path(__file__).parent))
 import duel_table as duel  # noqa: E402
 
 BASE = dict(name="A", foe="B", weapon="kindjal", melee=70, dodge=70, ex=0, dodge_ex=0, endurance=30, resolve=20, dt=20, toughness=0,
-            init=10, wounds=0, foe_skill=65, ferocity=3, foe_dt=20, foe_endurance=30, foe_will=35, foe_init=15)
+            init=10, wounds=0, foe_skill=65, ferocity=3, foe_dt=20, foe_toughness=0, foe_endurance=30, foe_will=35, foe_init=15)
 
 
 class Dice:
@@ -92,6 +92,33 @@ class Steps(unittest.TestCase):
         self.assertEqual(duel.roll(70, 3, duel.config()[0], Dice(12)).sl, 3)
         self.assertEqual(duel.roll(70, 3, duel.config()[0], Dice(11)).sl, 6)
         self.assertEqual(duel.roll(70, 3, duel.config()[0], Dice(90)).sl, 0)
+
+    def test_useless_arm_drops_the_blade_then_fights_off_hand(self):
+        d = start(1, 56, 90, 2)           # foe first, 5 SL at the right arm, Wound Die 2: even, so useless
+        d.init(), d.foe(), d.defend()
+        self.assertTrue(d.f["you"].weapon_arm_useless)
+        self.assertFalse(d.s["you"]["armed"])
+        d.attack()                        # spends the turn picking it up
+        self.assertTrue(d.s["you"]["armed"])
+        self.assertEqual(d.off_hand("you"), 20)
+
+    def test_a_stunned_foe_loses_one_action(self):
+        d = start(9, 90)
+        d.init(), d.attack()
+        d.f["foe"].stunned = True
+        d.foe()
+        self.assertEqual((d.s["phase"], d.f["foe"].stunned), ("init", False))
+
+    def test_named_weapons_and_limits(self):
+        for name in ("sword", "pulse-sword", "rapier"):
+            start(weapon=name)
+        for bad in (dict(weapon="spoon"), dict(ex=9)):
+            with self.assertRaises(duel.Stop):
+                start(**bad)
+        d = start(9, 65, 90, ferocity=6)
+        d.f["foe"].prone = True
+        d.init(), d.attack()
+        self.assertNotIn("com", d.s["roll"]["may"])
 
     def test_agrees_with_the_sim(self):
         n = 1500

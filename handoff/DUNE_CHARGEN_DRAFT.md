@@ -70,7 +70,7 @@ If the event was a gain, the crisis is whoever wants to take it away.
 5. **Origin and Youth events.** One roll each. [TBE]
 6. **Career terms.** Repeat until the crisis. [T2K, CT]
 7. **The crisis.** Ends the path and starts the campaign.
-8. **Finish.** Muster out [CT], then Recent event, age, leftover points, one Talent, three Savvy skills, traits, goals. [TBE]
+8. **Finish.** Muster out [CT], then Recent event, age, leftover points, one Talent, three Savvy skills, traits, and three goals (solo loop, §2). [TBE]
 
 Don't forget the TBE Human bonus: one Savvy skill, one Expertise level, one Talent.
 

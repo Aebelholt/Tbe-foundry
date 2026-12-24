@@ -127,14 +127,14 @@ Duel between equals at skill 50. Shots are dodged at 30%. 5,000 fights per cell,
 
 | Weapon | Nothing | Vest | Battle dress | Semi-shield | Full shield |
 |---|---|---|---|---|---|
-| Kindjal | 8.5 | 10.2 | 14.3 (76%) | 8.9 | 11.5 (95%) |
-| Crysknife, venom | 5.0 | 6.2 | 10.1 (90%) | 5.8 | 7.5 |
-| Rapier | 8.4 | 10.0 | 14.3 (76%) | 8.9 | 11.8 (95%) |
-| Sword | 6.5 | 8.4 | 12.5 (90%) | 8.7 | 12.3 (88%) |
-| Pulse-sword | 6.6 | 7.6 | 8.4 | 9.0 | 12.1 (88%) |
-| Laspistol | 3.5 | 4.5 | 6.1 | 5.9 | Never |
-| Maula, venom | 2.2 | 3.0 | 4.1 | 3.8 | Never |
-| Stunner | 4.0 | 5.2 | 6.5 | 5.7 | 9.6 (96%) |
+| Kindjal | 8.6 | 10.3 | 14.3 (75%) | 9.0 | 11.6 (94%) |
+| Crysknife, venom | 5.0 | 6.3 | 10.1 (89%) | 5.8 | 7.6 |
+| Rapier | 8.4 | 10.2 | 14.3 (75%) | 9.0 | 11.9 (94%) |
+| Sword | 6.7 | 8.6 | 12.4 (90%) | 8.9 | 12.4 (88%) |
+| Pulse-sword | 6.7 | 7.7 | 8.5 | 9.0 | 12.2 (88%) |
+| Laspistol | 3.5 | 4.5 | 6.1 | 6.1 | Never |
+| Maula, venom | 2.3 | 3.0 | 4.1 | 3.9 | Never |
+| Stunner | 4.1 | 5.3 | 6.6 | 5.7 | 9.7 (96%) |
 
 - **Shields hold:** nothing fast gets through. A stunner can, and ends a shielded fight about two rounds sooner than a kindjal.
 - **Venom** takes roughly a third off a shielded duel.
@@ -156,9 +156,9 @@ Median rounds, with the share done by round 30 if under 98%:
 
 | You v them | No morale | With yielding | With pressing too | Light blade at no surcharge |
 |---|---|---|---|---|
-| 30 v 30 | 27 (55%) | 25 (57%) | 7 | 11 (91%) |
-| 35 v 35 | 11 (90%) | 11 (91%) | 5 | 7 |
-| 30 v 50 | 9 | 9 (96%) | 5 | 6 |
+| 30 v 30 | 27 (55%) | 25 (57%) | 7 | 11 (90%) |
+| 35 v 35 | 11 (90%) | 11 (90%) | 5 | 7 |
+| 30 v 50 | 9 (97%) | 9 (96%) | 5 | 7 |
 | 50 v 50 | 7 | 6 | 4 | 4 |
 | 70 v 50 | 5 | 3 | 3 | 3 |
 | 70 v 65 | 4 | 3 | 3 | 3 |
@@ -168,7 +168,7 @@ Median rounds, with the share done by round 30 if under 98%:
 - **Pressing** [NEW, adopted]: only when both fighters are under 40. Each round in a row without a wound gives both +10 to attack, up to +30. A wound resets it. The table shows it everywhere for comparison. In play, the 30 v 50 row and below use the yielding column.
 - **30 v 30 is rare.** TBE's weakest enemies have 35 (p.437).
 
-**Losing** means dropping in Shock. At 70 v 65 you lose 33% of duels, or 15% if you hold back 3 Resolve to avoid Shock once. Going down isn't always dying, so decide what a winner does with you.
+**Losing** means dropping in Shock. At 70 v 65 you lose 33% of duels, or 16% if you hold back 3 Resolve to avoid Shock once. Some of those leave you Dying: see solo loop, §7.
 
 Not modelled: talents, Withdraw, Taunt, critical failures.
 

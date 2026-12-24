@@ -44,6 +44,16 @@ class Duel(unittest.TestCase):
         strike(a, d, "bare", 21, 90)
         self.assertFalse(d.off_balance)
 
+    def test_impairment_costs_turns(self):
+        a, _ = pair()
+        a.t.stunned = a.t.dropped = True
+        self.assertEqual([a.loses_turn() for _ in range(3)], [True, True, False])
+
+    def test_useless_weapon_arm_fights_off_hand(self):
+        a, d = pair()
+        a.t.weapon_arm_useless = True
+        self.assertEqual(strike(a, d, "bare", 41, 90), (None, False))     # 41 misses at 50 - 20
+
     def test_impaired_npc_tests_ferocity(self):
         # 41: 4 SL, circumvents, 6 WP on the Body. Wound Die 1 impairs, Endurance 10 holds, then D6.
         a, d = pair()

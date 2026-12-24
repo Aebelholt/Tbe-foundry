@@ -71,3 +71,15 @@ An old woman with a settlement, a frightened magistrate, and an infected wound.
 | Bonuses and extra SLs for the same argument | One or the other, +30 at most |
 
 **Not tested:** contest, travel, Suspicion Die, House fortunes, death, and all the fixes above.
+
+## Rules audit, before session 5
+
+All sources and drafts read for gaps, then every must-have checked a second time. Fixed:
+
+- **Contests:** results by lead, critical failures, the same-skill rule for a whole side, one published secret a side. A hearing procedure with witnesses. Skills for opponents.
+- **Goals, acts and setup:** a form for goals, what ends an act, a setup order that passes its own ready check.
+- **The enemy's plan** has a "Stopped if". The save is split into an open and a sealed file.
+- **Wounds and dying:** treated once, infection, sepsis, the Dying clock, who can help.
+- **Scripts:** death came one point early. A useless arm, a dropped blade and a stunned head had no effect on turns. Sword and pulse-sword crashed. All fixed, tables rerun.
+
+None of it has been played yet.

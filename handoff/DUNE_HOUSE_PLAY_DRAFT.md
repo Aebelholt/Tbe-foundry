@@ -76,6 +76,7 @@ Dead is dead. The House sends someone else.
 
 - Name a **successor** early: an heir, an ally, a rival. They have a card, and they've been watching.
 - Roll them as a new character from the same House, or play the card as it stands with a life path of its own.
+- **Extra XP** [TBE p.435], by how far the dead one had come: 0-25 if new, 25-75 if seasoned, 75-200 if experienced.
 - The House loses 5 Influence. The enemy's plan keeps its count.
 - They know what you wrote down or told them. Nothing else.
 
