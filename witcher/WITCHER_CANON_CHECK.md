@@ -4,7 +4,7 @@ All eight books, read cover to cover by eight readers each, with overlapping pag
 
 **Books:** *The Last Wish* (LW), *Sword of Destiny* (SD), *Blood of Elves* (BE), *Time of Contempt* (TC), *Baptism of Fire* (BF), *The Tower of the Swallow* (TS), *The Lady of the Lake* (LL), *Season of Storms* (SS). Numbers are PDF pages, not printed ones. Several are fan translations, so names and spellings vary.
 
-**Not read:** the official Witcher TRPG. It isn't in the cloud session.
+**The Witcher TRPG** (R, printed pages) was read in part: signs, potions, oils, curses, witchers, religions, Novigrad, recent history and how the bestiary is laid out. Not the single monster entries, apart from the siren, and not the quest at the back, which stays sealed. See the end.
 
 ## What changes
 
@@ -116,6 +116,26 @@ So **"1268 on" is right.** The books give four good years of trouble before the 
 - **Killing people.** A witcher doesn't, by the code. He does it often (SS 314).
 - **Feelings.** Witchers are said to have none (LL 206). He plainly does.
 - **The Maribor plague** comes a year after the battle (LL 191 ✓), but the encyclopedia dates the plague to 1268 (BF 142 ✓). Two waves would explain it.
+
+## The Witcher TRPG against the novels
+
+**Its timeline is the video games'.** It starts after the second game, in a third war with Nilfgaard (R 10-11). By then Redania has occupied Novigrad, and witch hunters work the streets (R 182). In the novels it's a free city with its own church guard (SD 95-121). So for Novigrad, the novels win and the RPG's version is **[game]**.
+
+| Topic | The RPG | The novels | For us |
+|---|---|---|---|
+| Silver | Its own rules follow the games. An optional rule restores the novels: silver for the cursed, elementals, necrophages, relicts, specters and vampires. Meteorite steel for beasts, hybrids, draconids, insectoids and ogroids (R 175) | Two swords. Some monsters need silver and others need iron. The one-for-monsters, one-for-humans line is only a spiteful saying (LW 62 ✓) | Take the option. A wrong name now means the wrong sword |
+| Oils | One per type of monster, 30 minutes (R 248) | None. Word search of all eight ✓ | **[game]**, and a good fit: an oil commits you to a type, not a name |
+| Potions | Each has a toxicity. Up to 100% together is harmless, and it's gone when the potion is (R 247) | The bill comes afterward (SD 64-67, SS 189-190 ✓) | Keep the potion list, and drop the percentages for Fatigue the day after |
+| Signs | Five. You choose how much stamina goes in, up to 7 (R 114-115) | They weaken with repeats (SS 102 ✓). Force you haven't drawn comes out of your body (BE 164) | Five signs. Paying in Resolve or Fatigue is open |
+| Medallion | Shakes within 20 m of any monster, curse or spell (R 247) | Unreliable (see above) | The novels |
+| Curses | Always poetic justice, traceable to the reason, and lifted by penance (R 230-231) | Fits | Take it. The curse's shape is evidence |
+| Lore | Two entries a monster: what commoners say, and what witchers know (R 273 on) | Fits | Take it. This is what the keeper's book holds |
+| Bounties | 10 for a drowner, 500 for a werewolf, 1,500 for a katakan (R 276, 288, 308) | 50 for a werewolf (TC 8 ✓) | The novels' scale |
+| Code | None that all share. "It's against my code" is a useful excuse (R 245) | The same (LW 63 ✓) | Holds |
+| Schools | Wolf, Griffin, Cat, Viper, Bear (R 238) | Wolf and Cat are named. A third medallion is an eagle or a griffin (LL 30 ✓) | Viper and Bear are **[game]** |
+| Age | 50 to 260. The last were made fifty years ago (R 237, 241) | None made for about 25 years (BE 27-35) | Open |
+
+**Worth taking:** the twist table for past hunts. The monster was fake, already dead, harmless, a trap for you, or the employer's fault (R 244). All of those are in the novels too.
 
 ## Voice
 

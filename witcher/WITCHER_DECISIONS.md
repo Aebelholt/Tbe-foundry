@@ -1,6 +1,6 @@
 # The Witcher on TBE: decisions so far
 
-What we've agreed since `WITCHER_PRIMER.md`, and what's still a sketch. No rules here are final. The eight novels have been read. See `WITCHER_CANON_CHECK.md`. The Witcher TRPG hasn't.
+What we've agreed since `WITCHER_PRIMER.md`, and what's still a sketch. No rules here are final. The eight novels have been read. So have the parts of the Witcher TRPG we need first. See `WITCHER_CANON_CHECK.md`.
 
 **Tags:** [settled] the player chose it. [working] proposed, and not turned down. [untested] a sketch that needs play.
 
@@ -102,7 +102,8 @@ At 60, an all-nighter brings in about 2.6 Favor for 2 Fatigue. That's nearly eve
 ## Open
 
 1. **The witcher:** school, age, history.
-2. **The exact year.** 1268 on is still only [working].
+2. **The exact year.** 1268 on is still only [working]. It decides which Novigrad you get: the novels' free city, or something closer to the RPG's, with witch hunters.
 3. **Tuning:** Fatigue per night, one roll per kind, whether home counts as safe, how many days you get.
 4. **Do flashbacks cost Fatigue too?** Assumed here from the player's idea about nights. Not confirmed.
-5. **Signs, potions and toxicity** wait for the Witcher TRPG.
+5. **Signs and potions:** the TRPG has five signs and a potion list to start from. Pay for signs in Resolve or in Fatigue? Potions could cost Fatigue the day after, in place of toxicity.
+6. **Silver or steel:** use the TRPG's novel option (R 175)? Then a wrong name also means the wrong sword.
