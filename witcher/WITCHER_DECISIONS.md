@@ -23,9 +23,11 @@ What we've agreed since `WITCHER_PRIMER.md`, and what's still a sketch. No rules
 - **The book has holes,** and some entries are wrong. He says which ones he doubts. [untested]
 - **The price is a debt he calls in later.** An errand comes first only when you already owe him. [working]
 - **Whose book it was** can be a slow thread. [suggestion]
-- **The book could be a real document the player reads.** Vaesen does this with its Codex (core p.122). [suggestion]
+- **You get a codex of your own:** a real document you read, with gaps and a few wrong entries. The keeper adds pages. Vaesen does this too (core p.122). [working]
 
 ## The hunt
+
+The playable version is in `WITCHER_CASE_LOOP_DRAFT.md`. Where they differ, that one wins.
 
 Theorizing is also preparation. Working out what it is doesn't end the case. Then come the ground, wards, brews and the right approach, and the pace never stops. [settled]
 

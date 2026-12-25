@@ -34,6 +34,9 @@ Final sweep (`out/report.md`): TBE mean rounds to incapacitation are a median 1.
 
 `python3 sim/chargen.py` reads `sim/chargen.toml`, rolls lives and checks that every path spends the same budget (`out/chargen/report.md`). `--one Smuggler --seed 7` prints a single life. Rules: `handoff/DUNE_CHARGEN_DRAFT.md`.
 
+## Witcher
+`python3 sim/witcher_case.py` prints the pacing tables in `witcher/WITCHER_CASE_LOOP_DRAFT.md`: the clock, clues from a scene, and what preparation does to the opening roll.
+
 ## Files
 - `house.py`, `house.toml`, `test_house.py`: House roller, tunables, checks
 - `chargen.py`, `chargen.toml`, `test_chargen.py`: life path roller, tunables, checks
