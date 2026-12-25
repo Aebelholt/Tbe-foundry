@@ -17,13 +17,13 @@ For a new session. It carries what the Dune game taught us and the pitch for thi
 - The engine is The Broken Empires (TBE), solo, with an AI as GM.
 - The loop above.
 - You play a witcher of your own, not Geralt. School, age and history are still open.
+- The video games are texture. The novels win. The games fill in where the books are silent, and every borrowed piece is tagged.
 - Read the world first, write rules second.
 
 **Open, for the player**
-1. The video games: canon, texture or ignored? This also decides which witcher schools exist.
-2. The year, which decides the war.
-3. One city, or the road? A city makes contacts matter. The road gives more monsters. A home city with cases outside the walls gives some of both. [suggestion]
-4. The armature: the story's point, as a statement. Ask for it after the reading, and never turn it into a question.
+1. The year, which decides the war.
+2. One city, or the road? A city makes contacts matter. The road gives more monsters. A home city with cases outside the walls gives some of both. [suggestion]
+3. The armature: the story's point, as a statement. Ask for it after the reading, and never turn it into a question.
 
 ## 2. The case loop [NEW]
 
@@ -114,10 +114,10 @@ Finding out is half of it. The last scene asks what you do about it, with the cl
 
 ## 5. Sources and reading
 
-**Order of authority** [proposed]
+**Order of authority**
 1. Sapkowski's stories and novels.
 2. The Witcher TRPG. It follows the video games in places, so tag what comes from them.
-3. The video games, as decided in §1.
+3. The video games, as texture. Tag them **[game]**. They never overrule 1.
 4. Our own, marked [invented].
 
 **Read in this order:** the two story collections, then the saga, then the standalone novel, then the RPG. The stories are nearly all contracts, so they matter most here.
