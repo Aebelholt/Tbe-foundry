@@ -16,14 +16,14 @@ For a new session. It carries what the Dune game taught us and the pitch for thi
 **Settled**
 - The engine is The Broken Empires (TBE), solo, with an AI as GM.
 - The loop above.
+- You play a witcher of your own, not Geralt. School, age and history are still open.
 - Read the world first, write rules second.
 
 **Open, for the player**
-1. Who you play. The loop points at a witcher of your own. A spy, a mage or a town investigator would also work. Probably not Geralt: the books have already decided his life.
-2. The video games: canon, texture or ignored?
-3. The year, which decides the war.
-4. One city, or the road? A city makes contacts matter. The road gives more monsters. A home city with cases outside the walls gives some of both. [suggestion]
-5. The armature: the story's point, as a statement. Ask for it after the reading, and never turn it into a question.
+1. The video games: canon, texture or ignored? This also decides which witcher schools exist.
+2. The year, which decides the war.
+3. One city, or the road? A city makes contacts matter. The road gives more monsters. A home city with cases outside the walls gives some of both. [suggestion]
+4. The armature: the story's point, as a statement. Ask for it after the reading, and never turn it into a question.
 
 ## 2. The case loop [NEW]
 
