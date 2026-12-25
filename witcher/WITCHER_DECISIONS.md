@@ -9,7 +9,9 @@ What we've agreed since `WITCHER_PRIMER.md`, and what's still a sketch. No rules
 - **A home city, with cases outside the walls.** [settled] It's **Novigrad**. Its priests say no monster can come near the walls (SD 107), so officially the job doesn't exist.
 - **After the second war, 1268 on.** [working] The player leans later. Hatred, loose goods, veterans with something to hide. The novels confirm the year (BF 142).
   - The novels say little about these years. We'd invent more, or borrow and tag it.
-- **The armature** is next, now that the reading is done.
+- **The armature:** a comfortable lie costs more than the truth. [settled]
+  - **The other side is right about something:** the Church's lie keeps the city calm. Say aloud that a monster is inside the walls, and a mob picks its own. That still stands at the end. [working]
+  - **In play:** every case ends on what you tell people. The game tests the statement, and the player decides how it ends. [working]
 
 ## The keeper of the bestiary
 
@@ -100,7 +102,7 @@ At 60, an all-nighter brings in about 2.6 Favor for 2 Fatigue. That's nearly eve
 ## Open
 
 1. **The witcher:** school, age, history.
-2. **The armature,** as a statement.
+2. **The exact year.** 1268 on is still only [working].
 3. **Tuning:** Fatigue per night, one roll per kind, whether home counts as safe, how many days you get.
 4. **Do flashbacks cost Fatigue too?** Assumed here from the player's idea about nights. Not confirmed.
 5. **Signs, potions and toxicity** wait for the Witcher TRPG.
