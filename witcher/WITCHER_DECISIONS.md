@@ -1,15 +1,15 @@
 # The Witcher on TBE: decisions so far
 
-What we've agreed since `WITCHER_PRIMER.md`, and what's still a sketch. No rules here are final. The Witcher books haven't been read yet.
+What we've agreed since `WITCHER_PRIMER.md`, and what's still a sketch. No rules here are final. The eight novels have been read. See `WITCHER_CANON_CHECK.md`. The Witcher TRPG hasn't.
 
 **Tags:** [settled] the player chose it. [working] proposed, and not turned down. [untested] a sketch that needs play.
 
 ## The setting
 
-- **A home city, with cases outside the walls.** [settled] Which city waits for the reading.
-- **After the second war, 1268 on.** [working] The player leans later. Hatred, loose goods, veterans with something to hide. The date is from memory, to be checked.
+- **A home city, with cases outside the walls.** [settled] Which one is open. The canon check lists five and recommends Novigrad.
+- **After the second war, 1268 on.** [working] The player leans later. Hatred, loose goods, veterans with something to hide. The novels confirm the year (BF 142).
   - The novels say little about these years. We'd invent more, or borrow and tag it.
-- **The armature** comes after the reading.
+- **The armature** is next, now that the reading is done.
 
 ## The keeper of the bestiary
 
@@ -39,17 +39,51 @@ The steps below are [untested].
 | **Rite** | The true version |
 | **Parley** | What it's owed |
 
-3. **Prepare,** a day each: ground, wards, a brew. Each day the case may get worse.
-4. **Opening roll.** The skill that fits the approach, +10 for each preparation that suits the real creature, up to +30. The GM applies it sealed. How the scene opens tells you how right you were.
+3. **Prepare,** by day or by night. See below. Each day the case may get worse.
+4. **Opening roll.** The skill that fits the approach. How the scene opens tells you how right you were.
 5. **Flashbacks.** They must fit the locked theory.
 6. **Wrong?** The preparations do nothing, and the scene goes on. You see what you missed, then run, improvise or talk.
+
+### Preparing costs Fatigue
+
+The player's idea: a night spent preparing costs Fatigue the next day, the way stress works in *Blades*. [working] It fits better than Resolve, and TBE already has the parts. The numbers are [untested].
+
+**How TBE does it.** Each Fatigue blocks one box of Resolve, from the right (p.31). Sleep clears it: 3 a night somewhere safe, 2 neutral, 1 precarious, none in danger (p.186). Past the last box it turns into wounds (p.194). Preparing the Battlefield is one roll, and success gives a pool of Favor: 1, plus 1 per 2 SL (p.172). Each point is +10, three at most on a roll. These are PDF pages.
+
+| | Late night | All night |
+|---|---|---|
+| **Rolls** | One | Two |
+| **Sleep** | You get it | None. No Fatigue clears |
+| **Fatigue** | 1, as when you fortify a camp | 2: one for the work, one for no sleep |
+
+**What it's worth.** A point of Favor and a point of Resolve both give +10, so they compare directly.
+
+| Skill | Average Favor per roll | Rolls that give nothing |
+|---|---|---|
+| 40 | 0.7 | 60% |
+| 60 | 1.3 | 40% |
+| 80 | 2.2 | 20% |
+
+At 60, an all-nighter brings in about 2.6 Favor for 2 Fatigue. That's nearly even on the day. The gain is that Fatigue sleeps off and spent Resolve doesn't, under our rule that Resolve only comes back in full when an act ends. So the price grows as the act goes on. With 14 Resolve and none spent, two all-nighters leave 10. With 8 already spent, they leave 2.
+
+**The catch: a late night is almost free at home.** Sleeping in a safe city clears 3, so one late night after another never leaves you with more than 1. Two things hold it back:
+- **One roll for each kind of preparation:** the ground, a ward, a brew, the creature's habits. Four at most.
+- **The case moves every day** you spend on it.
+
+**Where this bends TBE.** Its Favor belongs to one place you've prepared, and magic can't make it (p.172). A brew takes a full day of eight hours (p.330). Here a brew or a ward gives Favor too, and a night is enough. That's our change.
+
+**If your theory is wrong,** Favor from a ward or a brew is worth nothing. You learn that when you first spend it. Favor from the ground still works, because a narrow door is narrow for anything. [suggestion]
+
+**A brew has its own bill.** Drink it, and take 1 Fatigue the morning after (SD 64-67, SS 189-190). [suggestion]
+
+**The old wound.** When Fatigue fills half your Resolve track, an old injury wakes and the GM may use it (BF 44, TS 209). [suggestion]
 
 ### Flashbacks
 
 **Small things only.** [settled] The numbers are [untested].
 
 - **The test:** could anyone in town have done it in an hour, with no witcher's knowledge? A rope, a bribe, an unbarred door. Never a brew, an oil or a ward.
-- **Cost:** 1 Resolve, or 2 if someone helped, and it goes on their tab.
+- **Cost:** 1 Fatigue, or 2 if someone helped, and it goes on their tab. It was last night, after all. *Blades* also lets an easy one be free.
 - **Two a hunt.**
 - **If it could have gone wrong,** roll. A failure means it was done, and somebody noticed.
 - **Never a new fact about the creature.** That comes from the case.
@@ -60,10 +94,13 @@ The steps below are [untested].
 |---|---|
 | *Vaesen*, revised core, p.122 | Each creature has its own way out, two of a kind can differ, and folk remedies are only partly right |
 | *Vaesen*, p.177-178 | Core clues in more than one place, and a countdown that moves when play slows |
-| *Blades in the Dark*, from memory | Approach plus one detail, an opening roll, flashbacks |
+| *Blades in the Dark*, player kit | Flashbacks at 0, 1 or 2 stress. Approach plus one detail and an opening roll are from memory |
+| *The Broken Empires*, core | Fatigue, rest, Preparing the Battlefield, Favor |
 
 ## Open
 
 1. **The witcher:** school, age, history.
-2. **Tuning:** the +10s, the Resolve cost, how many days you get to prepare.
-3. **Signs, potions and toxicity** wait for the Witcher RPG and the TBE core book.
+2. **The city,** and then the armature.
+3. **Tuning:** Fatigue per night, one roll per kind, whether home counts as safe, how many days you get.
+4. **Do flashbacks cost Fatigue too?** Assumed here from the player's idea about nights. Not confirmed.
+5. **Signs, potions and toxicity** wait for the Witcher TRPG.
