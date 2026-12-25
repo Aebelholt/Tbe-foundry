@@ -79,7 +79,7 @@ Keep a list of suspects in the open. The first three to five come from what the 
 - **Two kinds of lore.** Witnesses give you what people say. Your training gives you what witchers know. The gap is a clue.
 
 ### Your codex
-A real document you read, in the witchers' own words. [suggestion, from your question]
+A real document you read, in the witchers' own words: `WITCHER_CODEX.md`. [suggestion, from your question]
 
 - **You start with six pages:** the common things any witcher learns first.
 - **Each page has five lines:** what people say, what's true, signs, what it can't stand, what it wants.
