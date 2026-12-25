@@ -6,7 +6,7 @@ What we've agreed since `WITCHER_PRIMER.md`, and what's still a sketch. No rules
 
 ## The setting
 
-- **A home city, with cases outside the walls.** [settled] Which one is open. The canon check lists five and recommends Novigrad.
+- **A home city, with cases outside the walls.** [settled] It's **Novigrad**. Its priests say no monster can come near the walls (SD 107), so officially the job doesn't exist.
 - **After the second war, 1268 on.** [working] The player leans later. Hatred, loose goods, veterans with something to hide. The novels confirm the year (BF 142).
   - The novels say little about these years. We'd invent more, or borrow and tag it.
 - **The armature** is next, now that the reading is done.
@@ -100,7 +100,7 @@ At 60, an all-nighter brings in about 2.6 Favor for 2 Fatigue. That's nearly eve
 ## Open
 
 1. **The witcher:** school, age, history.
-2. **The city,** and then the armature.
+2. **The armature,** as a statement.
 3. **Tuning:** Fatigue per night, one roll per kind, whether home counts as safe, how many days you get.
 4. **Do flashbacks cost Fatigue too?** Assumed here from the player's idea about nights. Not confirmed.
 5. **Signs, potions and toxicity** wait for the Witcher TRPG.
