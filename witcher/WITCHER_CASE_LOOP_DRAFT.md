@@ -123,9 +123,9 @@ He never names it. He says which lines he doubts. Then he puts it on your tab. W
 
 | Roll | How it opens |
 |---|---|
-| **5+ SL** | On your terms. You act first, and choose where |
-| **1-4 SL** | Even |
-| **Failure** | On its terms. You're not dead. You're where it wants you |
+| **5+ SL** | On your terms. You choose where. If it's a fight, you get TBE's surprise round |
+| **1-4 SL** | Even. You're where you meant to be. If it's a fight, roll initiative |
+| **Failure** | On its terms. It knows you're there. If it's a fight, roll initiative. It never gets a free attack |
 
 | Useful preparation rolls | Your terms | Even | Its terms |
 |---|---|---|---|

@@ -110,9 +110,15 @@ A yes or no question that assumes trouble. Three a scene at most. The GM checks 
 One step at a time. The player chooses at every step, and the GM never rolls ahead. Use the TBE book for anything not here.
 
 1. **Before the first blow,** the GM says how it looks beside you: weaker, a match, or better.
-2. **Speed:** D10 + Initiative. Resolve adds 1 for 1.
-3. **Attack against dodge or parry,** opposed. If you win, damage is the weapon's plus your DoS, minus armor.
-4. **Where:** the ones die of the attack. 1-5 body, 6-7 arm, 8-9 leg, 0 head. Spend SLs on a maneuver if the weapon allows it.
+2. **Surprise** (PDF p.153): Stealth against their Perception. Win, and you get one free round at +20, and they can't defend. Otherwise nobody is surprised.
+3. **Every round, initiative first:** D10 + Initiative for everyone. Resolve adds 1 for 1. Nobody acts before it's rolled.
+4. **On your turn, one move and one action,** in either order (p.154, 158). Attack, Charge (+20, after moving a zone), Stand Your Ground (+20 to every defense, no attack), Environmental Maneuver, Fighting Withdrawal, Flee, Taunt, Hold to Interrupt, a minor action.
+   - **An attack** is your Melee roll. If it succeeds, they may dodge or parry, once for each attack, with no limit in a round. Most SL wins. Tied SL: a critical wins, then the higher roll.
+   - **If you win,** pick one maneuver, two on a critical. Your rolled SLs have to reach its number. They aren't spent. Then damage is the weapon's plus your DoS, minus armor.
+   - **Where:** the ones die of the attack. 1-5 body, 6-7 arm, 8-9 leg, 0 head.
+   - **Outnumbered:** each of them gets +20 to hit you (p.172). A solo player ignores this [TBE p.483].
+   - **Leaving a fight** takes a Fighting Withdrawal or a Flee roll. A dodge doesn't move you.
+   - **A narrow place** can be claimed with Stand Your Ground, and nothing gets past you (p.157).
 5. **The Wound Die:** D10 + Toughness for whoever was hit. Equal to or under the wounds in that place, and it's impaired. A natural 10 never is. A solo player rolls a D20 instead. [TBE p.483]
 6. **Impaired once:** an arm drops what it held, a leg puts you down, the head costs your next action, the body calls for an Endurance roll or Shock. **Twice in one place** is Shock.
 7. **Shock** puts you on the ground, helpless. 3 Resolve keeps you up.
