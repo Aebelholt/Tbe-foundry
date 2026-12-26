@@ -14,7 +14,7 @@ Who are you when you're not working? "Tired, tidy, owes everyone in the street."
 
 Then the TBE basics:
 - **Skills:** one at 30 in each of the four categories, the rest at 20.
-- **Two Ability Scores.** Each gives +5 to its line of skills, one Expertise level and one Talent. The table is in `handoff/DUNE_CHARGEN_DRAFT.md`. Read Firearms as Missile, Pilot as Sail/Boat, History as Ancient Lore, Forbidden Tech as Monster lore, Faith as Divinity, Ecology as Naturewise.
+- **Two Ability Scores.** Each gives +5 to its line of skills, one Expertise level and one Talent. The table is in `WITCHER_RULES_REFERENCE.md`, §10.
 - **5 attribute points.** You start with Max Resolve 10, Initiative +10, Toughness 0, Death Threshold 20. One point buys +2 Resolve (14 at most), +1 Initiative or +2 Death Threshold. Two points buy +1 Toughness.
 
 **Two skills change name:** Arcana is *Monster lore*. Craft: Artistic is *Alchemy*.

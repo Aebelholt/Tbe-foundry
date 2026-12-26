@@ -4,7 +4,7 @@ One case, from the client to the purse. You play the witcher. The AI runs the wo
 
 **Tags:** [settled] you chose it. [TBE] is the core book, PDF pages. [Dune] comes from the tested Dune drafts. Everything else is new, unplayed and tunable. The numbers come from `sim/witcher_case.py`.
 
-**From Dune, unchanged:** real dice through `play/roll.py`, their side in fog, no asking twice, how the GM treats knowledge and player choices, audiences and infiltration, saves (`handoff/DUNE_SOLO_LOOP_DRAFT.md`, `handoff/DUNE_INTRIGUE_DRAFT.md`).
+**The rules underneath,** audiences, infiltration, lies, fights and saves, are in `WITCHER_RULES_REFERENCE.md`.
 
 ## 1. The sealed case
 
